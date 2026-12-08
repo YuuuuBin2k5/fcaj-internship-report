@@ -18,7 +18,7 @@ chapter: false
 
 &emsp; **Chuyên ngành:** Công nghệ phần mềm
 
-&emsp; **Lớp:** Chưa cập nhật
+&emsp; **Lớp:**
 
 &emsp; **Công ty thực tập:** AWS Việt Nam
 

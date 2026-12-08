@@ -7,7 +7,6 @@ pre: "<b>1.5. </b>"
 
 ### Week 5 Objectives:
 
-Pending.
 
 ### Tasks to be carried out this week:
 
@@ -15,5 +14,3 @@ Pending.
 | --- | --- | --- | --- | --- |
 
 ### Week 5 Achievements:
-
-Pending.

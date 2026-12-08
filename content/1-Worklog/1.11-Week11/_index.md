@@ -7,7 +7,6 @@ pre: "<b>1.11. </b>"
 
 ### Week 11 Objectives:
 
-Pending.
 
 ### Tasks to be carried out this week:
 
@@ -15,5 +14,3 @@ Pending.
 | --- | --- | --- | --- | --- |
 
 ### Week 11 Achievements:
-
-Pending.

@@ -11,8 +11,8 @@ content/
   1-Worklog/               # 12 tuần, nhật ký từng ngày
   2-Proposal/              # Bài toán, kiến trúc, tiến độ, chi phí, rủi ro
   3-BlogsPosted/           # 3 bài viết kỹ thuật
-  4-EventParticipated/     # 3 sự kiện và minh chứng
-  5-Workshop/             # Cây bài mẫu FCAJ, ở trạng thái nháp đến khi chọn đề tài, từ tổng quan đến cleanup
+  4-EventParticipated/     # 2 nhánh sự kiện theo template
+  5-Workshop/             # 6 mục và 6 nhánh con theo template FCAJ
   6-Self-evaluation/       # Tự đánh giá
   7-Feedback/              # Chia sẻ, góp ý
 static/images/            # Ảnh dùng trong báo cáo

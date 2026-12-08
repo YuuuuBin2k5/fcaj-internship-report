@@ -7,7 +7,6 @@ pre: "<b>1.10. </b>"
 
 ### Mục tiêu tuần 10:
 
-Chưa cập nhật.
 
 ### Các công việc cần triển khai trong tuần này:
 
@@ -15,5 +14,3 @@ Chưa cập nhật.
 | --- | --- | --- | --- | --- |
 
 ### Kết quả đạt được tuần 10:
-
-Chưa cập nhật.

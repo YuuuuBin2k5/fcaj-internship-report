@@ -7,7 +7,6 @@ pre: "<b>1.8. </b>"
 
 ### Week 8 Objectives:
 
-Pending.
 
 ### Tasks to be carried out this week:
 
@@ -15,5 +14,3 @@ Pending.
 | --- | --- | --- | --- | --- |
 
 ### Week 8 Achievements:
-
-Pending.

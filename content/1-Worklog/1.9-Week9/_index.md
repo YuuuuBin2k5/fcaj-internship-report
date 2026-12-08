@@ -7,7 +7,6 @@ pre: "<b>1.9. </b>"
 
 ### Week 9 Objectives:
 
-Pending.
 
 ### Tasks to be carried out this week:
 
@@ -15,5 +14,3 @@ Pending.
 | --- | --- | --- | --- | --- |
 
 ### Week 9 Achievements:
-
-Pending.

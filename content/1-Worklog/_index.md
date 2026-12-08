@@ -15,18 +15,18 @@ My worklog covers 12 weeks of the FCAJ internship.
 
 **Week 4:** [Amazon EC2 and Node.js](1.4-week4/)
 
-**Week 5:** [Pending](1.5-week5/)
+**[Week 5](1.5-week5/)**
 
-**Week 6:** [Pending](1.6-week6/)
+**[Week 6](1.6-week6/)**
 
-**Week 7:** [Pending](1.7-week7/)
+**[Week 7](1.7-week7/)**
 
-**Week 8:** [Pending](1.8-week8/)
+**[Week 8](1.8-week8/)**
 
-**Week 9:** [Pending](1.9-week9/)
+**[Week 9](1.9-week9/)**
 
-**Week 10:** [Pending](1.10-week10/)
+**[Week 10](1.10-week10/)**
 
-**Week 11:** [Pending](1.11-week11/)
+**[Week 11](1.11-week11/)**
 
-**Week 12:** [Pending](1.12-week12/)
+**[Week 12](1.12-week12/)**

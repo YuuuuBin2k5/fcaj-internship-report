@@ -7,7 +7,6 @@ pre: "<b>1.12. </b>"
 
 ### Week 12 Objectives:
 
-Pending.
 
 ### Tasks to be carried out this week:
 
@@ -15,5 +14,3 @@ Pending.
 | --- | --- | --- | --- | --- |
 
 ### Week 12 Achievements:
-
-Pending.

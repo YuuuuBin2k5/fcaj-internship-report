@@ -17,8 +17,10 @@ pre: "<b>4. </b>"
 
 ### [Event 2](4.2-event2/)
 
-Chưa cập nhật.
+&emsp;**Tên sự kiện:**
 
-### [Event 3](4.3-event3/)
+&emsp;**Thời gian:**
 
-Chưa cập nhật.
+&emsp;**Địa điểm:**
+
+&emsp;**Vai trò trong sự kiện:**

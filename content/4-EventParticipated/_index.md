@@ -17,8 +17,10 @@ pre: "<b>4. </b>"
 
 ### [Event 2](4.2-event2/)
 
-Pending.
+&emsp;**Event Name:**
 
-### [Event 3](4.3-event3/)
+&emsp;**Date & Time:**
 
-Pending.
+&emsp;**Location:**
+
+&emsp;**Role:**

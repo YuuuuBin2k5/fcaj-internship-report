@@ -7,7 +7,6 @@ pre: "<b>1.7. </b>"
 
 ### Week 7 Objectives:
 
-Pending.
 
 ### Tasks to be carried out this week:
 
@@ -15,5 +14,3 @@ Pending.
 | --- | --- | --- | --- | --- |
 
 ### Week 7 Achievements:
-
-Pending.

@@ -21,5 +21,3 @@ pre: "<b>6. </b>"
 | 12  | **Tổng thể**                        | Đánh giá chung về toàn bộ quá trình thực tập                                                     | ☐   | ☐   | ☐          |
 
 ### Cần cải thiện
-
-Chưa cập nhật.

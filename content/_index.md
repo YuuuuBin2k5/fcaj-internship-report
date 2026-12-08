@@ -18,7 +18,7 @@ chapter: false
 
 &emsp; **Major:** Software Engineering
 
-&emsp; **Class:** Not yet provided
+&emsp; **Class:**
 
 &emsp; **Internship Company:** AWS Vietnam
 

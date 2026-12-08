@@ -15,18 +15,18 @@ Nhật ký ghi lại quá trình học và thực hành của em trong 12 tuần
 
 **Tuần 4:** [Amazon EC2 và Node.js](1.4-week4/)
 
-**Tuần 5:** [Chưa cập nhật](1.5-week5/)
+**[Tuần 5](1.5-week5/)**
 
-**Tuần 6:** [Chưa cập nhật](1.6-week6/)
+**[Tuần 6](1.6-week6/)**
 
-**Tuần 7:** [Chưa cập nhật](1.7-week7/)
+**[Tuần 7](1.7-week7/)**
 
-**Tuần 8:** [Chưa cập nhật](1.8-week8/)
+**[Tuần 8](1.8-week8/)**
 
-**Tuần 9:** [Chưa cập nhật](1.9-week9/)
+**[Tuần 9](1.9-week9/)**
 
-**Tuần 10:** [Chưa cập nhật](1.10-week10/)
+**[Tuần 10](1.10-week10/)**
 
-**Tuần 11:** [Chưa cập nhật](1.11-week11/)
+**[Tuần 11](1.11-week11/)**
 
-**Tuần 12:** [Chưa cập nhật](1.12-week12/)
+**[Tuần 12](1.12-week12/)**

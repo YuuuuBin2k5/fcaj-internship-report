@@ -7,7 +7,6 @@ pre: "<b>1.10. </b>"
 
 ### Week 10 Objectives:
 
-Pending.
 
 ### Tasks to be carried out this week:
 
@@ -15,5 +14,3 @@ Pending.
 | --- | --- | --- | --- | --- |
 
 ### Week 10 Achievements:
-
-Pending.

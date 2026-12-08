@@ -21,5 +21,3 @@ pre: "<b>6. </b>"
 | 12  | **Overall**                         | General evaluation of the entire internship period                                               | ☐    | ☐    | ☐       |
 
 ### Needs Improvement
-
-Pending.

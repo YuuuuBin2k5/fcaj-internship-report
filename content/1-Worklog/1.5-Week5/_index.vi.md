@@ -7,7 +7,6 @@ pre: "<b>1.5. </b>"
 
 ### Mục tiêu tuần 5:
 
-Chưa cập nhật.
 
 ### Các công việc cần triển khai trong tuần này:
 
@@ -15,5 +14,3 @@ Chưa cập nhật.
 | --- | --- | --- | --- | --- |
 
 ### Kết quả đạt được tuần 5:
-
-Chưa cập nhật.

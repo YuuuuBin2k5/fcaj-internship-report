@@ -7,7 +7,6 @@ pre: "<b>1.6. </b>"
 
 ### Week 6 Objectives:
 
-Pending.
 
 ### Tasks to be carried out this week:
 
@@ -15,5 +14,3 @@ Pending.
 | --- | --- | --- | --- | --- |
 
 ### Week 6 Achievements:
-
-Pending.
