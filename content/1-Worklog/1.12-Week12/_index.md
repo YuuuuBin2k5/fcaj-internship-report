@@ -1,38 +1,19 @@
 ---
-title: "Week 12"
+title: "Week 12 Worklog"
 weight: 12
 chapter: false
 pre: "<b>1.12. </b>"
 ---
 
-## Period
+### Week 12 Objectives:
 
-From: pending — To: pending.
+Pending.
 
-## Weekly objectives
+### Tasks to be carried out this week:
 
-Not yet provided.
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
 
-## Daily worklog
+### Week 12 Achievements:
 
-| Date | Actual tasks | Results / evidence | References |
-| --- | --- | --- | --- |
-| Pending | — | — | — |
-| Pending | — | — | — |
-| Pending | — | — | — |
-| Pending | — | — | — |
-| Pending | — | — | — |
-
-Use actual dates; add rows for weekend activities if applicable.
-
-## Achievements
-
-Not yet provided.
-
-## Challenges and solutions
-
-Not yet provided.
-
-## Next steps
-
-Not yet provided.
+Pending.

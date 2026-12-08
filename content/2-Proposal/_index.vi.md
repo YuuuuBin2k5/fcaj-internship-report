@@ -1,46 +1,22 @@
 ---
-title: "Đề xuất giải pháp"
+title: "Bản đề xuất"
 weight: 2
 chapter: false
 pre: "<b>2. </b>"
 ---
 
-## Tổng quan đề tài
+### 1. Tóm tắt điều hành
 
-Chưa cập nhật.
+### 2. Tuyên bố vấn đề
 
-## Bài toán và đối tượng sử dụng
+### 3. Kiến trúc giải pháp
 
-Chưa cập nhật.
+### 4. Triển khai kỹ thuật
 
-## Mục tiêu, phạm vi và tiêu chí thành công
+### 5. Lộ trình & Mốc triển khai
 
-Chưa cập nhật.
+### 6. Ước tính ngân sách
 
-## Kiến trúc và luồng dữ liệu
+### 7. Đánh giá rủi ro
 
-Chưa cập nhật.
-
-## Dịch vụ AWS và lý do lựa chọn
-
-Chưa cập nhật.
-
-## Bảo mật và độ tin cậy
-
-Chưa cập nhật.
-
-## Kế hoạch và mốc thực hiện
-
-Chưa cập nhật.
-
-## Dự toán và tối ưu chi phí
-
-Chưa cập nhật.
-
-## Rủi ro và phương án giảm thiểu
-
-Chưa cập nhật.
-
-## Kết quả kỳ vọng
-
-Chưa cập nhật.
+### 8. Kết quả kỳ vọng

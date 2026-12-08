@@ -1,10 +1,10 @@
 ---
-title: "FCAJ Internship Report"
+title: "Internship Report"
 weight: 1
 chapter: false
 ---
 
-# FCAJ Internship Report
+# Internship Report
 
 ### Student Information:
 
@@ -26,10 +26,13 @@ chapter: false
 
 &emsp; **Internship Duration:** From 01/10/2026 to 01/01/2027 (expected)
 
-## Report sections
 
-{{% children depth="1" /%}}
+### Report Content
 
-## Progress
-
-Initial profile information has been added. Worklogs, the workshop topic, and supporting evidence are being prepared.
+1.  [Worklog](1-worklog/)
+2.  [Proposal](2-proposal/)
+3.  [BlogsPosted](3-blogsposted/)
+4.  [Events Participated](4-eventparticipated/)
+5.  [Workshop](5-workshop/)
+6.  [Self-evaluation](6-self-evaluation/)
+7.  [Sharing and Feedback](7-feedback/)

@@ -1,8 +1,9 @@
 ---
 title: "Troubleshooting and reflection"
-weight: 9
+weight: 2
 chapter: false
-pre: "<b>5.9. </b>"
+aliases: ["/5-workshop/5.9-troubleshooting/"]
+pre: "<b>5.5.2. </b>"
 ---
 
 ## Actual issues and fixes

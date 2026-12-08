@@ -15,7 +15,7 @@ pre: "<b>4.1. </b>"
 * **Role:** Attendee.
 * **Video:** [First Cloud AI Journey: Community Day 31/10](https://www.youtube.com/watch?v=qRSxBAPYttM) on the AWS Study Group channel.
 
-### Event objectives
+### Event Objectives
 
 * Explore AWS learning resources and ways to get started.
 * Learn from internship and AWS application development experiences.
@@ -30,7 +30,7 @@ pre: "<b>4.1. </b>"
 * **Luong Cam Dao:** Asynchronous processing with Amazon SQS.
 * **Hưng Trần:** Open-source contribution experience.
 
-### Key highlights
+### Key Highlights
 
 #### Learning AWS
 

@@ -5,30 +5,16 @@ chapter: false
 pre: "<b>4.2. </b>"
 ---
 
-## Event name
+### Event Objectives
 
-Not yet provided.
+### Speakers
 
-## Date and location
+### Key Highlights
 
-Not yet provided.
+### Key Takeaways
 
-## Participation role
+### Applying to Work
 
-Not yet provided.
+### Event Experience
 
-## Key takeaways
-
-Not yet provided.
-
-## Check-in photo with visible face
-
-Not yet provided.
-
-## Lessons and personal contributions
-
-Not yet provided.
-
-## References
-
-Not yet provided.
+#### Some event photos

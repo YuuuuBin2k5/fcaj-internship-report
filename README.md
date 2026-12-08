@@ -12,7 +12,7 @@ content/
   2-Proposal/              # Bài toán, kiến trúc, tiến độ, chi phí, rủi ro
   3-BlogsPosted/           # 3 bài viết kỹ thuật
   4-EventParticipated/     # 3 sự kiện và minh chứng
-  5-Workshop/             # 10 phần kỹ thuật, từ tổng quan đến cleanup
+  5-Workshop/             # 6 phần chính và các bước con, từ tổng quan đến cleanup
   6-Self-evaluation/       # Tự đánh giá
   7-Feedback/              # Chia sẻ, góp ý
 static/images/            # Ảnh dùng trong báo cáo

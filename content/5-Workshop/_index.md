@@ -1,14 +1,14 @@
 ---
-title: "AWS Workshop"
+title: "Workshop"
 weight: 5
 chapter: false
 pre: "<b>5. </b>"
 ---
 
-## Project
+#### Overview
 
-Not yet selected.
+Workshop topic pending.
 
-The workshop must document the personally implemented solution and match the proposal. The student must design, understand, and explain the architecture.
+#### Content
 
 {{% children depth="1" /%}}

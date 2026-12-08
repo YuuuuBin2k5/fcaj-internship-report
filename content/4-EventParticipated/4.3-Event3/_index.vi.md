@@ -5,30 +5,16 @@ chapter: false
 pre: "<b>4.3. </b>"
 ---
 
-## Tên sự kiện
+### Mục Đích Của Sự Kiện
 
-Chưa cập nhật.
+### Danh Sách Diễn Giả
 
-## Thời gian và địa điểm
+### Nội Dung Nổi Bật
 
-Chưa cập nhật.
+### Những Gì Học Được
 
-## Vai trò tham gia
+### Ứng Dụng Vào Công Việc
 
-Chưa cập nhật.
+### Trải nghiệm trong event
 
-## Nội dung tiếp thu
-
-Chưa cập nhật.
-
-## Ảnh check-in rõ mặt
-
-Chưa cập nhật.
-
-## Bài học và đóng góp cá nhân
-
-Chưa cập nhật.
-
-## Liên kết tham khảo
-
-Chưa cập nhật.
+#### Một số hình ảnh khi tham gia sự kiện

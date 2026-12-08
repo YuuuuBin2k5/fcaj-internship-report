@@ -1,22 +1,36 @@
 ---
-title: "Chia sẻ và góp ý"
+title: "Chia sẻ, đóng góp ý kiến"
 weight: 7
 chapter: false
 pre: "<b>7. </b>"
 ---
 
-## Cảm nhận về chương trình
+### Đánh giá chung
 
-Chưa cập nhật.
+**1. Môi trường làm việc**
 
-## Mức độ hài lòng
+**2. Sự hỗ trợ của mentor / team admin**
 
-Chưa cập nhật.
+**3. Sự phù hợp giữa công việc và chuyên ngành học**
 
-## Những điểm cần cải thiện
+**4. Cơ hội học hỏi & phát triển kỹ năng**
 
-Chưa cập nhật.
+**5. Văn hóa & tinh thần đồng đội**
 
-## Có giới thiệu chương trình cho bạn bè không? Vì sao?
+**6. Chính sách / phúc lợi cho thực tập sinh**
 
-Chưa cập nhật.
+### Một số câu hỏi khác
+
+- Điều bạn **hài lòng nhất** trong thời gian thực tập?
+
+- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?
+
+- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?
+
+### Đề xuất & mong muốn
+
+- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?
+
+- Bạn có muốn tiếp tục chương trình này trong tương lai?
+
+- Góp ý khác (tự do chia sẻ):

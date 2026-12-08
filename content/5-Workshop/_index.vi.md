@@ -1,14 +1,14 @@
 ---
-title: "Workshop AWS"
+title: "Workshop"
 weight: 5
 chapter: false
 pre: "<b>5. </b>"
 ---
 
-## Đề tài
+#### Tổng quan
 
-Chưa lựa chọn.
+Em chưa chọn đề tài workshop.
 
-Workshop phải phản ánh sản phẩm tự triển khai và thống nhất với Proposal. Kiến trúc do sinh viên tự thiết kế, hiểu và giải thích được.
+#### Nội dung
 
 {{% children depth="1" /%}}

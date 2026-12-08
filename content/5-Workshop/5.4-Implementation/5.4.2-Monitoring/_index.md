@@ -1,8 +1,9 @@
 ---
 title: "Monitoring and alerts"
-weight: 6
+weight: 2
 chapter: false
-pre: "<b>5.6. </b>"
+aliases: ["/5-workshop/5.6-monitoring/"]
+pre: "<b>5.4.2. </b>"
 ---
 
 ## Logs

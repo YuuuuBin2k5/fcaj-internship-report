@@ -1,8 +1,9 @@
 ---
 title: "Dự toán và tối ưu chi phí"
-weight: 7
+weight: 1
 chapter: false
-pre: "<b>5.7. </b>"
+aliases: ["/vi/5-workshop/5.7-cost/"]
+pre: "<b>5.3.1. </b>"
 ---
 
 ## Giả định tải và Region

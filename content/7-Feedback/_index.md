@@ -1,22 +1,36 @@
 ---
-title: "Sharing and feedback"
+title: "Sharing and Feedback"
 weight: 7
 chapter: false
 pre: "<b>7. </b>"
 ---
 
-## Program experience
+### Overall Evaluation
 
-Not yet provided.
+**1. Working Environment**
 
-## Satisfaction
+**2. Support from Mentor / Team Admin**
 
-Not yet provided.
+**3. Relevance of Work to Academic Major**
 
-## Suggested improvements
+**4. Learning & Skill Development Opportunities**
 
-Not yet provided.
+**5. Company Culture & Team Spirit**
 
-## Would you recommend the program? Why?
+**6. Internship Policies / Benefits**
 
-Not yet provided.
+### Additional Questions
+
+- What did you find **most satisfying** during your internship?
+
+- What do you think the company **should improve** for future interns?
+
+- If recommending to a friend, would you **suggest they intern here**? Why or why not?
+
+### Suggestions & Expectations
+
+- Do you have any suggestions to improve the internship experience?
+
+- Would you like to continue this program in the future?
+
+- Any other comments (free sharing):

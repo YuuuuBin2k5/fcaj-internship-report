@@ -1,8 +1,9 @@
 ---
 title: "Xử lý sự cố và bài học"
-weight: 9
+weight: 2
 chapter: false
-pre: "<b>5.9. </b>"
+aliases: ["/vi/5-workshop/5.9-troubleshooting/"]
+pre: "<b>5.5.2. </b>"
 ---
 
 ## Lỗi thực tế và cách khắc phục

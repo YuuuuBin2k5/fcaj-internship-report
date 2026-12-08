@@ -1,8 +1,9 @@
 ---
 title: "Product demo"
-weight: 8
+weight: 1
 chapter: false
-pre: "<b>5.8. </b>"
+aliases: ["/5-workshop/5.8-demo/"]
+pre: "<b>5.5.1. </b>"
 ---
 
 ## Demo link or video

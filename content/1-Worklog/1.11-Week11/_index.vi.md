@@ -1,38 +1,19 @@
 ---
-title: "Tuần 11"
+title: "Worklog Tuần 11"
 weight: 11
 chapter: false
 pre: "<b>1.11. </b>"
 ---
 
-## Thời gian
-
-Từ: chưa cập nhật — Đến: chưa cập nhật.
-
-## Mục tiêu tuần
+### Mục tiêu tuần 11:
 
 Chưa cập nhật.
 
-## Nhật ký hằng ngày
+### Các công việc cần triển khai trong tuần này:
 
-| Ngày | Công việc thực tế | Kết quả / minh chứng | Tài liệu tham khảo |
-| --- | --- | --- | --- |
-| Chưa cập nhật | — | — | — |
-| Chưa cập nhật | — | — | — |
-| Chưa cập nhật | — | — | — |
-| Chưa cập nhật | — | — | — |
-| Chưa cập nhật | — | — | — |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
 
-Ghi ngày thực tế; thêm dòng nếu có hoạt động cuối tuần.
-
-## Kết quả đạt được
-
-Chưa cập nhật.
-
-## Khó khăn và cách giải quyết
-
-Chưa cập nhật.
-
-## Kế hoạch tiếp theo
+### Kết quả đạt được tuần 11:
 
 Chưa cập nhật.

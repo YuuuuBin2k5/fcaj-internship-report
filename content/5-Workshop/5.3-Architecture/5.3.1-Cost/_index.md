@@ -1,8 +1,9 @@
 ---
 title: "Cost estimation and optimization"
-weight: 7
+weight: 1
 chapter: false
-pre: "<b>5.7. </b>"
+aliases: ["/5-workshop/5.7-cost/"]
+pre: "<b>5.3.1. </b>"
 ---
 
 ## Load assumptions and Region

@@ -15,13 +15,13 @@ pre: "<b>4.1. </b>"
 * **Vai trò:** Người tham dự.
 * **Video:** [First Cloud AI Journey: Community Day 31/10](https://www.youtube.com/watch?v=qRSxBAPYttM) trên kênh AWS Study Group.
 
-### Mục đích của sự kiện
+### Mục Đích Của Sự Kiện
 
 * Tìm hiểu các nguồn học và lộ trình tiếp cận AWS.
 * Lắng nghe kinh nghiệm thực tập và phát triển ứng dụng trên AWS.
 * Tìm hiểu ứng dụng AI, serverless, xử lý bất đồng bộ và đóng góp mã nguồn mở.
 
-### Danh sách diễn giả
+### Danh Sách Diễn Giả
 
 * **Minh Tuấn:** Chia sẻ lộ trình học AWS cho người mới.
 * **Đức (Henry):** Chia sẻ về ứng dụng AI trong quy trình phát triển phần mềm.
@@ -30,7 +30,7 @@ pre: "<b>4.1. </b>"
 * **Luong Cam Dao:** Chia sẻ về xử lý bất đồng bộ với Amazon SQS.
 * **Hưng Trần:** Chia sẻ kinh nghiệm đóng góp mã nguồn mở.
 
-### Nội dung nổi bật
+### Nội Dung Nổi Bật
 
 #### Lộ trình học AWS
 
@@ -72,7 +72,7 @@ pre: "<b>4.1. </b>"
 * **Tạo pull request:** Giữ thay đổi rõ ràng, có phạm vi nhỏ để người review dễ kiểm tra.
 * **Duy trì:** Theo dõi thay đổi của dự án, trao đổi với maintainer và đóng góp đều đặn.
 
-### Những gì học được
+### Những Gì Học Được
 
 #### Kiến thức kỹ thuật
 
@@ -81,13 +81,13 @@ pre: "<b>4.1. </b>"
 * IAM cần được cấu hình theo quyền cần thiết cho từng thành phần; hạ tầng có thể được mô tả bằng mã để triển khai nhất quán hơn.
 * Khi dùng AI hỗ trợ phát triển, vẫn cần kiểm thử và xem lại kết quả trước khi đưa vào dự án.
 
-### Ứng dụng vào công việc
+### Ứng Dụng Vào Công Việc
 
 * **Xử lý bất đồng bộ:** Tìm hiểu cách dùng SQS cho tác vụ mất thời gian trong ứng dụng backend.
 * **Giám sát:** Tìm hiểu cách kiểm tra log và thông điệp lỗi khi xử lý thất bại.
 * **Mã nguồn mở:** Bắt đầu từ một issue nhỏ, đọc hướng dẫn đóng góp và thử tái hiện lỗi trước khi đề xuất thay đổi.
 
-### Trải nghiệm trong sự kiện
+### Trải nghiệm trong event
 
 #### Tiếp cận kiến thức từ các phiên chia sẻ
 

@@ -1,8 +1,9 @@
 ---
 title: "Cleanup"
-weight: 10
+weight: 6
 chapter: false
-pre: "<b>5.10. </b>"
+aliases: ["/5-workshop/5.10-cleanup/"]
+pre: "<b>5.6. </b>"
 ---
 
 ## Resource deletion order
