@@ -8,7 +8,3 @@ pre: "<b>5. </b>"
 #### Overview
 
 Workshop topic pending.
-
-#### Content
-
-{{% children depth="1" /%}}
