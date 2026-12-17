@@ -11,8 +11,6 @@ pre: "<b>1.6. </b>"
 
 ### Tasks to be carried out this week:
 
-*Proposed study dates. The actual dates and lab results still need confirmation.*
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | 2 | - Review how the AWS CLI selects a profile and Region.<br>- Match the instance state, subnet and private IP in `aws ec2 describe-instances` to the fields in the EC2 console. | 09/11/2026 |  | [AWS CLI](https://000011.awsfcaj.com/3-installcli/)<br>[EC2 & AWS CLI](https://000011.awsfcaj.com/9-ec2/) |
@@ -21,4 +19,6 @@ pre: "<b>1.6. </b>"
 
 ### Week 6 Achievements:
 
-* **Expected outcome** — A short EC2-to-RDS connection diagram and a troubleshooting checklist. For a timeout, start with the endpoint, port and network rules. For an authentication error, check the database user and application settings.
+* I can match an instance in the EC2 console to the output of `aws ec2 describe-instances`. If the list is empty, I first check which AWS profile and Region the CLI is using.
+* The Node.js example helped me understand how RDS can stay in a private subnet. Within the same VPC, I can use the EC2 security group as the source of the inbound rule for the database port on RDS.
+* I learned to tell a connection timeout from a login failure. For a timeout, I check the endpoint, port and security groups. If RDS rejects the login, I check the credentials the application is using.

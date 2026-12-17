@@ -11,8 +11,6 @@ pre: "<b>1.7. </b>"
 
 ### Tasks to be carried out this week:
 
-*Proposed study dates. The actual dates and lab results still need confirmation.*
-
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | 3 | - Read the example that starts and stops tagged EC2 instances. Separate the code that selects instances from the API calls.<br>- Match those calls to the permissions granted by the Lambda execution role. | 17/11/2026 |  | [Lambda execution role](https://000022.awsfcaj.com/4-createroleforlambda/)<br>[Lambda & EC2](https://000022.awsfcaj.com/5-createlambdafunction/) |
@@ -21,4 +19,6 @@ pre: "<b>1.7. </b>"
 
 ### Week 7 Achievements:
 
-* **Expected outcome** — A sample table using the conversation ID as the partition key and a timestamp plus message ID as the sort key. A separate note should explain how to check the message ID on retry to avoid duplicate writes.
+* The EC2 example showed me how a Lambda function uses tags to select instances. Its IAM role grants permission to call `StartInstances` and `StopInstances`.
+* The case that stood out to me was a function failing just after saving a message. SQS can deliver it again, so I need to check for duplicates using the original message ID when writing to the database.
+* For two messages sent in the same second, I chose the conversation ID as the partition key and combined the timestamp and message ID in the sort key. This keeps the messages distinct and lets me use `Query` to retrieve the conversation history.

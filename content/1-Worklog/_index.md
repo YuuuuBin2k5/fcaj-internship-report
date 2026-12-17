@@ -17,13 +17,13 @@ My worklog covers 12 weeks of the FCAJ internship.
 
 **Week 5:** [FCAJ Community Day and Amazon SQS](1.5-week5/)
 
-**Week 6:** [AWS CLI and EC2 connectivity to RDS](1.6-week6/) (proposed schedule)
+**Week 6:** [AWS CLI and EC2 connectivity to RDS](1.6-week6/)
 
-**Week 7:** [AWS Lambda, SQS and message storage in DynamoDB](1.7-week7/) (proposed schedule)
+**Week 7:** [AWS Lambda, SQS and message storage in DynamoDB](1.7-week7/)
 
 **Week 8:** [OmniInbox – Agent Portal and Customer Simulator](1.8-week8/)
 
-**Week 9:** [Tracing a message from submission to display](1.9-week9/) (proposed schedule)
+**Week 9:** [Tracing a message from submission to display](1.9-week9/)
 
 **Week 10:** [CloudFront configuration and the OmniInbox workspace](1.10-week10/)
 

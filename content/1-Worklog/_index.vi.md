@@ -17,13 +17,13 @@ Nhật ký ghi lại quá trình học và thực hành của em trong 12 tuần
 
 **Tuần 5:** [FCAJ Community Day và Amazon SQS](1.5-week5/)
 
-**Tuần 6:** [AWS CLI và kết nối từ EC2 đến RDS](1.6-week6/) (dự kiến)
+**Tuần 6:** [AWS CLI và kết nối từ EC2 đến RDS](1.6-week6/)
 
-**Tuần 7:** [AWS Lambda, SQS và cách lưu tin nhắn trong DynamoDB](1.7-week7/) (dự kiến)
+**Tuần 7:** [AWS Lambda, SQS và cách lưu tin nhắn trong DynamoDB](1.7-week7/)
 
 **Tuần 8:** [OmniInbox – Hộp thư nhân viên và trình mô phỏng khách hàng](1.8-week8/)
 
-**Tuần 9:** [Theo dõi một tin nhắn từ lúc gửi đến khi hiển thị](1.9-week9/) (dự kiến)
+**Tuần 9:** [Theo dõi một tin nhắn từ lúc gửi đến khi hiển thị](1.9-week9/)
 
 **Tuần 10:** [Cấu hình CloudFront và sắp xếp lại hộp thư OmniInbox](1.10-week10/)
 

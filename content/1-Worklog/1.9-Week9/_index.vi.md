@@ -11,8 +11,6 @@ pre: "<b>1.9. </b>"
 
 ### Các công việc cần triển khai trong tuần này:
 
-*Lịch tự học đề xuất. Ngày học và kết quả thực hành cần được đối chiếu lại.*
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | - Đặt hai tab cạnh nhau và theo dõi một tin thử. Ghi riêng lúc khách bấm gửi, lúc API chấp nhận yêu cầu và lúc hộp thư hiển thị tin.<br>- Tìm hiểu vì sao phản hồi `QUEUED` vẫn chưa đủ để kết luận nhân viên đã nhận tin. | 30/11/2026 |  | [API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html)<br>[Lambda & SQS](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html) |
@@ -21,4 +19,6 @@ pre: "<b>1.9. </b>"
 
 ### Kết quả đạt được tuần 9:
 
-* **Dự kiến** — Một bảng kiểm cho ba trường hợp gồm nhận tin bình thường, nhận lại cùng một tin và mất kết nối. Mỗi trường hợp cần đối chiếu nội dung trên màn hình với lịch sử sau khi tải lại trang.
+* Em phân biệt được thời điểm khách bấm gửi, lúc API trả về `QUEUED` và lúc tin xuất hiện trong hộp thư. Trong OmniInbox, `QUEUED` chỉ cho biết yêu cầu đã vào hàng đợi. Để kiểm tra tin đã đến hay chưa, em cần xem cả phía nhân viên.
+* Khi WebSocket kết nối lại, em có thể đối chiếu mã từng tin trên giao diện với lịch sử lấy qua REST. Nếu chỉ so tổng số tin, em có thể bỏ sót trường hợp một tin bị thiếu và một tin khác hiển thị hai lần.
+* Qua bài CloudWatch, em hiểu cách lọc log theo mã tin để xem quá trình xử lý dừng ở bước nào. Với lỗi lặp lại nhiều lần, em có thể dùng metric filter để đếm lỗi và đặt cảnh báo theo ngưỡng.

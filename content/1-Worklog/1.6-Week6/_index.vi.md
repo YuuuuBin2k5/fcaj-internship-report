@@ -11,8 +11,6 @@ pre: "<b>1.6. </b>"
 
 ### Các công việc cần triển khai trong tuần này:
 
-*Lịch tự học đề xuất. Ngày học và kết quả thực hành cần được đối chiếu lại.*
-
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | - Xem cách chọn profile và Region trong AWS CLI.<br>- Đối chiếu các trường trong kết quả `aws ec2 describe-instances` với thông tin trên EC2 Console, tập trung vào trạng thái máy, subnet và IP riêng. | 09/11/2026 |  | [AWS CLI](https://000011.awsfcaj.com/3-installcli/)<br>[EC2 & AWS CLI](https://000011.awsfcaj.com/9-ec2/) |
@@ -21,4 +19,6 @@ pre: "<b>1.6. </b>"
 
 ### Kết quả đạt được tuần 6:
 
-* **Dự kiến** — Một sơ đồ ngắn mô tả đường kết nối từ EC2 đến RDS và bảng kiểm theo từng lỗi. Với lỗi hết thời gian chờ, kiểm tra địa chỉ, cổng và quyền truy cập mạng trước. Với lỗi xác thực, kiểm tra tài khoản và cấu hình ứng dụng.
+* Em biết cách tìm đúng máy EC2 trên Console từ kết quả của lệnh `aws ec2 describe-instances`. Nếu danh sách máy trả về trống, em kiểm tra lại profile và Region đang dùng trước.
+* Qua ví dụ kết nối Node.js với RDS, em hiểu vì sao có thể để cơ sở dữ liệu trong subnet riêng. Trong cùng VPC, em có thể dùng Security Group của EC2 làm nguồn cho quy tắc mở cổng cơ sở dữ liệu trên RDS.
+* Em phân biệt được hai lỗi khi ứng dụng kết nối đến RDS. Nếu kết nối hết thời gian chờ, em kiểm tra endpoint, cổng và Security Group. Nếu RDS báo sai thông tin đăng nhập, em kiểm tra tài khoản mà ứng dụng đang dùng.
