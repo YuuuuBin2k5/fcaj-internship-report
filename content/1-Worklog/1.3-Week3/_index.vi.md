@@ -14,10 +14,9 @@ pre: "<b>1.3. </b>"
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 4 | - Đọc khái niệm VPC, CIDR và subnet; phân biệt public subnet với private subnet.<br>- Tìm hiểu route table, Internet Gateway, Security Group và Network ACL.<br>- Theo hướng dẫn tạo VPC, subnet, Internet Gateway và route table; kiểm tra cấu hình và ghi chú. | 21/10/2026 | 21/10/2026 | [Amazon VPC — phần cơ bản](https://000003.awsfcaj.com/) |
+| 4 | - Đọc sơ đồ mạng trong bài Amazon VPC và đối chiếu dải CIDR của VPC với từng subnet.<br>- Theo dõi các bước tạo VPC, chia subnet, gắn Internet Gateway và liên kết bảng định tuyến với subnet.<br>- So sánh vị trí lọc lưu lượng của Security Group và Network ACL trên sơ đồ. | 21/10/2026 | 21/10/2026 | [Amazon VPC — phần cơ bản](https://000003.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 3:
 
-* Dự kiến hiểu vai trò của VPC, subnet, route table và Internet Gateway.
-* Dự kiến phân biệt được Security Group với Network ACL ở mức cơ bản.
-* Phạm vi tuần này tập trung vào VPC cơ bản; kết quả tạo mạng cần xác nhận theo thực hành.
+* Em biết cách đọc dải CIDR của VPC và xác định phần địa chỉ dành cho từng subnet. Để nhận biết public subnet, em tìm đường định tuyến trực tiếp tới Internet Gateway trong bảng định tuyến của subnet đó.
+* Em phân biệt được hai nơi cần kiểm tra khi kết nối bị chặn. Security Group áp dụng cho giao diện mạng của máy, còn Network ACL áp dụng cho cả subnet.

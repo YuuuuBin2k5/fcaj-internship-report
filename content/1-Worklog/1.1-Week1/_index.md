@@ -7,20 +7,20 @@ pre: "<b>1.1. </b>"
 
 ### Week 1 Objectives:
 
-* Get familiar with FCAJ learning resources and the AWS Console.
+* Find the FCAJ labs and learn to navigate the AWS Management Console.
 * Learn about Free Tier, account registration, and cost monitoring.
 
 ### Tasks to be carried out this week:
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | - Explore FCAJ resources and read the Free Tier overview.<br>- Read the registration steps and create an AWS account.<br>- Explore the Console and note topics for further study. | 05/10/2026 | 05/10/2026 | [FCAJ resources](https://hcm-rules.awsfcaj.com/2-instructions/2.1-document/) · [AWS account setup](https://000001.awsfcaj.com/) |
-| 3 | - Review the Free and Paid plans and credit conditions.<br>- Learn about Regions, Availability Zones, and service categories in the learning roadmap.<br>- Practice finding services in the Console and take notes. | 06/10/2026 | 06/10/2026 | [AWS Free Tier](https://000001.awsfcaj.com/) |
-| 5 | - Read about cost management and AWS Budgets.<br>- Study cost budget setup, alert thresholds, and notification email settings.<br>- Note how to check credits and usage in Billing. | 08/10/2026 | 08/10/2026 | [AWS Budgets](https://000007.awsfcaj.com/) · [Free Tier and costs](https://000001.awsfcaj.com/) |
-| 6 | - Read about credit-consuming services and resource cleanup.<br>- Review Console and Billing topics and revisit unclear sections.<br>- Summarize the first week and preview the IAM introduction. | 09/10/2026 | 09/10/2026 | [Free Tier guide](https://000001.awsfcaj.com/) · [IAM introduction](https://000002.awsfcaj.com/) |
+| 2 | - Found the FCAJ learning materials and read the AWS Free Tier overview.<br>- Followed the registration guide, created my AWS account and signed in to the console. | 05/10/2026 | 05/10/2026 | [FCAJ resources](https://hcm-rules.awsfcaj.com/2-instructions/2.1-document/) · [AWS account setup](https://000001.awsfcaj.com/) |
+| 3 | - Compared the credit terms of the Free and Paid plans.<br>- Read about the relationship between Regions and Availability Zones and looked up services from the FCAJ learning path in the console. | 06/10/2026 | 06/10/2026 | [AWS Free Tier](https://000001.awsfcaj.com/) |
+| 5 | - Reviewed where to find charges and remaining credits in Billing.<br>- Read the AWS Budgets example, focusing on the alert threshold and the email recipient. | 08/10/2026 | 08/10/2026 | [AWS Budgets](https://000007.awsfcaj.com/) · [Free Tier and costs](https://000001.awsfcaj.com/) |
+| 6 | - Reviewed which resources can continue to incur charges after a lab and how to clean them up.<br>- Summarised my Free Tier notes and read the introduction to IAM. | 09/10/2026 | 09/10/2026 | [Free Tier guide](https://000001.awsfcaj.com/) · [IAM introduction](https://000002.awsfcaj.com/) |
 
 ### Week 1 Achievements:
 
-* Successfully created an AWS account on 5 October 2026.
-* Expected after self-study: find FCAJ resources, distinguish the Free Tier plans, and check credits.
-* Expected to understand cost alert setup; budget creation has not been confirmed.
+* I created my AWS account on 5 October 2026 and learned how to find services in the AWS Management Console.
+* When comparing the Free and Paid plans, I focused on how each plan handles credits. I also learned where to find my remaining credits and current charges in Billing.
+* The AWS Budgets guide helped me understand how to choose a spending threshold and where the email alert goes when costs reach it.

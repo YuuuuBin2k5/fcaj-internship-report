@@ -18,5 +18,5 @@ pre: "<b>1.10. </b>"
 
 ### Week 10 Achievements:
 
-* I put the conversation details and handover controls alongside the reply box so the agent can still see the latest messages during a handover.
+* I moved the conversation details and handover button next to the reply box. Agents can now read the latest messages while passing a conversation to a colleague.
 * The build check now flags a REST URL that points directly to API Gateway. The team can catch that configuration error locally before packaging the frontend.

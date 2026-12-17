@@ -17,5 +17,5 @@ pre: "<b>1.5. </b>"
 
 ### Kết quả đạt được tuần 5:
 
-* Em đã hoàn thành [bài thu hoạch FCAJ Community Day](../../4-eventparticipated/4.1-event1/). Ví dụ em nhớ nhất là người dùng có thể nhận phản hồi ngay khi hệ thống tiếp nhận yêu cầu, còn phần xử lý AI tiếp tục ở phía sau.
-* Nếu bên xử lý chưa xóa tin khỏi hàng đợi khi hết thời gian ẩn, tin có thể được nhận lại. Em hiểu thêm vì sao cần tính đến trường hợp cùng một tác vụ chạy hai lần.
+* Em đã hoàn thành [bài thu hoạch FCAJ Community Day](../../4-eventparticipated/4.1-event1/). Em nhớ nhất ví dụ về tác vụ AI mất nhiều thời gian. Ứng dụng có thể báo cho người dùng biết yêu cầu đã vào hàng đợi trong lúc hệ thống tiếp tục xử lý.
+* Qua phần *visibility timeout*, em hiểu vì sao cùng một tin có thể được xử lý hai lần. Nếu hết thời gian này mà tiến trình xử lý vẫn chưa xóa tin khỏi hàng đợi, SQS có thể giao lại tin đó.

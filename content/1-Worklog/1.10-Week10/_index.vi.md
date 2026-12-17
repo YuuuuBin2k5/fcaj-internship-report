@@ -18,5 +18,5 @@ pre: "<b>1.10. </b>"
 
 ### Kết quả đạt được tuần 10:
 
-* Em đã đưa phần xem thông tin hội thoại và bàn giao vào cùng màn hình với khung trả lời. Khi đổi người phụ trách, nhân viên vẫn xem được những tin vừa trao đổi.
-* Nếu cấu hình REST trỏ thẳng tới API Gateway, bước kiểm tra sẽ báo lỗi trước khi đóng gói giao diện. Nhờ vậy nhóm có thể phát hiện nhầm địa chỉ ngay trên máy.
+* Em đặt thông tin hội thoại và nút bàn giao ngay cạnh khung trả lời. Nhờ vậy, nhân viên vẫn đọc được các tin gần nhất trong lúc chuyển hội thoại cho người khác.
+* Em bổ sung bước kiểm tra URL trước khi build. Nếu nhập nhầm địa chỉ API Gateway vào cấu hình REST thay vì URL CloudFront của nhóm, em thấy lỗi ngay trên máy.

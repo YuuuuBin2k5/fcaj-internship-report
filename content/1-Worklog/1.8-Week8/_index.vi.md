@@ -7,7 +7,7 @@ pre: "<b>1.8. </b>"
 
 ### Mục tiêu tuần 8:
 
-* Dựng bản chạy trên máy để nhóm thử gửi và nhận tin ở hai phía. Xử lý tình huống hai nhân viên cùng thao tác trên một hội thoại.
+* Làm bản mô phỏng để nhóm thử nhắn tin ở cả vai trò khách hàng và nhân viên. Xử lý tình huống hai nhân viên cùng thao tác trên một hội thoại.
 
 ### Các công việc cần triển khai trong tuần này:
 
@@ -18,5 +18,5 @@ pre: "<b>1.8. </b>"
 
 ### Kết quả đạt được tuần 8:
 
-* Em đã bàn giao bản mô phỏng chạy trên máy. Khi mở hai tab cùng trình duyệt, nhóm có thể gửi tin từ phía khách rồi trả lời từ hộp thư nhân viên. Dữ liệu của bản này được chia sẻ giữa các tab.
-* Bản bàn giao ngày 27/11 có 18 bài kiểm thử đơn vị, cả 18 đều đạt. Phần kết nối đến AWS cần được kiểm tra riêng khi có cấu hình của nhóm.
+* Em đã bàn giao bản mô phỏng cho nhóm. Hai tab trong cùng trình duyệt dùng chung dữ liệu nên một người có thể vừa gửi câu hỏi từ Customer Simulator, vừa mở Agent Portal để trả lời.
+* Cả 18 bài kiểm thử đơn vị của bản ngày 27/11 đều đạt. Ở thời điểm bàn giao, em mới kiểm tra trên máy với dữ liệu mô phỏng.

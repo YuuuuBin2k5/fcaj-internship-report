@@ -17,5 +17,5 @@ pre: "<b>1.5. </b>"
 
 ### Week 5 Achievements:
 
-* I finished my [FCAJ Community Day report](../../4-eventparticipated/4.1-event1/). The example that stuck with me was an application that acknowledges a request while an AI task continues in the background.
+* I finished my [FCAJ Community Day report](../../4-eventparticipated/4.1-event1/). The example I remember best was an app that lets the user know a request has been queued while an AI task runs in the background.
 * If a worker has not deleted a message when the visibility timeout expires, another worker can receive it. That helped me understand why a task might run twice.

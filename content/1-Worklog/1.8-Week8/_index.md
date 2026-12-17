@@ -19,4 +19,4 @@ pre: "<b>1.8. </b>"
 ### Week 8 Achievements:
 
 * I packaged a local demo so the team could send a message as a customer and reply as an agent. The two tabs share mock data in the same browser.
-* All 18 unit tests in the 27 November handoff passed. The AWS connection still needed a separate check with the team’s configuration.
+* All 18 unit tests in the 27 November handoff passed. At that point I had only checked the local build with mock data.
