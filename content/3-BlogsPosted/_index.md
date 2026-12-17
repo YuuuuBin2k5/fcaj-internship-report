@@ -9,7 +9,8 @@ pre: "<b>3. </b>"
 
 Our team compared two configurations for an online store in the Singapore Region using AWS Pricing Calculator. Four changes brought the estimated monthly cost down from **USD 62.26 to USD 12.73**. The article explains why we also chose DynamoDB on-demand capacity despite a USD 0.37 increase.
 
-### [Blog 2](3.2-blog2/)
+### [Blog 2 – The frontend works, so why is the API returning HTML?](3.2-blog2/)
 
+A product request returns `200 OK`, yet React fails to parse the JSON. Our team traces the response from API Gateway through CloudFront to explain why the browser receives `index.html` and how to preserve API errors when the frontend and API share a domain.
 
 ### [Blog 3](3.3-blog3/)
