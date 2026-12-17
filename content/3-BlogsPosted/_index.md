@@ -13,4 +13,6 @@ Our team compared two configurations for an online store in the Singapore Region
 
 A product request returns `200 OK`, yet React fails to parse the JSON. Our team traces the response from API Gateway through CloudFront to explain why the browser receives `index.html` and how to preserve API errors when the frontend and API share a domain.
 
-### [Blog 3](3.3-blog3/)
+### [Blog 3 – How Amazon CloudFront reduces origin load during a game launch like GTA VI](3.3-blog3/)
+
+If 10,000 players request the same chunk of a game while the cache is empty, how many requests reach the origin? Our team looks at traffic from the GTA VI launch and uses an AWS example to explain how CloudFront combines requests and caches data across multiple tiers to reduce the load on Amazon S3.
