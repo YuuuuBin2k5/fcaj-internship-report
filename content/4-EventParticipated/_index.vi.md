@@ -17,10 +17,20 @@ pre: "<b>4. </b>"
 
 ### [Event 2](4.2-event2/)
 
-&emsp;**Tên sự kiện:**
+&emsp;**Tên sự kiện:** AWS Student Community Day Vietnam 2026
 
-&emsp;**Thời gian:**
+&emsp;**Thời gian:** 09:00–11:30 (GMT+7), 21/11/2026
 
-&emsp;**Địa điểm:**
+&emsp;**Địa điểm:** Bitexco Financial Tower, TP. Hồ Chí Minh
 
-&emsp;**Vai trò trong sự kiện:**
+&emsp;**Vai trò trong sự kiện:** Người tham dự
+
+### [Event 3](4.3-event3/)
+
+&emsp;**Tên sự kiện:** AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City
+
+&emsp;**Thời gian:** 09:00–12:00 (GMT+7), 05/12/2026
+
+&emsp;**Địa điểm:** Bitexco Financial Tower, TP. Hồ Chí Minh
+
+&emsp;**Vai trò trong sự kiện:** Người tham dự
