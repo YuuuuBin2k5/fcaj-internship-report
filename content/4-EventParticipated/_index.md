@@ -33,4 +33,4 @@ pre: "<b>4. </b>"
 
 &emsp;**Location:** Bitexco Financial Tower, Ho Chi Minh City
 
-&emsp;**Role:** Attendee
+&emsp;**Role:** Attendee and Mini-Hackathon participant (Frontend)

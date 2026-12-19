@@ -33,4 +33,4 @@ pre: "<b>4. </b>"
 
 &emsp;**Địa điểm:** Bitexco Financial Tower, TP. Hồ Chí Minh
 
-&emsp;**Vai trò trong sự kiện:** Người tham dự
+&emsp;**Vai trò trong sự kiện:** Người tham dự và thí sinh Mini-Hackathon (phụ trách Frontend)

@@ -12,7 +12,8 @@ pre: "<b>4.3. </b>"
 * **Event:** AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City
 * **Date and time:** Saturday, 5 December 2026, 09:00–12:00 (GMT+7).
 * **Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City.
-* **Role:** Attendee.
+* **Role:** Attendee and Mini-Hackathon participant (Frontend).
+* **Team project:** [Take Ownership Web Shop](https://github.com/truongvi-ute/take-ownership) — built with **Nguyễn Đoàn Trường Vĩ** (Backend) and **Đào Nguyễn Nhật Anh** (Frontend).
 * **Event page:** [AWS re:Invent 2026 Watch & Build Party - Ho Chi Minh City](https://luma.com/2ji5zv18) on Luma.
 * **Video:** [AWS Re:invent Watch and Build Party](https://www.youtube.com/watch?v=khOaNuF2U58) on the AWS Study Group channel.
 
@@ -45,11 +46,17 @@ pre: "<b>4.3. </b>"
 * The live demo configured an MCP server directly through chat (such as Figma MCP) and showed switching the underlying **Agent Harness** in Settings (for example Claude Code, OpenCode with local models, or Amazon Ergo) without losing the active session when credits run low.
 * **Kiro Bot** acted as an orchestrator that spins up clean, isolated sub-sessions (such as web research) instead of crowding one thread with unrelated noise. The demo also covered workspace permission modes (`Normal`, `Read-only`, `Yolo`) and saved *Memory / Lessons Learned*.
 
-#### Build Time – 90-minute Mini-Hackathon and Lucky Draw
+#### Build Time – The 90-minute Take Ownership challenge
 
-* Teams of 2–5 (or solo participants) used a **Preparation GitHub** starter repository containing Markdown workflow guides and reusable skills (including an architecture-diagram skill) to build a full-stack application (frontend, backend, simple APIs, deployable on the AWS free tier) within the **50-credit** cap.
-* Teams submitted a same-day GitHub repository link and a LinkedIn or AWS Builder Center post with the event hashtag via Google Form for post-event judging (around 51 entries recorded before closing).
+* The official brief challenged teams to build **Take Ownership**, an online shop for refurbished laptops, phones, and tablets using **Kiro** with the **AgentWorks** workflow (two-phase **Define** / **Deliver** with `.kiro/steering/` and `agentworks-docs/`) on a fixed stack: **React 18 + TypeScript + Vite** (frontend), **Python 3.12 + FastAPI + SQLite/SQLAlchemy Core** (backend), and four root commands (`npm install`, `npm run dev`, `npm run seed`, and `npm test` running Vitest, pytest, and Playwright E2E) within the 90-minute window and 50-credit cap.
+* Teams submitted a public GitHub repository with same-day commits, a `SUBMISSION.md` summary, and a LinkedIn or AWS Builder Center post with the event hashtag via Google Form for post-event judging (around 51 entries recorded before closing).
 * The morning wrapped up with an energetic **Duck Race** Lucky Draw and swag distribution including water bottles, PopSockets, tote bags, and Student Builder Group t-shirts.
+
+#### Building the Frontend for Take Ownership
+
+* **Team split:** I collaborated with **Nguyễn Đoàn Trường Vĩ** in the shared [take-ownership](https://github.com/truongvi-ute/take-ownership) repository — Trường Vĩ owned the backend APIs (FastAPI, inventory checks, and shipping rules), while I owned the user interface (React, TypeScript, Vite) and integrated changes via branches and pull requests.
+* **Storefront and admin screens:** Delivered the required pages including `Home` (a 10-device sample catalog with `GradeBadge` condition labels, battery percentage, search, category/grade filters, and sold-out states), `ProductPage` (battery bar, stock count, and quantity selector), `CartPage` (header item counter, subtotal, and shipping fee: free from `500,000 VND`, `30,000 VND` below that), `CheckoutPage` (required-field validation) and `ConfirmationPage` (order code and total), plus `AdminProducts` and `AdminOrders`.
+* **Integration fixes and submission scope:** During the sprint, we continuously verified the frontend–backend contract to resolve real bugs including the `/api` prefix, duplicate `/images/` paths, a `URLSearchParams` bug that emptied the product list, and a category filter slug mismatch (`may-tinh-bang`), then verified the app with `npm test` (Vitest for money formatting, backend pytest, and end-to-end Playwright ordering). Per `SUBMISSION.md`, all mandatory features were finished inside the 90-minute submission window; extras such as `localStorage` cart persistence, `OrderLookup`, `AdminOverview`, a 404 page, and visual polish were refined after the main deadline.
 
 ### Key Takeaways
 
@@ -63,13 +70,13 @@ The goldfish slide explained why a long conversation gradually drifts away from 
 
 #### Staying disciplined under time and resource limits
 
-Working against a 90-minute clock and a 50-credit ceiling pushes teams to pick essential features first, break tasks into isolated chunks, and use credits deliberately. Reserving time at the end to verify that the integrated parts actually work matters just as much as writing code quickly.
+Working against a 90-minute clock and a 50-credit ceiling forced our team to lock down mandatory user flows before touching optional features. Building Take Ownership showed firsthand that aligning API and URL contracts between frontend and backend early avoids last-minute integration blockers and preserves time to run `npm test` against the real ordering flow.
 
 ### Applying to Work
 
-* **Saving configuration and checks as repository files:** I followed the *everything saved to files* principle when finalizing the Sydney (`ap-southeast-2`) configuration, keeping the pre-build CloudFront `/prod` URL check in [Week 10](../../1-worklog/1.10-week10/), and documenting the frontend setup bilingually in [Week 11](../../1-worklog/1.11-week11/) instead of relying on scattered chat messages.
+* **Saving configuration and checks as repository files:** I followed the *everything saved to files* principle when finalizing the Sydney (`ap-southeast-2`) configuration, keeping the pre-build CloudFront `/prod` URL check in [Week 10](../../1-worklog/1.10-week10/), and documenting the frontend setup bilingually in [Week 11](../../1-worklog/1.11-week11/) instead of relying on scattered chat messages. Catching the `/api` prefix, query-parameter, and category-slug mismatches on Take Ownership reinforced my habit of validating URL contracts up front for OmniInbox.
 * **Keeping changes small and verifying before moving on:** While fixing fragile Agent Portal behaviors in [Week 11](../../1-worklog/1.11-week11/) — preserving drafts on `409`, checking conversation versions before writes, and deduplicating replies when WebSocket events arrive before HTTP responses — I isolated each change so it was easier to review without breaking adjacent flows.
-* **Backing each step with automated checks:** I paired AI-DLC's step-by-step approval mindset with the Playwright `MF-01` through `MF-11` suite and 82 unit tests in [Week 11](../../1-worklog/1.11-week11/), verifying every interface change against real test output.
+* **Backing each step with automated checks:** Extending the end-to-end Playwright ordering test from Take Ownership and AI-DLC's step-by-step approval mindset, I paired the Playwright `MF-01` through `MF-11` suite with 82 unit tests in [Week 11](../../1-worklog/1.11-week11/), verifying every interface change against real test output.
 
 ### Event Experience
 
@@ -77,9 +84,9 @@ Working against a 90-minute clock and a 50-credit ceiling pushes teams to pick e
 
 During the *Kiro & AI-DLC* talk, the goldfish slide got an immediate laugh across the room because it matched what happens in everyday coding when a single AI thread grows too long. Watching Tịnh spin up isolated sub-sessions in Kiro Bot and switch `Agent Harness` inside Settings gave me a much clearer mental model for running AI tooling as a controlled workflow instead of letting one chat turn messy.
 
-#### The Build Time atmosphere and Lucky Draw at Bitexco
+#### Ninety minutes of Build Time with Trường Vĩ and the Lucky Draw
 
-Spending Saturday morning, 5 December, on the 26th floor of Bitexco — right between [Week 9](../../1-worklog/1.9-week9/) and [Week 10](../../1-worklog/1.10-week10/) of the internship — was a great change of pace. I enjoyed watching teams balance the 90-minute countdown against their remaining 50 credits, followed by the lively Duck Race Lucky Draw and photos with friends holding re:Invent 2026 swag before entering the final stretch of OmniInbox integration.
+Saturday morning, 5 December, on the 26th floor of Bitexco — right between [Week 9](../../1-worklog/1.9-week9/) and [Week 10](../../1-worklog/1.10-week10/) of the internship — was a memorable sprint as **Nguyễn Đoàn Trường Vĩ** and I built **Take Ownership** in 90 minutes. We divided backend and frontend cleanly on the shared GitHub repository, opening branches and pull requests to wire the UI to the API. The tensest yet most rewarding moment was hunting down the `/api` prefix, duplicate `/images/` path, `URLSearchParams` bug, and `may-tinh-bang` slug mismatch right before finalizing `SUBMISSION.md`, then watching the entire checkout flow pass end to end. Afterward, the lively Duck Race Lucky Draw and photos with friends holding re:Invent 2026 swag closed out our three community events before the final two-week push on OmniInbox.
 
 #### Some event photos
 
