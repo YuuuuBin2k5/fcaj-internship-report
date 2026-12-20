@@ -20,3 +20,6 @@ pre: "<b>1.11. </b>"
 
 * I moved the conversation details and handover button next to the reply box. Agents can now read the latest messages while passing a conversation to a colleague.
 * The build check now flags a REST URL that points directly to API Gateway. The team can catch that configuration error locally before packaging the frontend.
+* **Bilingual navigation.** When following a link from the index, I need to check the week number, topic and language on the destination page. A working link can still take a reader from Vietnamese to English by mistake.
+* **Connection settings.** I check the HTTPS address for REST through CloudFront, including the `/prod` path, separately from the `wss://` address for WebSocket. If the inbox loads the history but receives no live updates, I would check the WebSocket connection first.
+* **Runtime mode.** The [configuration tests](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/commit/afe1124068523517f790528e62684f888f8c868e) also cover accidentally leaving mock mode enabled. Otherwise the team could see sample messages in the inbox and mistake them for evidence of an AWS connection.

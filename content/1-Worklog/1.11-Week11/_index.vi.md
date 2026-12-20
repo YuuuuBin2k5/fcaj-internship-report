@@ -20,3 +20,6 @@ pre: "<b>1.11. </b>"
 
 * Em đặt thông tin hội thoại và nút bàn giao ngay cạnh khung trả lời. Nhờ vậy, nhân viên vẫn đọc được các tin gần nhất trong lúc chuyển hội thoại cho người khác.
 * Em bổ sung bước kiểm tra URL trước khi build. Nếu nhập nhầm địa chỉ API Gateway vào cấu hình REST thay vì URL CloudFront của nhóm, em thấy lỗi ngay trên máy.
+* **Kiểm tra tài liệu song ngữ.** Khi thử liên kết từ mục lục đến một tuần, em cần đối chiếu cả số tuần, nội dung và ngôn ngữ của trang đích. Một đường dẫn mở bình thường vẫn có thể đưa người đọc từ bản tiếng Việt sang bản tiếng Anh.
+* **Địa chỉ kết nối.** Khi kiểm tra cấu hình, em tách địa chỉ HTTPS dùng cho REST qua CloudFront với đường dẫn `/prod` và địa chỉ `wss://` dùng cho WebSocket. Nếu hộp thư tải được lịch sử nhưng không hiện tin mới, em sẽ kiểm tra kết nối WebSocket trước.
+* **Chế độ chạy.** [Bài kiểm thử cấu hình](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/commit/afe1124068523517f790528e62684f888f8c868e) còn kiểm tra trường hợp quên tắt chế độ mô phỏng. Nếu bỏ qua bước này, nhóm có thể nhìn thấy tin nhắn thử trên màn hình và nhầm rằng ứng dụng đã kết nối với AWS.

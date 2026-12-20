@@ -20,3 +20,6 @@ pre: "<b>1.4. </b>"
 
 * I learned to read a VPC’s CIDR block and identify the address range assigned to each subnet. To tell whether a subnet is public, I check its route table for a route to an internet gateway.
 * I learned where to look when traffic is blocked. A security group controls traffic at the network interface, while a network ACL applies to the entire subnet.
+* **Address ranges.** In a `10.0.0.0/16` VPC, the subnets `10.0.1.0/24` and `10.0.2.0/24` fit within the VPC without overlapping. A third range of `10.0.1.128/25` would overlap the first subnet.
+* **Following a packet.** For an EC2 instance with a public IPv4 address, I would start with its subnet and find the route table that subnet actually uses. Attaching an internet gateway to the VPC alone does not tell me whether the subnet has a route to it.
+* **Applying this to [Node.js on EC2](../1.5-week5/).** If SSH works but the browser cannot reach the app, I would first test the app on the instance. If it responds, I would compare its listening port with the inbound rules. SSH and the app can use different ports.

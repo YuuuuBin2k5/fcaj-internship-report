@@ -23,3 +23,5 @@ pre: "<b>1.3. </b>"
 * Qua ví dụ `AdminGroup` và `AdminUser`, em hiểu cách cấp cùng một bộ quyền cho nhiều người. Khi thêm một IAM user vào nhóm, người đó được hưởng các quyền mà policy của nhóm cho phép.
 * Khi đọc một policy, em xem `Effect` để biết quy tắc cho phép hay từ chối, sau đó đối chiếu `Action` với `Resource` để biết thao tác đó áp dụng cho tài nguyên nào.
 * Phần Switch Role giúp em phân biệt hai câu hỏi dễ nhầm. Trust policy xác định ai được phép đảm nhận role, còn permissions policy quy định những thao tác được phép thực hiện với role đó.
+* **Đọc một yêu cầu bị từ chối.** Ví dụ, nếu người dùng xem được danh sách máy EC2 nhưng không bật được máy, em sẽ kiểm tra riêng quyền cho thao tác bật máy. Việc xem được danh sách chỉ xác nhận quyền đọc.
+* **Phân biệt hai thời điểm kiểm tra quyền.** Nếu không chuyển được sang role, em sẽ xem ai được phép sử dụng role đó. Nếu đã chuyển được nhưng vẫn không bật được EC2, em sẽ xem các quyền của phiên hiện tại. Đây cũng là cách đọc [ví dụ Lambda điều khiển EC2 ở tuần 8](../1.8-week8/).

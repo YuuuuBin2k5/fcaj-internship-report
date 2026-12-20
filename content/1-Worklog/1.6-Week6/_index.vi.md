@@ -19,3 +19,6 @@ pre: "<b>1.6. </b>"
 
 * Em đã hoàn thành [bài thu hoạch FCAJ Community Day](../../4-eventparticipated/4.1-event1/). Em nhớ nhất ví dụ về tác vụ AI mất nhiều thời gian. Ứng dụng có thể báo cho người dùng biết yêu cầu đã vào hàng đợi trong lúc hệ thống tiếp tục xử lý.
 * Qua phần *visibility timeout*, em hiểu vì sao cùng một tin có thể được xử lý hai lần. Nếu hết thời gian này mà tiến trình xử lý vẫn chưa xóa tin khỏi hàng đợi, SQS có thể giao lại tin đó.
+* **Thời gian xử lý.** Giả sử hàng đợi ẩn tin trong 30 giây nhưng tác vụ AI cần 45 giây. Từ giây thứ 30, một tiến trình khác có thể nhận tin khi tiến trình đầu vẫn đang làm việc. Đây là lý do em cần so sánh thời gian ẩn tin với thời gian xử lý thực tế.
+* **Xử lý tin nhận lại.** Nếu kết quả đã được lưu nhưng tiến trình dừng trước khi xóa tin khỏi hàng đợi, lần nhận sau cần kiểm tra mã yêu cầu trước khi ghi thêm kết quả. Với ứng dụng nhắn tin, em sẽ kiểm tra cả số lần một tin xuất hiện trong lịch sử.
+* **Tách tin lỗi.** Khi cấu hình hàng đợi lỗi (DLQ), cần phân biệt lỗi tạm thời với lỗi dữ liệu. Nếu tin thiếu trường bắt buộc, gửi lại nguyên nội dung nhiều lần cũng không bổ sung được trường đó. Trước khi xử lý lại, cần tìm nguyên nhân và kiểm tra xem lần trước đã lưu kết quả hay chưa.

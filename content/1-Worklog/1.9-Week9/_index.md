@@ -20,3 +20,6 @@ pre: "<b>1.9. </b>"
 
 * I packaged a local demo so the team could send a message as a customer and reply as an agent. The two tabs share mock data in the same browser.
 * All 18 unit tests in the 27 November handoff passed. At that point I had only checked the local build with mock data.
+* **Reply permissions.** Another tab can change the assignment after an agent opens the inbox. The app needs to check ownership again before sending and tell the agent when a `409` response means someone else has claimed the conversation.
+* **Delivery status.** In the [mock tests](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/commit/07f6a83f7c28e733c04db2415e5b67695a8e18bf), an HTTP `200` response can still carry a `FAILED` status. When testing a retry, I need to compare the `messageId` values to tell whether the app updated the original message or created a duplicate.
+* **Limits of local testing.** Checking the SAM template can catch missing resource declarations. Verifying that a message actually passed through the queue and reached the Portal required the [Week 12 AWS tests](../1.12-week12/).
