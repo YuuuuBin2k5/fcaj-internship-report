@@ -80,9 +80,9 @@ Qua phần chia sẻ về AI và mã nguồn mở, em học được cách trìn
 
 ### Ứng Dụng Vào Công Việc
 
-* **Theo dõi một tin nhắn.** Khi làm OmniInbox ở các tuần sau, em xác định [ba mốc cần theo dõi](../../1-worklog/1.9-week9/) từ Customer Simulator đến Agent Portal. Đó là lúc khách bấm gửi, lúc API trả về `QUEUED` và lúc nhân viên nhìn thấy tin. Nếu chỉ đo đến lúc API phản hồi, em sẽ bỏ qua thời gian người nhận còn phải chờ.
+* **Theo dõi một tin nhắn.** Khi làm OmniInbox ở các tuần sau, em xác định [ba mốc cần theo dõi](../../1-worklog/1.10-week10/) từ Customer Simulator đến Agent Portal. Đó là lúc khách bấm gửi, lúc API trả về `QUEUED` và lúc nhân viên nhìn thấy tin. Nếu chỉ đo đến lúc API phản hồi, em sẽ bỏ qua thời gian người nhận còn phải chờ.
 * **Kiểm tra tin bị lặp.** Trong bản mô phỏng, em gặp trường hợp một câu trả lời xuất hiện hai lần khi sự kiện WebSocket về trước phản hồi HTTP. Em đối chiếu mã tin nhắn và kiểm tra lại lịch sử sau khi tải lại trang. Cách này còn giúp phát hiện trường hợp tổng số tin vẫn đúng nhưng một tin bị thiếu và một tin khác bị lặp.
-* **Viết kịch bản kiểm thử.** Trong [tuần 11](../../1-worklog/1.11-week11/), em dùng Playwright để mô phỏng hai nhân viên cùng nhận một hội thoại. Ngoài việc kiểm tra phản hồi `409`, em còn kiểm tra xem người bị từ chối nhận hội thoại có giữ được nội dung đang gõ hay không.
+* **Viết kịch bản kiểm thử.** Trong [tuần 12](../../1-worklog/1.12-week12/), em dùng Playwright để mô phỏng hai nhân viên cùng nhận một hội thoại. Ngoài việc kiểm tra phản hồi `409`, em còn kiểm tra xem người bị từ chối nhận hội thoại có giữ được nội dung đang gõ hay không.
 
 ### Trải nghiệm trong event
 
@@ -94,7 +94,7 @@ Qua phần chia sẻ về AI và mã nguồn mở, em học được cách trìn
 
 Em nhớ nhất ví dụ dùng SQS cho tác vụ tạo nội dung bằng Amazon Bedrock. Lúc nghe đến trạng thái `pending`, em thắc mắc nếu chương trình đã nhận việc nhưng dừng giữa chừng thì yêu cầu của người dùng sẽ đi đâu.
 
-Khi viết lại nội dung buổi chia sẻ trong [Worklog tuần 5](../../1-worklog/1.5-week5/), em đọc thêm về *visibility timeout*. Em hiểu rằng nếu tiến trình chưa xóa tin trước khi hết thời gian này, SQS có thể giao lại tin. Từ đó, mỗi khi xem một luồng xử lý bất đồng bộ, em thường tự hỏi nếu cùng một yêu cầu được xử lý hai lần thì người dùng sẽ thấy gì.
+Khi viết lại nội dung buổi chia sẻ trong [Worklog tuần 6](../../1-worklog/1.6-week6/), em đọc thêm về *visibility timeout*. Em hiểu rằng nếu tiến trình chưa xóa tin trước khi hết thời gian này, SQS có thể giao lại tin. Từ đó, mỗi khi xem một luồng xử lý bất đồng bộ, em thường tự hỏi nếu cùng một yêu cầu được xử lý hai lần thì người dùng sẽ thấy gì.
 
 #### Một số hình ảnh khi tham gia sự kiện
 

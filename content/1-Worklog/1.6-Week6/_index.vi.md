@@ -5,21 +5,17 @@ chapter: false
 pre: "<b>1.6. </b>"
 ---
 
-### Mục tiêu tuần 6:
+### Mục tiêu tuần 6
 
-* Tìm lại thông tin máy EC2 bằng AWS CLI và tìm hiểu cách ứng dụng Node.js ở tuần 4 kết nối tới RDS trong cùng VPC.
+* Tổng hợp các phiên chia sẻ tại FCAJ Community Day ngày 31/10. Em muốn hiểu vì sao ứng dụng cần hàng đợi khi một tác vụ mất nhiều thời gian.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc cần triển khai trong tuần này
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Xem cách chọn profile và Region trong AWS CLI.<br>- Đối chiếu các trường trong kết quả `aws ec2 describe-instances` với thông tin trên EC2 Console, tập trung vào trạng thái máy, subnet và IP riêng. | 09/11/2026 | 09/11/2026 | [AWS CLI](https://000011.awsfcaj.com/3-installcli/)<br>[EC2 & AWS CLI](https://000011.awsfcaj.com/9-ec2/) |
-| 3 | **Tại văn phòng**<br>Ứng dụng Node.js trên EC2 truy cập RDS bằng cách nào nếu cơ sở dữ liệu không có địa chỉ IP công khai?<br>*Bài học trong tuần*<br>Trong bài này, EC2 và RDS nằm trong cùng VPC. Ứng dụng dùng tên miền của RDS để kết nối qua mạng riêng. Em cần kiểm tra cổng kết nối và quyền truy cập từ EC2. | 10/11/2026 | 10/11/2026 | [EC2 & RDS](https://000005.awsfcaj.com/5-deploy-app/) |
-| 4 | - Theo sơ đồ bài RDS, xác định các subnet dành cho cơ sở dữ liệu và Availability Zone của từng subnet.<br>- Xem cách dùng Security Group của EC2 làm nguồn cho quy tắc cho phép kết nối đến cổng cơ sở dữ liệu. | 11/11/2026 | 11/11/2026 | [DB subnet group](https://000005.awsfcaj.com/2-prerequiste/2.3-create-rds-subnet-group/) |
-| 5 | - Xem cách ứng dụng đọc endpoint của RDS, cổng kết nối và tên cơ sở dữ liệu từ cấu hình.<br>- So sánh lỗi hết thời gian chờ với lỗi đăng nhập và ghi lại cách kiểm tra từng trường hợp.<br>- Xem lại những tài nguyên cần dọn sau bài RDS. | 12/11/2026 | 12/11/2026 | [EC2 & RDS](https://000005.awsfcaj.com/5-deploy-app/)<br>[RDS cleanup](https://000005.awsfcaj.com/7-cleanup/) |
+| 3 | **Tại văn phòng**<br>Viết bài thu hoạch bằng tiếng Việt và tiếng Anh, rà lại tên diễn giả và bổ sung ảnh tham dự.<br>Trong phần Amazon SQS, ghi lại điều gì xảy ra khi một tác vụ xử lý AI mất nhiều thời gian hoặc gặp lỗi giữa chừng.<br>*Bài học*<br>Nếu một tác vụ chạy lâu hơn thời gian ẩn tin của SQS, tiến trình khác có thể nhận lại cùng tin. Vì vậy em phải tính đến trường hợp xử lý trùng. | 03/11/2026 | 03/11/2026 | [FCAJ Community Day](../../4-eventparticipated/4.1-event1/)<br>[SQS visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html)<br>[SQS dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html)<br>[Event 1 · 77f86f7](https://github.com/YuuuuBin2k5/fcaj-internship-report/commit/77f86f7610fffd2d25429f12f7c2e4c9e42eca65) |
 
-### Kết quả đạt được tuần 6:
+### Kết quả đạt được tuần 6
 
-* Em biết cách tìm đúng máy EC2 trên Console từ kết quả của lệnh `aws ec2 describe-instances`. Nếu danh sách máy trả về trống, em kiểm tra lại profile và Region đang dùng trước.
-* Qua ví dụ kết nối Node.js với RDS, em hiểu vì sao có thể để cơ sở dữ liệu trong subnet riêng. Trong cùng VPC, em có thể dùng Security Group của EC2 làm nguồn cho quy tắc mở cổng cơ sở dữ liệu trên RDS.
-* Em phân biệt được hai lỗi khi ứng dụng kết nối đến RDS. Nếu kết nối hết thời gian chờ, em kiểm tra endpoint, cổng và Security Group. Nếu RDS báo sai thông tin đăng nhập, em kiểm tra tài khoản mà ứng dụng đang dùng.
+* Em đã hoàn thành [bài thu hoạch FCAJ Community Day](../../4-eventparticipated/4.1-event1/). Em nhớ nhất ví dụ về tác vụ AI mất nhiều thời gian. Ứng dụng có thể báo cho người dùng biết yêu cầu đã vào hàng đợi trong lúc hệ thống tiếp tục xử lý.
+* Qua phần *visibility timeout*, em hiểu vì sao cùng một tin có thể được xử lý hai lần. Nếu hết thời gian này mà tiến trình xử lý vẫn chưa xóa tin khỏi hàng đợi, SQS có thể giao lại tin đó.

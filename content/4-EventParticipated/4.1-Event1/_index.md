@@ -80,9 +80,9 @@ The sessions on AI and open source gave me a practical way to explain a code cha
 
 ### Applying to Work
 
-* **Tracing a message.** When I worked on OmniInbox in the following weeks, I identified [three points to track](../../1-worklog/1.9-week9/) between the Customer Simulator and the Agent Portal. These were when the customer clicked Send, when the API returned `QUEUED`, and when the agent saw the message. Stopping at the API response would leave out the time the recipient was still waiting.
+* **Tracing a message.** When I worked on OmniInbox in the following weeks, I identified [three points to track](../../1-worklog/1.10-week10/) between the Customer Simulator and the Agent Portal. These were when the customer clicked Send, when the API returned `QUEUED`, and when the agent saw the message. Stopping at the API response would leave out the time the recipient was still waiting.
 * **Checking for duplicates.** In the simulation, I saw a reply appear twice when the WebSocket event arrived before the HTTP response. I compared message IDs and checked the history again after refreshing the page. This also catches a case where the total count looks correct because a duplicate hides a missing message.
-* **Writing tests.** In [Week 11](../../1-worklog/1.11-week11/), I used Playwright to simulate two agents claiming the same conversation. Alongside the `409` response, I checked whether the agent whose claim failed could still see the draft they had been typing.
+* **Writing tests.** In [Week 12](../../1-worklog/1.12-week12/), I used Playwright to simulate two agents claiming the same conversation. Alongside the `409` response, I checked whether the agent whose claim failed could still see the draft they had been typing.
 
 ### Event Experience
 
@@ -94,7 +94,7 @@ In the card game demo, I noticed that the turn passed automatically to the oppon
 
 The example I remember best was the SQS queue for Amazon Bedrock content generation. The `pending` status raised a question for me. If the worker had already accepted the task and then stopped, what would happen to the user's request?
 
-While writing my [Week 5 worklog](../../1-worklog/1.5-week5/), I read more about the *visibility timeout*. I learned that SQS can deliver a message again if the worker has not deleted it before the timeout expires. That gave me a question to ask when reviewing an asynchronous workflow. What would the user see if the same request were processed twice?
+While writing my [Week 6 worklog](../../1-worklog/1.6-week6/), I read more about the *visibility timeout*. I learned that SQS can deliver a message again if the worker has not deleted it before the timeout expires. That gave me a question to ask when reviewing an asynchronous workflow. What would the user see if the same request were processed twice?
 
 #### Some event photos
 

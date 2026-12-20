@@ -68,19 +68,19 @@ Compared with reading documentation on my own, alternating self-study with commu
 
 ### Applying to Work
 
-* **Enforcing session and action boundaries in the UI:** Building on the least-privilege IAM Lambda lab in [Week 7](../../1-worklog/1.7-week7/), when developing the OmniInbox Agent Portal I checked conversation ownership before enabling replies and handled `409` conflicts in [Week 8](../../1-worklog/1.8-week8/). In [Week 11](../../1-worklog/1.11-week11/), I cleared cached conversation state on sign-out or when an API returned `401` so stale data would not remain in the browser.
-* **Locking down the HTTPS entry point and protecting sensitive details:** In [Week 10](../../1-worklog/1.10-week10/), I added a pre-build URL check requiring REST calls to go through the HTTPS CloudFront `/prod` path instead of calling API Gateway directly. I also reviewed and redacted credentials, session values, and tokens before saving screenshots and documentation.
-* **Keeping clear diagnostic trails when collaborating:** Carrying forward the idea of tracking actions and changes, I applied message-ID filtering while studying CloudWatch Logs Insights in [Week 9](../../1-worklog/1.9-week9/) and included reproducible steps and supporting clues whenever reporting integration issues to the backend team.
+* **Enforcing session and action boundaries in the UI:** Building on the least-privilege IAM Lambda lab in [Week 8](../../1-worklog/1.8-week8/), when developing the OmniInbox Agent Portal I checked conversation ownership before enabling replies and handled `409` conflicts in [Week 9](../../1-worklog/1.9-week9/). In [Week 12](../../1-worklog/1.12-week12/), I cleared cached conversation state on sign-out or when an API returned `401` so stale data would not remain in the browser.
+* **Locking down the HTTPS entry point and protecting sensitive details:** In [Week 11](../../1-worklog/1.11-week11/), I added a pre-build URL check requiring REST calls to go through the HTTPS CloudFront `/prod` path instead of calling API Gateway directly. I also reviewed and redacted credentials, session values, and tokens before saving screenshots and documentation.
+* **Keeping clear diagnostic trails when collaborating:** Carrying forward the idea of tracking actions and changes, I applied message-ID filtering while studying CloudWatch Logs Insights in [Week 10](../../1-worklog/1.10-week10/) and included reproducible steps and supporting clues whenever reporting integration issues to the backend team.
 
 ### Event Experience
 
 #### Connecting across four university communities
 
-The event fell on the Saturday morning right after [Week 7](../../1-worklog/1.7-week7/), just as I was connecting Lambda, SQS, and DynamoDB concepts to OmniInbox. As a student at Ho Chi Minh City University of Technology and Education (HCMUTE), I felt an immediate connection to the story of HCMUTE's first year as a Student Builder Group. It was also great to see Lương Cẩm Đào (SGU) again after her Amazon SQS talk at [FCAJ Community Day on 31 October](../4.1-event1/). Quiz Quest and Word Quest loosened up the room and made it easy to chat with students from the other campuses.
+The event fell on Saturday morning, 21 November, during [Week 8](../../1-worklog/1.8-week8/), just as I was connecting Lambda, SQS, and DynamoDB concepts to OmniInbox. As a student at Ho Chi Minh City University of Technology and Education (HCMUTE), I felt an immediate connection to the story of HCMUTE's first year as a Student Builder Group. It was also great to see Lương Cẩm Đào (SGU) again after her Amazon SQS talk at [FCAJ Community Day on 31 October](../4.1-event1/). Quiz Quest and Word Quest loosened up the room and made it easy to chat with students from the other campuses.
 
 #### Looking at cloud security from the frontend side
 
-Right before the event, my Week 7 practice focused mainly on backend IAM roles for starting and stopping EC2 instances. Listening to the enterprise cloud security session broadened my perspective to the browser side: even when backend authorization is enforced, leaving stale conversation data after a `401` response, pointing to the wrong API endpoint, or accidentally exposing a token in a screenshot creates real risk. That perspective stayed with me as I moved into building the Agent Portal and preparing the CloudFront configuration over the following weeks.
+Right before the event, my Week 8 practice focused mainly on backend IAM roles for starting and stopping EC2 instances. Listening to the enterprise cloud security session broadened my perspective to the browser side: even when backend authorization is enforced, leaving stale conversation data after a `401` response, pointing to the wrong API endpoint, or accidentally exposing a token in a screenshot creates real risk. That perspective stayed with me as I moved into building the Agent Portal and preparing the CloudFront configuration over the following weeks.
 
 #### Some event photos
 

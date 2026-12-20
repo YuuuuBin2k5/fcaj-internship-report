@@ -5,21 +5,21 @@ chapter: false
 pre: "<b>1.7. </b>"
 ---
 
-### Week 7 Objectives:
+### Week 7 Objectives
 
-* Explore how Lambda gets permissions, how it processes queued work and how to retrieve the messages in one conversation.
+* Use the Node.js example from Week 5 to locate the EC2 instance and trace how the application would connect to a private database in the VPC.
 
-### Tasks to be carried out this week:
+### Tasks to be carried out this week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Tue | **At the office**<br>Read through the Lambda example and identified where it filters EC2 instances by tag and where it calls the start and stop APIs.<br>Matched those calls to the permissions granted by the Lambda execution role.<br>*What I learned*<br>The tag filter selects the instances. The permissions of the IAM role determine whether the function can start or stop them. | 17/11/2026 | 17/11/2026 | [Lambda execution role](https://000022.awsfcaj.com/4-createroleforlambda/)<br>[Lambda & EC2](https://000022.awsfcaj.com/5-createlambdafunction/) |
-| Thu | - Revisited the Community Day example and traced a message from SQS to Lambda.<br>- Examined how a retry could lead to a duplicate if a function failed just after writing a message to the database. | 19/11/2026 | 19/11/2026 | [Lambda & SQS](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html)<br>[SQS dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) |
-| Fri | - Compared `GetItem` and `Query` using a sample conversation with three messages, two of them sent in the same second.<br>- Looked at how to keep the messages in chronological order and give each one a distinct key. | 20/11/2026 | 20/11/2026 | [DynamoDB CLI](https://000039.awsfcaj.com/1-lhol/1.2/)<br>[DynamoDB keys](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html) |
-| Sat | - Attended AWS Student Community Day Vietnam. The security session got me thinking about how to limit the actions a user can take after signing in. | 21/11/2026 | 21/11/2026 | [AWS Student Community Day Vietnam](../../4-eventparticipated/4.2-event2/) |
+| Mon | - Reviewed how the AWS CLI selects a profile and Region.<br>- Matched the instance state, subnet and private IP in `aws ec2 describe-instances` to the fields in the EC2 console. | 09/11/2026 | 09/11/2026 | [AWS CLI](https://000011.awsfcaj.com/3-installcli/)<br>[EC2 & AWS CLI](https://000011.awsfcaj.com/9-ec2/) |
+| Tue | **At the office**<br>How can a Node.js app on EC2 reach RDS if the database has no public IP address?<br>*What I learned that week*<br>In this lab, both resources are in the same VPC. The app uses the RDS endpoint to connect over the private network. I need to check the database port and whether connections from EC2 are allowed. | 10/11/2026 | 10/11/2026 | [EC2 & RDS](https://000005.awsfcaj.com/5-deploy-app/) |
+| Wed | - Identified the database subnets and their Availability Zones in the RDS lab.<br>- Reviewed how to allow connections from the EC2 security group on the database port. | 11/11/2026 | 11/11/2026 | [DB subnet group](https://000005.awsfcaj.com/2-prerequiste/2.3-create-rds-subnet-group/) |
+| Thu | - Looked at where the application reads the RDS endpoint, port and database name.<br>- Compared a connection timeout with a login failure and noted what to check in each case.<br>- Reviewed which resources to clean up after the RDS lab. | 12/11/2026 | 12/11/2026 | [EC2 & RDS](https://000005.awsfcaj.com/5-deploy-app/)<br>[RDS cleanup](https://000005.awsfcaj.com/7-cleanup/) |
 
-### Week 7 Achievements:
+### Week 7 Achievements
 
-* The EC2 example showed me how a Lambda function uses tags to select instances. Its IAM role grants permission to call `StartInstances` and `StopInstances`.
-* The case that stood out to me was a function failing just after saving a message. SQS can deliver it again, so I need to check for duplicates using the original message ID when writing to the database.
-* For two messages sent in the same second, I chose the conversation ID as the partition key and combined the timestamp and message ID in the sort key. This keeps the messages distinct and lets me use `Query` to retrieve the conversation history.
+* I can match an instance in the EC2 console to the output of `aws ec2 describe-instances`. If the list is empty, I first check which AWS profile and Region the CLI is using.
+* The Node.js example helped me understand how RDS can stay in a private subnet. Within the same VPC, I can use the EC2 security group as the source of the inbound rule for the database port on RDS.
+* I learned to tell a connection timeout from a login failure. For a timeout, I check the endpoint, port and security groups. If RDS rejects the login, I check the credentials the application is using.
