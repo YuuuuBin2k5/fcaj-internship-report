@@ -182,11 +182,11 @@ jQuery(document).ready(function () {
 
   // clipboard
   var clipInit = false;
-  $("code").each(function () {
+  $("body:not([data-url*='/5-workshop/5-cost-optimization/']) code").each(function () {
     var code = $(this),
       text = code.text();
 
-    if (text.length > 5) {
+    if (text.length > 5 || code.is("[data-copy]")) {
       if (!clipInit) {
         var text,
           clip = new ClipboardJS(".copy-to-clipboard", {

@@ -253,19 +253,28 @@ div.notices.info p {
   white-space: normal;
 }
 
-/* Keep wide evidence tables scrollable within their workshop section. */
-body:is([data-url$="/5-frontend/"], [data-url$="/1-message-flow/"], [data-url$="/4-performance-demo-video/"]) #body-inner table {
+/* Keep wide tables scrollable without shifting the page. */
+#body-inner table {
   display: block;
+  max-width: 100%;
   overflow-x: auto;
 }
 
-body:is([data-url$="/5-frontend/"], [data-url$="/1-message-flow/"], [data-url$="/4-performance-demo-video/"]) #body-inner :not(pre) > code {
+body[data-url*="/1-worklog/"] #body-inner td:nth-child(2),
+body[data-url$="/6-self-evaluation/"] #body-inner td:nth-child(3) {
+  min-width: 18rem;
+}
+
+body[data-url*="/5-workshop/"] #body-inner :not(pre) > code {
   white-space: normal;
   overflow-wrap: anywhere;
 }
 
-/* Let heading links wrap on narrow screens. */
 @media (max-width: 48rem) {
+  #body-inner :is(p, li, h1, h2, h3, h4, h5, h6) {
+    overflow-wrap: anywhere;
+  }
+
   #body-inner .anchor {
     position: static;
     display: inline-block;

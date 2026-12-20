@@ -47,7 +47,7 @@ One bug I remember involved two agents trying to claim the same conversation. Th
 ## Contents
 
 1. [Worklog](1-worklog/)
-2. [Project Proposal](2-proposal/)
+2. [Proposal](2-proposal/)
 3. [Blog Posts](3-blogsposted/)
 4. [Events Attended](4-eventparticipated/)
 5. [Workshop](5-workshop/)

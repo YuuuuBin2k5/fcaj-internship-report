@@ -20,11 +20,11 @@ Follow one test message from submission to the recipient's screen, then reload t
 
 > **Release used for the 13 passing Sydney tests on 18 December 2026.** CloudFront served frontend PR #11 (`976d013`), matching the manifest across 14 URLs. On 17 December the team compared API Handler, Normalizer and Outbound code with [HN-19 `057b8cf`](https://github.com/YuuuuBin2k5/fcaj-omniinbox-backend/commit/057b8cf257ef17a06083824b44bcbdb7913d01f8). The two reruns used the [PR #13](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/pull/13) test suite against the same application. The PR #12 pagination change was not deployed for this session.
 
-Before testing your deployment, compare the SHA-256 of each deployed Lambda ZIP with the ZIP you intend to use. Check `index.mjs` and `origin-guard.mjs` in the same package; comparing only the handler can miss a different Origin Guard. Record each function's revision separately. References to `7080dcf` and HN-19 below identify the team's historical package, not a required version for your deployment.
+Compare each Lambda’s `CodeSha256` with the Base64-encoded SHA-256 of its uploaded ZIP as shown in [5.3.3](../../3-manual-deployment/3-lambda-rest-api/). Record each function’s revision. For Ingest, API and Outbound, also check for `origin-guard.mjs` alongside `index.mjs`. Normalizer and WS do not package this helper.
 
 ### Rehearse before using AWS
 
-These rehearsal commands apply to the documented frontend test checkout. First run `npm run` in the frontend directory and confirm both scripts are listed; the current local checkout may not include them. Install that checkout's Playwright version and Chromium as described in [Section 5.3.5](../../3-manual-deployment/5-frontend/). The first command opens two mock MF-10 tests. The second rehearses the AWS suite locally, including safety checks and 17 Playwright tests. Both use simulated data.
+Use the frontend #16 tests (`005e715`). Install dependencies and Chromium as described in [section 5.3.5](../../3-manual-deployment/5-frontend/). The first command opens two MF-10 tests on the mock backend. The second runs nine safety checks and 17 Playwright tests with simulated data. Both commands run locally.
 
 ```bash
 npm run test:e2e -- --grep MF-10 --headed

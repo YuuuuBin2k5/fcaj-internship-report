@@ -1,5 +1,5 @@
 ---
-title: "Events Participated"
+title: "Events Attended"
 weight: 4
 chapter: false
 pre: "<b>4. </b>"

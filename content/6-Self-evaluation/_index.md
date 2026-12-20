@@ -12,12 +12,12 @@ I based these ratings on my work through 20 December 2026.
 | No. | Criterion | My assessment | Good | Fair | Average |
 | --- | --- | --- | --- | --- | --- |
 | 1 | **Professional knowledge & skills** | I built the React interface and connected it to Cognito, REST and WebSocket. I still need help from teammates when tracking down infrastructure issues. | ☐ | ☑ | ☐ |
-| Mon | **Ability to learn** | I started with a local simulation and learned to trace a message through the browser, CloudWatch and conversation history. | ☑ | ☐ | ☐ |
-| Tue | **Initiative** | While waiting for integration, I prepared Playwright tests so the team could check each flow separately. | ☑ | ☐ | ☐ |
-| Wed | **Sense of responsibility** | I followed up on the incorrect channel label until I could verify the fix on the release served by CloudFront. | ☑ | ☐ | ☐ |
-| Thu | **Discipline** | I kept results by test run, but on one occasion I saved the CSVs and missed the screenshots at the time of measurement. | ☐ | ☑ | ☐ |
-| Fri | **Openness to feedback** | After discussing updates with the backend developer, I added checks for the conversation version before sending changes. | ☑ | ☐ | ☐ |
-| Sat | **Communication** | I can explain how to reproduce a bug. My reports sometimes take too long to get to the part where I need help. | ☐ | ☑ | ☐ |
+| 2 | **Ability to learn** | I started with a local simulation and learned to trace a message through the browser, CloudWatch and conversation history. | ☑ | ☐ | ☐ |
+| 3 | **Initiative** | While waiting for integration, I prepared Playwright tests so the team could check each flow separately. | ☑ | ☐ | ☐ |
+| 4 | **Sense of responsibility** | I followed up on the incorrect channel label until I could verify the fix on the release served by CloudFront. | ☑ | ☐ | ☐ |
+| 5 | **Discipline** | I kept results by test run, but on one occasion I saved the CSVs and missed the screenshots at the time of measurement. | ☐ | ☑ | ☐ |
+| 6 | **Openness to feedback** | After discussing updates with the backend developer, I added checks for the conversation version before sending changes. | ☑ | ☐ | ☐ |
+| 7 | **Communication** | I can explain how to reproduce a bug. My reports sometimes take too long to get to the part where I need help. | ☐ | ☑ | ☐ |
 | 8 | **Teamwork** | We agreed when to retry a failed message so everyone could record its original state first. | ☑ | ☐ | ☐ |
 | 9 | **Professional conduct** | I reviewed the AWS Console screenshots for sensitive details to blur before including them in the report. | ☑ | ☐ | ☐ |
 | 10 | **Problem-solving skills** | I reproduced a case where a WebSocket event arrived before the send response and fixed the duplicate message in the inbox. | ☑ | ☐ | ☐ |
