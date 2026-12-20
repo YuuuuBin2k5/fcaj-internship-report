@@ -14,7 +14,7 @@ pre: "<b>1.3. </b>"
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 4 | - Đọc sơ đồ mạng trong bài Amazon VPC và đối chiếu dải CIDR của VPC với từng subnet.<br>- Theo dõi các bước tạo VPC, chia subnet, gắn Internet Gateway và liên kết bảng định tuyến với subnet.<br>- So sánh vị trí lọc lưu lượng của Security Group và Network ACL trên sơ đồ. | 21/10/2026 | 21/10/2026 | [Amazon VPC — phần cơ bản](https://000003.awsfcaj.com/) |
+| 4 | **Tại văn phòng**<br>Đọc sơ đồ mạng trong bài Amazon VPC và đối chiếu dải CIDR của VPC với từng subnet.<br>Theo dõi các bước tạo VPC, chia subnet, gắn Internet Gateway và liên kết bảng định tuyến với subnet.<br>So sánh vị trí lọc lưu lượng của Security Group và Network ACL trên sơ đồ.<br>*Bài học*<br>Muốn biết một subnet có phải là public subnet hay không, em xem bảng định tuyến của nó có đường trực tiếp tới Internet Gateway hay không. | 21/10/2026 | 21/10/2026 | [Amazon VPC — phần cơ bản](https://000003.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 3:
 

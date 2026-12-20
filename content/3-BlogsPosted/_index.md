@@ -5,6 +5,8 @@ chapter: false
 pre: "<b>3. </b>"
 ---
 
+These three posts are a team effort by OmniInbox. The second one relates most closely to my work on the frontend. I learned to check the response body because a successful request can still return an HTML page when the interface expects JSON.
+
 ### [Blog 1 – Optimizing a serverless backend for 3 million requests a month](3.1-blog1/)
 
 Our team compared two configurations for an online store in the Singapore Region using AWS Pricing Calculator. Four changes brought the estimated monthly cost down from **USD 62.26 to USD 12.73**. The article explains why we also chose DynamoDB on-demand capacity despite a USD 0.37 increase.

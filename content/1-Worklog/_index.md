@@ -5,7 +5,9 @@ chapter: false
 pre: "<b>1. </b>"
 ---
 
-This log covers my work through **20 December 2026**. I spent the first eight weeks learning AWS services and building a local inbox prototype. In week 9, the team settled on the OmniInbox architecture. I worked on the Agent Portal, the Customer Simulator and message flow tests on AWS. Week 12 is my plan for the period after submission.
+My internship started on 1 October 2026. The first week of this log begins on Monday, 5 October. It covers work through **20 December 2026**, including **10 days at the office**. Week 12 lists my plans after the reporting date.
+
+I spent the first eight weeks learning AWS services and building a local inbox prototype. In week 9, the team settled on the OmniInbox architecture. I worked on the Agent Portal, the Customer Simulator and message flow tests. I also helped the backend team test WebSocket access.
 
 **Week 1:** [AWS Free Tier and account setup](1.1-week1/)
 

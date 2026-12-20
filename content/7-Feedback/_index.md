@@ -9,52 +9,54 @@ pre: "<b>7. </b>"
 
 **1. Working environment**
 
-I liked being able to revisit a lab and try it in my own way. The SQS lab helped me understand what a queue does. Working on OmniInbox let me see the delay between a customer sending a message and an agent being able to read it. Having an example from our own project made that lesson stick.
+What I liked most was how relaxed I felt at the office. A lot of interns shared one room with the staff. Even with so many people around, I could concentrate on my own work and turn to the person next to me when I got stuck.
 
-**2. Support from mentors and the admin team**
+**2. Support from my supervisor and the programme team**
 
-I used the lab materials and workshop instructions most often. When I got stuck, I could go back to the relevant exercise and try again. Near submission, our team had to compare an announcement with the instructions to work out which sections we could share. I would appreciate having those changes dated and listed in one place.
+The step-by-step labs made it easier to ask for help. I could open the guide at the exact point where I got stuck and show someone how the result on my screen differed from the example. I felt much more comfortable asking questions that way.
 
 **3. How the work related to my studies**
 
-My web development classes helped me get started with the interface. The harder part was handling two people working at once. Another agent could claim a conversation while I was typing a reply. I had to decide what to keep, what to refresh and how to explain the change to the person typing.
+I was more confident with backend development when I started OmniInbox. Working on the interface made me notice small details. If two agents try to claim the same conversation, only one can take it. What happens to the reply the other agent was typing? I fixed the inbox so they could keep their draft.
 
 **4. Opportunities to learn and develop skills**
 
-At the [Watch & Build Party](../4-eventparticipated/4.3-event3/), a teammate and I had 90 minutes to work on an ordering challenge. I was building the interface, so I needed to know early on what the API would return. Back on OmniInbox, I found that agreeing on error responses up front helped me write more realistic tests.
+Of the [three events I attended](../4-eventparticipated/), the one I remember best was the 90-minute Take Ownership challenge with Trường Vĩ. We had to decide what to build first so we would still have time to place a test order from start to finish.
 
-**5. Team culture**
+**5. Teamwork**
 
-One moment I remember was preparing to retry a failed message. If I clicked straight away, the teammate writing the report would lose the chance to capture the original state. We agreed to save the screenshots first. I then clicked once and checked the conversation history. Even a single click took some coordination.
+Before retrying a failed message, I waited for my teammates to confirm they had the screenshots they needed. If I had clicked too soon, they would have missed the chance to capture the original error for the report.
 
-**6. Internship policies and benefits**
+**6. Internship policies**
 
-The opportunity I can speak about from experience is taking part in community events. I attended [three events](../4-eventparticipated/) and got to work through a challenge with a teammate. For students new to AWS, I would also welcome a reminder at the start of each lab about tracking costs and cleaning up resources.
+I signed up in advance for the days I would spend at the office. I liked being able to check my class schedule first and arrange to come in on the same days as my teammates when we needed to work together.
 
-### Additional questions
+### A few more questions
 
 **What did I find most satisfying?**
 
-I sent a Telegram message, saw it arrive in the Portal and replied to the same chat. I reloaded the Portal to check that the reply was still there. When I first built the simulation, I needed two tabs on the same computer to play both sides of a conversation.
+I sent a message on Telegram, saw it appear in the Agent Portal and replied to the same chat. Until then, I had been switching between two browser tabs to play both the customer and the agent. I was thrilled to see the reply arrive on Telegram. Everything we had built separately was finally working together.
 
 **What could improve for future interns?**
 
-A short report review halfway through the internship would help. Looking at one week of a worklog and one workshop page would give students a feel for how much detail to include and which screenshots to save as they work.
+I would have appreciated a chance to get feedback on the report halfway through the internship. The first time I measured message delivery time, I saved the numbers but forgot to take screenshots. We had to repeat the test for the report. A short example of what to save would have helped.
 
-**Would I recommend the programme to a friend?**
+**Would I recommend the programme to a friend? Why?**
 
-Yes. I would recommend it to a friend who has built a web application and wants to run it on AWS. I would also suggest keeping notes after each test. By the end of the internship it is surprisingly hard to remember which screenshot belongs to which release.
+Yes. I would recommend it to friends who have built web applications at university and want to try running them on AWS. Meeting other students at the office was another reason I enjoyed the programme.
 
-### Suggestions and expectations
+### Suggestions and plans
 
-**An activity I would like to try**
+**What activity would I suggest?**
 
-I would pair up two teams and have each follow a section of the other team’s workshop. Every time a reader has to stop and ask a question, the writer learns where a step may be missing.
+I would like teams to exchange workshop guides. Watching someone follow my instructions for the first time would quickly show me which steps I had left out.
 
 **Would I like to take part again?**
 
-Yes. I would like more practice reading logs and tracing a request across several services. When a message arrived late in the inbox, I often needed help from my backend teammates with that part of the investigation.
+Yes. I would like more practice investigating slow applications. For example, I want to be able to tell which step takes the longest when a message arrives late.
 
 **One more suggestion**
 
-I would leave a few minutes in each project presentation for the team to describe a bug they encountered. Our team could explain how a test passed even though a WebChat warning still named the wrong channel.
+Since interns sign up for different days, it would help to give newcomers a few minutes at the start of the day to share what they are learning. That would make it easier to meet someone working on the same lab.
+
+Thank you to my supervisor, Lữ Hoàn Thiện, the programme team and my fellow interns for sharing this experience with me.

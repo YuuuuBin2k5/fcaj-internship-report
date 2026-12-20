@@ -5,11 +5,11 @@ chapter: false
 pre: "<b>1.11. </b>"
 ---
 
-### Week 11 objectives
+### Week 11 Objectives
 
 * Investigate lost drafts and duplicate replies when two agents share an inbox. Add a way to measure response times.
 
-### Daily log, 14–20 December 2026
+### Tasks to be carried out this week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ pre: "<b>1.11. </b>"
 | Sat | - Fixed a WebChat warning that mentioned Telegram. I added a channel name check to Playwright and reran two MF-11 cases on #15. I also recorded the Portal and AWS Console steps for our demo. | 19/12/2026 | 19/12/2026 | [Frontend on CloudFront](../../5-workshop/3-manual-deployment/5-frontend/)<br>[MF-11 evidence](../../5-workshop/4-testing-demo/1-message-flow/) |
 | Sun | - Recorded the narration and reviewed captions and visuals for all 19 demo scenes. I checked my worklog against Git history, added the shared Proposal and Workshop to my report and checked image paths and CSV links in both languages. | 20/12/2026 | 20/12/2026 | [Proposal](../../2-proposal/)<br>[Workshop](../../5-workshop/) |
 
-### Results and lessons
+### Week 11 Achievements
 
 * **Local tests.** On 16 December, revision `7eb7bf5` passed 82/82 unit tests and 21/21 Playwright tests with mock data. I checked what happened if another agent claimed a conversation while I was typing. When the API returned `409`, I could still read my draft before deciding what to do next.
 * **WebChat on AWS.** The Portal received all 20 messages in R1810. The webhook response time was 641.8 ms at p95. From sending a message to receiving its WebSocket event in the Portal, p95 was 1,505 ms. I used to focus on the sender’s tab. This time I opened a separate session to measure when each message reached the recipient.

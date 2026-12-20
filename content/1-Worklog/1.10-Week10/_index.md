@@ -5,18 +5,18 @@ chapter: false
 pre: "<b>1.10. </b>"
 ---
 
-### Objectives
+### Week 10 Objectives
 
 * Prepare the frontend to call the API through CloudFront and make it easier to check who owns a conversation while reading it.
 
-### Week 10 log
+### Tasks to be carried out this week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Tue | - Compared the English and Vietnamese Hugo pages with the FCAJ template. Restored the daily table format and the Workshop subsections.<br>- Checked the links from the worklog index to the weekly pages after the build. | 08/12/2026 | 08/12/2026 | [FCAJ template](https://github.com/thienluhoan/fcj-workshop-template)<br>[Hugo · 61446b1](https://github.com/YuuuuBin2k5/fcaj-internship-report/commit/61446b1) |
-| Thu | - Reworked the conversation list, message timeline, reply box and handover controls.<br>- Added a pre-build check for an HTTPS CloudFront REST URL ending in `/prod`. The WebSocket client uses a separate address. | 10/12/2026 | 10/12/2026 | [CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistValuesCacheBehavior.html)<br>[API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html) |
+| Tue | **At the office**<br>Compared the English and Vietnamese Hugo pages with the FCAJ template. Restored the daily table format and the Workshop subsections.<br>Checked the links from the worklog index to the weekly pages after the build.<br>*What I learned*<br>A successful Hugo build can still contain broken links. I need to follow links from the index in both languages. | 08/12/2026 | 08/12/2026 | [FCAJ template](https://github.com/thienluhoan/fcj-workshop-template)<br>[Hugo · 61446b1](https://github.com/YuuuuBin2k5/fcaj-internship-report/commit/61446b1) |
+| Thu | - Reworked the conversation list, message timeline, reply box and handover controls.<br>- Added a pre-build check for an HTTPS CloudFront REST URL ending in `/prod`. The WebSocket client uses a separate address. | 10/12/2026 | 10/12/2026 | [CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistValuesCacheBehavior.html)<br>[API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html)<br>[CloudFront · afe1124](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/commit/afe1124068523517f790528e62684f888f8c868e) |
 
-### Results
+### Week 10 Achievements
 
 * I moved the conversation details and handover button next to the reply box. Agents can now read the latest messages while passing a conversation to a colleague.
 * The build check now flags a REST URL that points directly to API Gateway. The team can catch that configuration error locally before packaging the frontend.
