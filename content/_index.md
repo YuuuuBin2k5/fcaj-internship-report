@@ -30,6 +30,8 @@ chapter: false
 
 &emsp; **Internship Duration:** 1 October 2026 – 1 January 2027
 
+&emsp; **OmniInbox Workshop Dates:** 23 November 2026 – 20 December 2026
+
 <img src='{{< asset "images/avatar.jpg" >}}' alt="Student profile photo" width="240">
 
 ### Report Content
