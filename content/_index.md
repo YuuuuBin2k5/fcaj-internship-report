@@ -8,6 +8,8 @@ chapter: false
 
 As a Software Engineering student, I joined the First Cloud AI Journey (FCAJ) programme at AWS Vietnam. My team, localhost, built **OmniInbox**, a shared inbox where support agents can read and reply to messages from several channels in one place.
 
+**[Watch the OmniInbox demo on YouTube](https://www.youtube.com/watch?v=oyU8aZz6aiY)** · 16:32
+
 ## Student profile
 
 &emsp; **Full Name:** Đào Nguyễn Nhật Anh
