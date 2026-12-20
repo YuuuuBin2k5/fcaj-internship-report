@@ -16,9 +16,11 @@ chapter: false
 
 &emsp; **University:** Ho Chi Minh City University of Technology and Engineering
 
-&emsp; **Major:** Software Engineering
+&emsp; **Major:** Information Technology
 
-&emsp; **Class:** 23110CLCST3
+&emsp; **Specialization:** Software Engineering
+
+&emsp; **Class:** UTE-SS4
 
 &emsp; **Internship Company:** Amazon Web Services Vietnam (AWS Vietnam)
 
@@ -26,7 +28,7 @@ chapter: false
 
 &emsp; **Internship supervisor:** Lữ Hoàn Thiện
 
-&emsp; **Internship Duration:** From 1 October 2026 (end date to be confirmed)
+&emsp; **Internship Duration:** 1 October 2026 – 1 January 2027
 
 <img src='{{< asset "images/avatar.jpg" >}}' alt="Student profile photo" width="240">
 

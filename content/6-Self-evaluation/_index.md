@@ -5,9 +5,9 @@ chapter: false
 pre: "<b>6. </b>"
 ---
 
-When I started working on OmniInbox, I felt fairly confident once I could exchange a message between two tabs. Testing with two agents trying to claim the same conversation made me ask a question that matters to the person using the inbox. If the update fails, will the reply they just typed still be there?
+I joined the First Cloud AI Journey internship at AWS Vietnam on 1 October 2026. This assessment covers my work through 20 December 2026.
 
-I based these ratings on my work through 20 December 2026.
+I built the OmniInbox interface and tested message delivery. I also helped the backend team by writing a test for two WebSocket connections trying to use the same ticket. I used to stop testing once a message appeared on screen. Now I also reload the page to check that the message is still there and appears only once.
 
 | No. | Criterion | My assessment | Good | Fair | Average |
 | --- | --- | --- | --- | --- | --- |

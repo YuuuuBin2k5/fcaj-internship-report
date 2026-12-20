@@ -5,6 +5,8 @@ chapter: false
 pre: "<b>4. </b>"
 ---
 
+Ở FCAJ Community Day, em tìm hiểu cách dùng hàng đợi cho những tác vụ mất nhiều thời gian. Đến AWS Student Community Day, em chú ý hơn đến vấn đề bảo mật khi làm giao diện. Ở sự kiện thứ ba, em cùng một bạn trong nhóm có 90 phút để làm và thử luồng đặt hàng.
+
 ### [Event 1](4.1-event1/)
 
 &emsp;**Tên sự kiện:** FCAJ Community Day

@@ -5,9 +5,9 @@ chapter: false
 pre: "<b>6. </b>"
 ---
 
-Lúc mới làm OmniInbox, em thường mở hai tab, gửi được một tin qua lại là thấy khá yên tâm. Đến khi thử với hai nhân viên cùng nhận một hội thoại, em mới tự hỏi nếu thao tác bị từ chối thì câu trả lời vừa gõ có còn đó không?
+Em bắt đầu thực tập tại AWS Việt Nam trong chương trình First Cloud AI Journey ngày 01/10/2026. Em tự đánh giá dựa trên những việc đã làm đến ngày 20/12/2026.
 
-Em dựa vào những việc mình đã làm đến ngày 20/12/2026 để tự đánh giá.
+Ở dự án OmniInbox, em phụ trách giao diện và kiểm thử luồng tin nhắn. Em cũng hỗ trợ phần backend bằng cách viết bài kiểm thử cho trường hợp hai kết nối WebSocket dùng chung một vé. Trước đây em thường dừng lại khi thấy tin nhắn hiện trên màn hình. Bây giờ em còn kiểm tra xem sau khi tải lại trang, tin có bị mất hay xuất hiện hai lần không.
 
 | STT | Tiêu chí | Em tự nhận xét | Tốt | Khá | Trung bình |
 | --- | --- | --- | --- | --- | --- |

@@ -16,9 +16,11 @@ chapter: false
 
 &emsp; **Trường:** Trường Đại học Công nghệ Kỹ thuật Thành phố Hồ Chí Minh
 
-&emsp; **Ngành:** Công nghệ phần mềm
+&emsp; **Ngành:** Công nghệ thông tin
 
-&emsp; **Lớp:** 23110CLCST3
+&emsp; **Chuyên ngành:** Công nghệ phần mềm
+
+&emsp; **Lớp:** UTE-SS4
 
 &emsp; **Công ty thực tập:** Amazon Web Services Việt Nam (AWS Việt Nam)
 
@@ -26,7 +28,7 @@ chapter: false
 
 &emsp; **Người hướng dẫn:** Lữ Hoàn Thiện
 
-&emsp; **Thời gian thực tập:** Từ 01/10/2026 (chưa xác định ngày kết thúc)
+&emsp; **Thời gian thực tập:** Từ 01/10/2026 đến 01/01/2027
 
 <img src='{{< asset "images/avatar.jpg" >}}' alt="Ảnh đại diện sinh viên" width="240">
 

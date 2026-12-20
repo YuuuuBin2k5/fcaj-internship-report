@@ -9,52 +9,54 @@ pre: "<b>7. </b>"
 
 **1. Môi trường làm việc**
 
-Điều em thích ở FCAJ là có thể thử lại một bài thực hành theo cách của mình. Khi học SQS, em hiểu hàng đợi dùng để làm gì. Đến lúc làm OmniInbox, em mới có dịp nhìn thấy khoảng chờ từ khi khách gửi tin đến khi nhân viên đọc được tin đó. Có một ví dụ của chính nhóm mình, em thấy bài học dễ nhớ hơn hẳn.
+Điều em thích nhất ở kỳ thực tập này là không khí ở văn phòng. Trong cùng một phòng có rất đông sinh viên thực tập và cả các anh chị đang làm việc. Tuy đông nhưng em thấy rất thoải mái. Lúc cần tập trung thì ai làm việc nấy, còn khi vướng ở đâu, em có thể quay sang trao đổi với bạn ngồi cạnh.
 
-**2. Sự hỗ trợ của mentor và team admin**
+**2. Sự hỗ trợ của người hướng dẫn và các anh chị phụ trách**
 
-Phần em dùng nhiều nhất là tài liệu thực hành và hướng dẫn làm workshop. Khi chưa rõ một bước, em có thể quay lại đúng bài để thử. Riêng lúc chuẩn bị nộp, nhóm em phải đối chiếu thông báo với trang hướng dẫn để biết phần nào được dùng chung. Em mong các thay đổi này có ngày cập nhật và được ghi ở cùng một nơi.
+Em thấy các bài thực hành có hướng dẫn từng bước rất hữu ích. Khi cần hỏi các anh chị, em có thể mở đúng bước mình đang làm và chỉ ra chỗ khác nhau giữa kết quả trên máy em với hình trong tài liệu. Như vậy em cũng đỡ ngại hỏi hơn.
 
-**3. Công việc và chuyên ngành học**
+**3. Sự phù hợp giữa công việc và chuyên ngành học**
 
-Những kiến thức về lập trình web ở trường giúp em bắt đầu khá nhanh với phần giao diện. Phần khó hơn là xử lý lúc hai người cùng làm việc. Chẳng hạn, trong lúc em gõ câu trả lời thì một nhân viên khác đã nhận hội thoại. Em phải nghĩ xem nên giữ lại nội dung gì, cập nhật thông tin nào và báo cho người đang gõ ra sao.
+Trước khi làm OmniInbox, em tự tin hơn về backend. Đến lúc phụ trách giao diện, em mới để ý một chuyện rất nhỏ. Nếu hai nhân viên cùng nhận một hội thoại thì hệ thống chỉ cho một người nhận. Vậy câu trả lời người kia đang gõ sẽ thế nào? Em đã sửa giao diện để người đó vẫn giữ được bản nháp.
 
 **4. Cơ hội học hỏi và phát triển kỹ năng**
 
-Tại [Watch & Build Party](../4-eventparticipated/4.3-event3/), em và bạn cùng nhóm có 90 phút để làm thử thách đặt hàng. Em phụ trách giao diện nên cần biết sớm API sẽ trả về gì. Khi quay lại OmniInbox, em thấy việc thống nhất cả trường hợp lỗi ngay từ đầu giúp mình viết bài kiểm thử sát hơn.
+Trong [ba sự kiện em tham gia](../4-eventparticipated/), em nhớ nhất 90 phút làm thử thách Take Ownership cùng Trường Vĩ. Hai đứa phải chọn xem phần nào cần làm trước để còn kịp thử đặt một đơn hàng từ đầu đến cuối.
 
-**5. Văn hóa và tinh thần đồng đội**
+**5. Tinh thần làm việc nhóm**
 
-Em nhớ nhất lúc nhóm chuẩn bị thử lại một tin gửi thất bại. Nếu em bấm ngay thì bạn làm báo cáo sẽ mất cơ hội chụp trạng thái ban đầu. Cả nhóm thống nhất lưu ảnh trước, sau đó em bấm đúng một lần và kiểm tra lại lịch sử. Một thao tác rất nhỏ trên giao diện cũng cần mọi người phối hợp.
+Khi thử gửi lại một tin nhắn bị lỗi, em phải đợi các bạn xác nhận đã lưu đủ ảnh trước khi bấm gửi. Nếu em bấm sớm, các bạn sẽ không còn chụp được trạng thái lỗi ban đầu để đưa vào báo cáo.
 
-**6. Chính sách và phúc lợi cho thực tập sinh**
+**6. Chính sách dành cho thực tập sinh**
 
-Điều em có thể nhận xét từ trải nghiệm của mình là cơ hội tham dự các sự kiện cộng đồng. Em đã tham gia [ba sự kiện](../4-eventparticipated/) và có dịp làm bài thực hành cùng các bạn. Với những bạn lần đầu dùng AWS, em nghĩ hướng dẫn theo dõi chi phí và dọn tài nguyên nên được nhắc ngay khi bắt đầu mỗi bài thực hành.
+Em đăng ký trước những ngày mình sẽ lên văn phòng. Em thích cách sắp xếp này vì có thể xem trước lịch học ở trường và hẹn các bạn trong nhóm cùng lên vào những hôm cần làm việc chung.
 
 ### Một số câu hỏi khác
 
-**Điều em hài lòng nhất là gì?**
+**Điều gì khiến em hài lòng nhất?**
 
-Em thích nhất lúc gửi tin từ Telegram, thấy tin hiện trong Portal rồi nhận được câu trả lời ngay trong đoạn chat ban đầu. Em còn tải lại trang để xem câu trả lời có được lưu không. Hồi làm bản mô phỏng, em phải mở hai tab trên cùng một máy để thử luồng này.
+Đó là lần em gửi tin từ Telegram, thấy tin hiện trên giao diện nhân viên rồi trả lời được về đúng đoạn chat. Trước đó em vẫn mở hai tab trên máy để tự đóng vai cả khách hàng lẫn nhân viên. Nhìn thấy câu trả lời hiện lại trong Telegram, em rất vui vì cuối cùng các phần việc của cả nhóm đã kết nối được với nhau.
 
-**Chương trình có thể cải thiện điều gì cho khóa sau?**
+**Điều gì có thể cải thiện cho khóa sau?**
 
-Em mong có một buổi xem thử báo cáo vào giữa kỳ. Chỉ cần lấy một tuần Worklog và một trang workshop làm ví dụ, các bạn sẽ biết nên ghi đến mức nào và cần lưu ảnh gì trong lúc làm.
+Em mong có một buổi góp ý báo cáo vào giữa kỳ. Lần đầu đo thời gian nhận tin, em lưu số liệu nhưng quên chụp màn hình. Đến lúc viết báo cáo, nhóm phải đo lại. Một ví dụ ngắn về cách lưu minh chứng từ đầu sẽ giúp các bạn tránh mất công như em.
 
-**Em có giới thiệu chương trình cho bạn bè không?**
+**Em có giới thiệu chương trình cho bạn bè không? Vì sao?**
 
-Có. Em sẽ giới thiệu cho những bạn đã làm một ứng dụng web và muốn tự đưa ứng dụng đó lên AWS. Em cũng sẽ nhắc các bạn dành thời gian ghi lại từng lần thử, vì đến cuối kỳ rất khó nhớ ảnh nào thuộc phiên bản nào.
+Có. Em sẽ giới thiệu cho những bạn đã làm ứng dụng web ở trường và muốn thử đưa sản phẩm lên AWS. Với em, được gặp và trao đổi với nhiều bạn ở văn phòng cũng là một lý do đáng để tham gia.
 
 ### Đề xuất và mong muốn
 
-**Một hoạt động em muốn thử**
+**Em muốn đề xuất hoạt động gì?**
 
-Em muốn hai nhóm đổi tài liệu cho nhau và thử làm theo một phần hướng dẫn của nhóm bạn. Chỗ nào người đọc phải dừng lại hỏi thì người viết sẽ biết ngay mình đã bỏ sót bước nào.
+Em muốn các nhóm đổi bài hướng dẫn cho nhau đọc thử. Chỉ cần ngồi xem một bạn lần đầu làm theo là em sẽ biết mình đã bỏ sót bước nào.
 
 **Em có muốn tiếp tục tham gia không?**
 
-Có. Nếu có dịp tham gia tiếp, em muốn học sâu hơn về cách đọc log và theo dõi một yêu cầu qua nhiều dịch vụ. Đây là phần em hay phải nhờ các bạn backend cùng kiểm tra khi giao diện nhận tin chậm.
+Có. Em muốn học thêm cách tìm nguyên nhân khi ứng dụng chạy chậm, chẳng hạn làm sao biết một tin nhắn mất nhiều thời gian nhất ở bước nào.
 
 **Góp ý thêm**
 
-Em mong những buổi chia sẻ dự án có thêm vài phút để mỗi nhóm kể lại một lỗi mình từng gặp. Riêng nhóm em có thể kể vì sao một bài kiểm thử đã đạt mà cảnh báo WebChat vẫn ghi nhầm tên kênh.
+Vì mỗi bạn đăng ký những ngày khác nhau, em nghĩ đầu buổi có thể dành vài phút để các bạn mới giới thiệu mình đang học gì. Như vậy, những bạn cùng làm một bài sẽ dễ bắt chuyện với nhau hơn.
+
+Em cảm ơn anh Lữ Hoàn Thiện, các anh chị phụ trách chương trình và các bạn đã cùng em trải qua kỳ thực tập này.

@@ -9,7 +9,7 @@ pre: "<b>1.11. </b>"
 
 * Kiểm tra những tình huống dễ làm mất bản nháp hoặc hiển thị trùng tin khi hai nhân viên cùng làm việc. Bổ sung cách đo thời gian phản hồi của hộp thư.
 
-### Nhật ký từ ngày 14 đến 20/12/2026
+### Các công việc cần triển khai trong tuần này
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ pre: "<b>1.11. </b>"
 | 7 | - Sửa cảnh báo ghi nhầm Telegram trong hội thoại WebChat. Bổ sung bước kiểm tra tên kênh vào Playwright rồi chạy lại hai ca MF-11 trên #15. Em cũng quay các thao tác trên Portal và AWS Console cho video demo. | 19/12/2026 | 19/12/2026 | [Giao diện trên CloudFront](../../5-workshop/3-manual-deployment/5-frontend/)<br>[Minh chứng MF-11](../../5-workshop/4-testing-demo/1-message-flow/) |
 | CN | - Thu âm lời thuyết minh, rà lại phụ đề và hình ảnh của 19 cảnh demo. Đối chiếu nhật ký với lịch sử Git, ghép Proposal và Workshop vào báo cáo cá nhân, kiểm tra đường dẫn ảnh và tệp CSV ở cả hai ngôn ngữ. | 20/12/2026 | 20/12/2026 | [Proposal](../../2-proposal/)<br>[Workshop](../../5-workshop/) |
 
-### Kết quả và điều em rút ra
+### Kết quả đạt được tuần 11
 
 * **Trên máy cá nhân.** Ngày 16/12, bản `7eb7bf5` đạt 82/82 bài kiểm thử đơn vị và 21/21 bài Playwright dùng dữ liệu mô phỏng. Em kiểm tra cả trường hợp một nhân viên khác nhận hội thoại khi em đang gõ. Khi API trả `409`, ô trả lời vẫn giữ bản nháp để em đọc lại trước khi quyết định làm gì tiếp theo.
 * **Đo WebChat trên AWS.** Trong lượt R1810, Portal nhận đủ 20 tin. Thời gian phản hồi của webhook ở p95 là 641,8 ms. Tính từ lúc gửi đến khi Portal nhận sự kiện WebSocket, p95 là 1.505 ms. Ban đầu em hay nhìn thời gian ở tab gửi. Lần này em mở riêng một phiên nhận để đo đúng lúc tin đến.

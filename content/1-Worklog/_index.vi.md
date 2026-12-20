@@ -5,7 +5,9 @@ chapter: false
 pre: "<b>1. </b>"
 ---
 
-Em cập nhật nhật ký đến ngày **20/12/2026**. Tám tuần đầu, em học các dịch vụ AWS và làm thử một hộp thư chạy trên máy. Từ tuần 9, nhóm chốt kiến trúc OmniInbox. Em phụ trách giao diện nhân viên, trình mô phỏng khách hàng và kiểm tra luồng tin nhắn trên AWS. Tuần 12 là kế hoạch sau ngày nộp báo cáo.
+Kỳ thực tập của em bắt đầu ngày 01/10/2026. Tuần đầu của nhật ký tính từ thứ Hai, ngày 05/10. Em ghi lại công việc đến hết **20/12/2026**, bao gồm **10 buổi tại văn phòng**. Tuần 12 là kế hoạch sau ngày chốt báo cáo.
+
+Trong tám tuần đầu, em học các dịch vụ AWS và làm thử một hộp thư trên máy. Từ tuần 9, nhóm chốt kiến trúc OmniInbox. Em phụ trách giao diện nhân viên, trình mô phỏng khách hàng và kiểm thử luồng tin nhắn. Em cũng hỗ trợ nhóm backend kiểm tra quyền kết nối WebSocket.
 
 **Tuần 1:** [AWS Free Tier và tạo tài khoản](1.1-week1/)
 

@@ -5,6 +5,8 @@ chapter: false
 pre: "<b>4. </b>"
 ---
 
+At FCAJ Community Day, I learned how queues help with long-running tasks. AWS Student Community Day made me think about security when building an interface. At the third event, a teammate and I had 90 minutes to build and test an ordering flow.
+
 ### [Event 1](4.1-event1/)
 
 &emsp;**Event Name:** FCAJ Community Day
