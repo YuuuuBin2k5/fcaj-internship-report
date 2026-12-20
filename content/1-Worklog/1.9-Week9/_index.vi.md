@@ -23,3 +23,11 @@ pre: "<b>1.9. </b>"
 * **Quyền trả lời.** Sau khi nhân viên mở hộp thư, người phụ trách có thể thay đổi ở một tab khác. Vì vậy, trước khi gửi cần kiểm tra lại người phụ trách. Nếu API trả `409`, giao diện cần cho biết hội thoại đã có người nhận.
 * **Trạng thái tin gửi.** Trong [bộ kiểm thử bản mô phỏng](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/commit/07f6a83f7c28e733c04db2415e5b67695a8e18bf), phản hồi HTTP `200` vẫn có thể mang trạng thái `FAILED`. Khi kiểm tra chức năng thử lại, em cần đối chiếu `messageId` để biết ứng dụng cập nhật tin cũ hay tạo thêm một tin khác.
 * **Giới hạn của kiểm thử trên máy.** Kiểm tra cấu trúc tệp SAM giúp phát hiện thiếu khai báo tài nguyên. Để xác nhận một tin thực sự đi qua hàng đợi và đến được Portal, nhóm còn phải đối chiếu kết quả trên AWS ở [tuần 12](../1.12-week12/).
+
+#### Gợi ý tự học theo bài lab FCAJ
+
+* [Phân phối giao diện](https://000117.awsfcaj.com/2-static-website/2.2-cloudfront/) — Vẽ đường đi của yêu cầu tải trang từ trình duyệt qua CloudFront đến S3. Phân biệt với yêu cầu lấy hội thoại.
+* [API Gateway](https://000117.awsfcaj.com/3-api/3.3-api-gateway/) — Ghép từng thao tác của giao diện với phương thức HTTP và tài nguyên mà API cung cấp.
+* [Gọi API](https://000117.awsfcaj.com/3-api/3.4-call-api/) — So sánh nội dung gửi đi và phản hồi trong ví dụ với dữ liệu mà bản mô phỏng OmniInbox cần trả về.
+* [Lưu lịch sử](https://000117.awsfcaj.com/4-dynamodb/4.3-read-write/) — Dùng một tin cụ thể để mô tả thao tác ghi và đọc lại sau khi tải lại trang. Chọn trường dùng để nhận diện tin trùng.
+* [Kiểm soát truy cập](https://000117.awsfcaj.com/6-identity/6.3-authorizer/) — Phân biệt quyền gọi API của người đã đăng nhập với quyền trả lời một hội thoại được giao cho nhân viên khác.

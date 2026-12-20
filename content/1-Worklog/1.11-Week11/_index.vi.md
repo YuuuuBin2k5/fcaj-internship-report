@@ -23,3 +23,11 @@ pre: "<b>1.11. </b>"
 * **Kiểm tra tài liệu song ngữ.** Khi thử liên kết từ mục lục đến một tuần, em cần đối chiếu cả số tuần, nội dung và ngôn ngữ của trang đích. Một đường dẫn mở bình thường vẫn có thể đưa người đọc từ bản tiếng Việt sang bản tiếng Anh.
 * **Địa chỉ kết nối.** Khi kiểm tra cấu hình, em tách địa chỉ HTTPS dùng cho REST qua CloudFront với đường dẫn `/prod` và địa chỉ `wss://` dùng cho WebSocket. Nếu hộp thư tải được lịch sử nhưng không hiện tin mới, em sẽ kiểm tra kết nối WebSocket trước.
 * **Chế độ chạy.** [Bài kiểm thử cấu hình](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/commit/afe1124068523517f790528e62684f888f8c868e) còn kiểm tra trường hợp quên tắt chế độ mô phỏng. Nếu bỏ qua bước này, nhóm có thể nhìn thấy tin nhắn thử trên màn hình và nhầm rằng ứng dụng đã kết nối với AWS.
+
+#### Gợi ý tự học theo bài lab FCAJ
+
+* [Cấu hình API Gateway](https://000135.awsfcaj.com/2-config-api-gw/) — Đọc cấu hình API trong bài lab và xác định phần cần thay đổi khi REST của OmniInbox đi qua CloudFront.
+* [Thử API bằng Postman](https://000135.awsfcaj.com/3-test-api-by-postman/) — Chọn một yêu cầu mẫu để đối chiếu phương thức, đường dẫn, mã HTTP và dữ liệu phản hồi.
+* [Kiểm tra trên trình duyệt](https://000135.awsfcaj.com/4-test-front-end/) — So sánh cùng yêu cầu trong Network với Postman. Nếu nhận HTML thay cho JSON, kiểm tra URL và cách CloudFront chọn origin.
+* [Tìm lỗi qua log](https://000085.awsfcaj.com/2-cloudwatch-monitor/2-1-cloudwatch-log/) — Chọn mốc thời gian của một yêu cầu lỗi ở trình duyệt để tìm lần gọi Lambda tương ứng trong CloudWatch Logs.
+* [Đọc cảnh báo](https://000085.awsfcaj.com/2-cloudwatch-monitor/2-3-cloudwatch-alarm/) — Xác định chỉ số, ngưỡng và khoảng đánh giá để giải thích khi nào một cảnh báo đổi trạng thái.

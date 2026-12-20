@@ -25,3 +25,10 @@ pre: "<b>1.3. </b>"
 * Phần Switch Role giúp em phân biệt hai câu hỏi dễ nhầm. Trust policy xác định ai được phép đảm nhận role, còn permissions policy quy định những thao tác được phép thực hiện với role đó.
 * **Đọc một yêu cầu bị từ chối.** Ví dụ, nếu người dùng xem được danh sách máy EC2 nhưng không bật được máy, em sẽ kiểm tra riêng quyền cho thao tác bật máy. Việc xem được danh sách chỉ xác nhận quyền đọc.
 * **Phân biệt hai thời điểm kiểm tra quyền.** Nếu không chuyển được sang role, em sẽ xem ai được phép sử dụng role đó. Nếu đã chuyển được nhưng vẫn không bật được EC2, em sẽ xem các quyền của phiên hiện tại. Đây cũng là cách đọc [ví dụ Lambda điều khiển EC2 ở tuần 8](../1.8-week8/).
+
+#### Gợi ý tự học theo bài lab FCAJ
+
+* [IAM User và Group](https://000002.awsfcaj.com/1-introduction/1.1-group-user/) — So sánh quyền gắn trực tiếp cho một người dùng với quyền nhận qua nhóm. Khi bỏ người dùng khỏi nhóm, quyền nào có thể vẫn còn?
+* [Đọc policy](https://000002.awsfcaj.com/1-introduction/1.2-iam-policy/) — Chọn một câu lệnh trong policy và xác định thao tác, tài nguyên và điều kiện áp dụng nếu có.
+* [IAM Role](https://000002.awsfcaj.com/1-introduction/1.3-iam-role/) — Tách hai câu hỏi khi đọc cấu hình của Lambda. Dịch vụ nào được nhận role và hàm được làm gì sau đó?
+* [Chuyển role](https://000002.awsfcaj.com/4-switch-roles/4.3-switchrole/) — Đối chiếu danh tính đang dùng trước và sau khi chuyển role để tránh thử quyền bằng nhầm phiên.

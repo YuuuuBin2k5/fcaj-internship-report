@@ -22,3 +22,10 @@ pre: "<b>1.6. </b>"
 * **Processing time.** Suppose a message is hidden for 30 seconds but an AI task takes 45 seconds. After 30 seconds another worker could receive the message while the first worker is still busy. This is why I would compare the visibility timeout with actual processing times.
 * **Repeated delivery.** A worker might save a result and stop before deleting the message. On the next delivery, the worker should check the request ID before saving another result. In a messaging app, I would also count how many times the message appears in the history.
 * **Isolating failures.** When using a dead-letter queue (DLQ), it helps to distinguish temporary failures from invalid data. Replaying a message with a missing field will not supply that field. Before replaying it, I would investigate the cause and check whether a result was already saved.
+
+#### Optional practice with FCAJ labs
+
+* [Queue selection](https://000077.awsfcaj.com/1-introduce/1.3-sqs/) — Compare Standard and FIFO queues for a conversation whose messages must be processed in order.
+* [Inspecting queued messages](https://000077.awsfcaj.com/3-simplesubpub/3.3-sqs-verify/) — Trace an SNS event to the subscribed queues. Distinguish arrival in a queue from completion of the task.
+* [Message filters](https://000077.awsfcaj.com/4-messagefiltering/4.2-verify-filtering/) — Compare two events with different attributes to explain why only one reaches a particular queue.
+* [Order processing example](https://000083.awsfcaj.com/4-test-operation/) — Compare checkout acknowledgement with the eventual result. Relate this to checking the Portal after the API returns `QUEUED`.

@@ -23,3 +23,11 @@ pre: "<b>1.9. </b>"
 * **Reply permissions.** Another tab can change the assignment after an agent opens the inbox. The app needs to check ownership again before sending and tell the agent when a `409` response means someone else has claimed the conversation.
 * **Delivery status.** In the [mock tests](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/commit/07f6a83f7c28e733c04db2415e5b67695a8e18bf), an HTTP `200` response can still carry a `FAILED` status. When testing a retry, I need to compare the `messageId` values to tell whether the app updated the original message or created a duplicate.
 * **Limits of local testing.** Checking the SAM template can catch missing resource declarations. Verifying that a message actually passed through the queue and reached the Portal required the [Week 12 AWS tests](../1.12-week12/).
+
+#### Optional practice with FCAJ labs
+
+* [Serving the interface](https://000117.awsfcaj.com/2-static-website/2.2-cloudfront/) — Trace a page request through CloudFront to S3 and distinguish it from a request for conversations.
+* [API Gateway](https://000117.awsfcaj.com/3-api/3.3-api-gateway/) — Match each interface action to an HTTP method and API resource.
+* [Calling the API](https://000117.awsfcaj.com/3-api/3.4-call-api/) — Compare the sample request and response with the data expected from the OmniInbox mock.
+* [Persisting messages](https://000117.awsfcaj.com/4-dynamodb/4.3-read-write/) — Trace one message through a write and a read after reloading the page. Choose a field to identify duplicates.
+* [API access control](https://000117.awsfcaj.com/6-identity/6.3-authorizer/) — Distinguish access to an authenticated API from permission to reply to another agent’s conversation.
