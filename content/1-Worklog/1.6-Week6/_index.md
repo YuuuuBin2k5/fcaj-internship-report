@@ -19,3 +19,6 @@ pre: "<b>1.6. </b>"
 
 * I finished my [FCAJ Community Day report](../../4-eventparticipated/4.1-event1/). The example I remember best was an app that lets the user know a request has been queued while an AI task runs in the background.
 * If a worker has not deleted a message when the visibility timeout expires, another worker can receive it. That helped me understand why a task might run twice.
+* **Processing time.** Suppose a message is hidden for 30 seconds but an AI task takes 45 seconds. After 30 seconds another worker could receive the message while the first worker is still busy. This is why I would compare the visibility timeout with actual processing times.
+* **Repeated delivery.** A worker might save a result and stop before deleting the message. On the next delivery, the worker should check the request ID before saving another result. In a messaging app, I would also count how many times the message appears in the history.
+* **Isolating failures.** When using a dead-letter queue (DLQ), it helps to distinguish temporary failures from invalid data. Replaying a message with a missing field will not supply that field. Before replaying it, I would investigate the cause and check whether a result was already saved.

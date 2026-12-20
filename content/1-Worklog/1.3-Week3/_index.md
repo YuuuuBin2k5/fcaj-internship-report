@@ -23,3 +23,5 @@ pre: "<b>1.3. </b>"
 * The `AdminGroup` and `AdminUser` example helped me understand how to give several users the same permissions through a group policy.
 * When I read a policy, I start with `Effect` to see whether the statement allows or denies access. I then check `Action` and `Resource` together to see which operations and resources it covers.
 * The Switch Role example cleared up two different questions for me. A trust policy identifies who can assume a role. The permissions policy defines what someone using that role can do.
+* **Reading an access denial.** If a user can list EC2 instances but cannot start one, I would check the permission for the start operation separately. Listing instances only demonstrates read access.
+* **Knowing when to check each policy.** If switching roles fails, I would check who can assume the role. If the switch succeeds but starting EC2 fails, I would check the current session’s permissions. The [Lambda and EC2 example in Week 8](../1.8-week8/) illustrates the same distinction.

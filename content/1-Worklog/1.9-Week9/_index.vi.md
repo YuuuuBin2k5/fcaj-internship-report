@@ -20,3 +20,6 @@ pre: "<b>1.9. </b>"
 
 * Em đã bàn giao bản mô phỏng cho nhóm. Hai tab trong cùng trình duyệt dùng chung dữ liệu nên một người có thể vừa gửi câu hỏi từ Customer Simulator, vừa mở Agent Portal để trả lời.
 * Cả 18 bài kiểm thử đơn vị của bản ngày 27/11 đều đạt. Ở thời điểm bàn giao, em mới kiểm tra trên máy với dữ liệu mô phỏng.
+* **Quyền trả lời.** Sau khi nhân viên mở hộp thư, người phụ trách có thể thay đổi ở một tab khác. Vì vậy, trước khi gửi cần kiểm tra lại người phụ trách. Nếu API trả `409`, giao diện cần cho biết hội thoại đã có người nhận.
+* **Trạng thái tin gửi.** Trong [bộ kiểm thử bản mô phỏng](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/commit/07f6a83f7c28e733c04db2415e5b67695a8e18bf), phản hồi HTTP `200` vẫn có thể mang trạng thái `FAILED`. Khi kiểm tra chức năng thử lại, em cần đối chiếu `messageId` để biết ứng dụng cập nhật tin cũ hay tạo thêm một tin khác.
+* **Giới hạn của kiểm thử trên máy.** Kiểm tra cấu trúc tệp SAM giúp phát hiện thiếu khai báo tài nguyên. Để xác nhận một tin thực sự đi qua hàng đợi và đến được Portal, nhóm còn phải đối chiếu kết quả trên AWS ở [tuần 12](../1.12-week12/).
