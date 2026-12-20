@@ -9,7 +9,7 @@ Kỳ thực tập của em tại First Cloud AI Journey bắt đầu vào thứ 
 
 Sau khi làm quen với AWS, em học cách phân quyền, cấu hình mạng và kết nối các dịch vụ qua từng bài thực hành. Từ tuần 9, em cùng nhóm triển khai OmniInbox. Em phụ trách giao diện nhân viên, trình mô phỏng khách hàng và kiểm thử luồng tin nhắn. Em cũng hỗ trợ nhóm backend kiểm tra quyền kết nối WebSocket.
 
-[Tài liệu học tập của FCAJ](https://hcm-rules.awsfcaj.com/instructions/document) gồm [bài giảng AWS Study Group](https://www.youtube.com/watch?v=AQlsd0nWdZk&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i), [lộ trình Bootcamp](https://master.d31mm2rc5713dr.amplifyapp.com/) và [các bài thực hành Cloud Journey](https://cloudjourney.awsfcaj.com/). Bảng công việc ghi những hoạt động theo ngày. Phần tự học cuối một số tuần gợi ý cách ôn lại kiến thức qua bài lab.
+[Tài liệu học tập của FCAJ](https://hcm-rules.awsfcaj.com/instructions/document) gồm [bài giảng AWS Study Group](https://www.youtube.com/watch?v=AQlsd0nWdZk&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i), [lộ trình Bootcamp](https://master.d31mm2rc5713dr.amplifyapp.com/) và [các bài thực hành Cloud Journey](https://cloudjourney.awsfcaj.com/). Trong bảng, mỗi dòng ghi một công việc. Những dòng cùng ngày thuộc cùng một ngày học. Phần *Ôn tập* là bài thực hành tham khảo cho công việc đó.
 
 **Tuần 1:** [Bắt đầu kỳ thực tập tại First Cloud AI Journey](1.1-week1/)
 
