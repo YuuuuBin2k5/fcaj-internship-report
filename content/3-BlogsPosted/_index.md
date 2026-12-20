@@ -5,7 +5,9 @@ chapter: false
 pre: "<b>3. </b>"
 ---
 
-These three posts are a team effort by OmniInbox. The second one relates most closely to my work on the frontend. I learned to check the response body because a successful request can still return an HTML page when the interface expects JSON.
+Our OmniInbox team worked together on the first three posts. The second relates most closely to my frontend work. It taught me to inspect the response body because even an HTTP `200` response can contain HTML when the app expects JSON.
+
+In the fourth post, I connect Dương Trung Nam’s email example to the way OmniInbox handles message retries.
 
 ### [Blog 1 – Optimizing a serverless backend for 3 million requests a month](3.1-blog1/)
 
@@ -18,3 +20,7 @@ A product request returns `200 OK`, yet React fails to parse the JSON. Our team 
 ### [Blog 3 – How Amazon CloudFront reduces origin load during a game launch like GTA VI](3.3-blog3/)
 
 If 10,000 players request the same chunk of a game while the cache is empty, how many requests reach the origin? Our team looks at traffic from the GTA VI launch and uses an AWS example to explain how CloudFront combines requests and caches data across multiple tiers to reduce the load on Amazon S3.
+
+### [Blog 4 – Moving recurring jobs from crontab on EC2 to EventBridge Scheduler and AWS Lambda](3.4-blog4/)
+
+What happens to a scheduled email when an application scales from one EC2 instance to three? Trung Nam’s example helped me understand why scheduling and duplicate prevention need separate checks.
