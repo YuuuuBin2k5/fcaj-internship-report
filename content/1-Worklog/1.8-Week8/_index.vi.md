@@ -5,18 +5,21 @@ chapter: false
 pre: "<b>1.8. </b>"
 ---
 
-### Mục tiêu tuần 8:
+### Mục tiêu tuần 8
 
-* Làm bản mô phỏng để nhóm thử nhắn tin ở cả vai trò khách hàng và nhân viên. Xử lý tình huống hai nhân viên cùng thao tác trên một hội thoại.
+* Tìm hiểu quyền của hàm Lambda qua ví dụ bật, tắt EC2. Áp dụng kiến thức về SQS và DynamoDB vào bài toán lưu lịch sử trò chuyện.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc cần triển khai trong tuần này
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 6 | - Xây dựng Agent Portal để nhân viên xem, nhận và trả lời hội thoại. Ở tab thứ hai, dùng Customer Simulator để gửi tin thử từ phía khách.<br>- Thêm kiểm tra người phụ trách trước khi cho gửi. Nếu hai người cùng nhận một hội thoại, xử lý phản hồi `409` để người còn lại biết hội thoại đã được nhận. | 27/11/2026 | 27/11/2026 | [API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html)<br>[DynamoDB conditions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html)<br>[Portal · 07f6a83](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/commit/07f6a83f7c28e733c04db2415e5b67695a8e18bf) |
-| 7 | - Sửa cách đọc địa chỉ REST và WebSocket để loại khoảng trắng và dấu `/` thừa ở cuối. Bổ sung bài kiểm thử cho hai kiểu URL.<br>- Ghi cách cấu hình vào README và thêm kiểm tra cấu trúc của tệp AWS SAM trước khi triển khai. | 28/11/2026 | 28/11/2026 | [API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html)<br>[AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-specification-template-anatomy.html)<br>[WebSocket · 3fb2e6b](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/commit/3fb2e6b926ee7a5326ac779985cffa7d7102f334)<br>[AWS SAM · d49361f](https://github.com/YuuuuBin2k5/fcaj-omniinbox-backend/commit/d49361fd6d8689303270541f1ba9f5b950a72c4f) |
+| 3 | **Tại văn phòng**<br>Đọc đoạn mã dùng Lambda để bật và tắt EC2. Xác định đoạn lọc máy theo tag và đoạn gọi API.<br>Đối chiếu các lệnh trong hàm với quyền được cấp qua IAM role.<br>*Bài học*<br>Đoạn mã lọc theo thẻ xác định máy nào được chọn. Quyền của vai trò IAM quyết định hàm có được phép bật hoặc tắt máy đó hay không. | 17/11/2026 | 17/11/2026 | [Lambda execution role](https://000022.awsfcaj.com/4-createroleforlambda/)<br>[Lambda & EC2](https://000022.awsfcaj.com/5-createlambdafunction/) |
+| 5 | - Từ ví dụ ở Community Day, tìm hiểu cách Lambda nhận và xử lý tin trong hàng đợi SQS.<br>- Phân tích trường hợp Lambda gặp lỗi sau khi ghi dữ liệu và nhận lại cùng một tin ở lần xử lý tiếp theo. | 19/11/2026 | 19/11/2026 | [Lambda & SQS](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html)<br>[SQS dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) |
+| 6 | - Xem ví dụ `GetItem` và `Query` trong bài DynamoDB. Thử phác thảo trên giấy một hội thoại có ba tin nhắn, trong đó hai tin đến cùng giây.<br>- Chọn khóa để vừa lấy được lịch sử theo thời gian, vừa phân biệt được hai tin đó. | 20/11/2026 | 20/11/2026 | [DynamoDB CLI](https://000039.awsfcaj.com/1-lhol/1.2/)<br>[DynamoDB keys](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html) |
+| 7 | - Tham dự AWS Student Community Day Vietnam. Sau phần chia sẻ về bảo mật, em nghĩ thêm về cách giới hạn những thao tác mà một người dùng đã đăng nhập được phép thực hiện. | 21/11/2026 | 21/11/2026 | [AWS Student Community Day Vietnam](../../4-eventparticipated/4.2-event2/) |
 
-### Kết quả đạt được tuần 8:
+### Kết quả đạt được tuần 8
 
-* Em đã bàn giao bản mô phỏng cho nhóm. Hai tab trong cùng trình duyệt dùng chung dữ liệu nên một người có thể vừa gửi câu hỏi từ Customer Simulator, vừa mở Agent Portal để trả lời.
-* Cả 18 bài kiểm thử đơn vị của bản ngày 27/11 đều đạt. Ở thời điểm bàn giao, em mới kiểm tra trên máy với dữ liệu mô phỏng.
+* Qua ví dụ bật và tắt EC2 bằng Lambda, em hiểu cách dùng tag để chọn máy cần thao tác. Quyền gọi `StartInstances` và `StopInstances` được cấp qua IAM role của hàm.
+* Điều em chú ý nhất là trường hợp Lambda đã lưu tin nhắn rồi gặp lỗi. SQS có thể giao lại tin đó, nên em cần dùng mã tin nhắn gốc để kiểm tra trùng khi ghi dữ liệu.
+* Với ví dụ hai tin nhắn đến cùng một giây, em chọn mã hội thoại làm partition key và ghép thời gian với mã tin nhắn làm sort key. Cách này giúp phân biệt hai tin và dùng `Query` để lấy lịch sử của từng hội thoại.

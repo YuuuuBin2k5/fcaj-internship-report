@@ -5,21 +5,22 @@ chapter: false
 pre: "<b>1.2. </b>"
 ---
 
-### Week 2 Objectives:
+### Week 2 Objectives
 
-* Learn how IAM Users, Groups, Policies, and Roles manage access.
-* Understand how users inherit permissions from a group and how to switch roles in the console.
+* Find the FCAJ labs and learn to navigate the AWS Management Console.
+* Learn about Free Tier, account registration, and cost monitoring.
 
-### Tasks to be carried out this week:
+### Tasks to be carried out this week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Mon | - Compared the root user with an IAM user and reviewed how groups organise access.<br>- Identified `Effect`, `Action` and `Resource` in a sample policy. | 12/10/2026 | 12/10/2026 | [IAM — introduction](https://000002.awsfcaj.com/) |
-| Wed | - Followed the example of creating `AdminGroup`, attaching a policy and adding `AdminUser` to the group.<br>- Reviewed the IAM sign-in steps and how to check the permissions a user inherits from a group. | 14/10/2026 | 14/10/2026 | [IAM — create Groups and Users](https://000002.awsfcaj.com/) |
-| Fri | - Read the Switch Role example for `OperatorUser` and `AdminRole`.<br>- Compared the trust policy with the role’s permissions policy and reviewed the order for removing the lab resources. | 16/10/2026 | 16/10/2026 | [IAM — Roles, role switching, and cleanup](https://000002.awsfcaj.com/) |
+| Mon | **At the office**<br>Found the FCAJ learning materials and read the AWS Free Tier overview.<br>Followed the registration guide, created my AWS account and signed in to the console.<br>*What I learned*<br>I learned to find a service in the console and check the selected Region before starting a lab. | 05/10/2026 | 05/10/2026 | [FCAJ resources](https://hcm-rules.awsfcaj.com/instructions/document) · [AWS account setup](https://000001.awsfcaj.com/) |
+| Tue | - Compared the credit terms of the Free and Paid plans.<br>- Read about the relationship between Regions and Availability Zones and looked up services from the FCAJ learning path in the console. | 06/10/2026 | 06/10/2026 | [AWS Free Tier](https://000001.awsfcaj.com/) |
+| Thu | - Reviewed where to find charges and remaining credits in Billing.<br>- Read the AWS Budgets example, focusing on the alert threshold and the email recipient. | 08/10/2026 | 08/10/2026 | [AWS Budgets](https://000007.awsfcaj.com/) · [Free Tier and costs](https://000001.awsfcaj.com/) |
+| Fri | - Reviewed which resources can continue to incur charges after a lab and how to clean them up.<br>- Summarised my Free Tier notes and read the introduction to IAM. | 09/10/2026 | 09/10/2026 | [Free Tier guide](https://000001.awsfcaj.com/) · [IAM introduction](https://000002.awsfcaj.com/) |
 
-### Week 2 Achievements:
+### Week 2 Achievements
 
-* The `AdminGroup` and `AdminUser` example helped me understand how to give several users the same permissions through a group policy.
-* When I read a policy, I start with `Effect` to see whether the statement allows or denies access. I then check `Action` and `Resource` together to see which operations and resources it covers.
-* The Switch Role example cleared up two different questions for me. A trust policy identifies who can assume a role. The permissions policy defines what someone using that role can do.
+* I created my AWS account on 5 October 2026 and learned how to find services in the AWS Management Console.
+* When comparing the Free and Paid plans, I focused on how each plan handles credits. I also learned where to find my remaining credits and current charges in Billing.
+* The AWS Budgets guide helped me understand how to choose a spending threshold and where the email alert goes when costs reach it.

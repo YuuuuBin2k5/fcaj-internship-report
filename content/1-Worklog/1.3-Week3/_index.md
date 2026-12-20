@@ -5,18 +5,21 @@ chapter: false
 pre: "<b>1.3. </b>"
 ---
 
-### Week 3 Objectives:
+### Week 3 Objectives
 
-* Learn the basic components of Amazon VPC.
-* Understand connectivity through subnets, route tables, an Internet Gateway, and Security Groups.
+* Learn how IAM Users, Groups, Policies, and Roles manage access.
+* Understand how users inherit permissions from a group and how to switch roles in the console.
 
-### Tasks to be carried out this week:
+### Tasks to be carried out this week
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Wed | **At the office**<br>Read the Amazon VPC lab diagram and compared the VPC address range with each subnet’s CIDR block.<br>Traced the setup from creating the VPC and subnets to attaching an internet gateway and associating a route table with a subnet.<br>Compared where security groups and network ACLs filter traffic in the diagram.<br>*What I learned*<br>To identify a public subnet, I check its route table for a direct route to an internet gateway. | 21/10/2026 | 21/10/2026 | [Amazon VPC — fundamentals](https://000003.awsfcaj.com/) |
+| Mon | - Compared the root user with an IAM user and reviewed how groups organise access.<br>- Identified `Effect`, `Action` and `Resource` in a sample policy. | 12/10/2026 | 12/10/2026 | [IAM — introduction](https://000002.awsfcaj.com/) |
+| Wed | - Followed the example of creating `AdminGroup`, attaching a policy and adding `AdminUser` to the group.<br>- Reviewed the IAM sign-in steps and how to check the permissions a user inherits from a group. | 14/10/2026 | 14/10/2026 | [IAM — create Groups and Users](https://000002.awsfcaj.com/) |
+| Fri | - Read the Switch Role example for `OperatorUser` and `AdminRole`.<br>- Compared the trust policy with the role’s permissions policy and reviewed the order for removing the lab resources. | 16/10/2026 | 16/10/2026 | [IAM — Roles, role switching, and cleanup](https://000002.awsfcaj.com/) |
 
-### Week 3 Achievements:
+### Week 3 Achievements
 
-* I learned to read a VPC’s CIDR block and identify the address range assigned to each subnet. To tell whether a subnet is public, I check its route table for a route to an internet gateway.
-* I learned where to look when traffic is blocked. A security group controls traffic at the network interface, while a network ACL applies to the entire subnet.
+* The `AdminGroup` and `AdminUser` example helped me understand how to give several users the same permissions through a group policy.
+* When I read a policy, I start with `Effect` to see whether the statement allows or denies access. I then check `Action` and `Resource` together to see which operations and resources it covers.
+* The Switch Role example cleared up two different questions for me. A trust policy identifies who can assume a role. The permissions policy defines what someone using that role can do.
