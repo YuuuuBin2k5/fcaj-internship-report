@@ -31,4 +31,4 @@ I spent the first eight weeks learning AWS services and building a local inbox p
 
 **Week 11:** [From lost drafts to acceptance testing on AWS](1.11-week11/)
 
-**Week 12:** [Cost review and documentation handoff](1.12-week12/) (proposed schedule)
+**Week 12:** [Cost review and documentation handoff](1.12-week12/)

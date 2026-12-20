@@ -30,6 +30,8 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ 01/10/2026 đến 01/01/2027
 
+&emsp; **Thời gian thực hiện workshop OmniInbox:** Từ 23/11/2026 đến 20/12/2026
+
 <img src='{{< asset "images/avatar.jpg" >}}' alt="Ảnh đại diện sinh viên" width="240">
 
 ### Nội dung báo cáo

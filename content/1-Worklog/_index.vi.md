@@ -31,4 +31,4 @@ Trong tám tuần đầu, em học các dịch vụ AWS và làm thử một h�
 
 **Tuần 11:** [Từ lỗi mất bản nháp đến nghiệm thu OmniInbox trên AWS](1.11-week11/)
 
-**Tuần 12:** [Đối chiếu chi phí và bàn giao tài liệu](1.12-week12/) (dự kiến)
+**Tuần 12:** [Đối chiếu chi phí và bàn giao tài liệu](1.12-week12/)
