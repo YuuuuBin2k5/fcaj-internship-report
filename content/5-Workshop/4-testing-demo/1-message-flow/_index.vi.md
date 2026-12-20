@@ -20,11 +20,11 @@ Mục tiêu là theo một tin thử từ lúc gửi đến khi người nhận 
 
 > **Bản dùng cho 13 bài đã đạt tại Sydney, ngày 18/12/2026.** CloudFront phục vụ frontend PR #11 (`976d013`), khớp 14 URL trong manifest. Nhóm đối chiếu mã API Handler, Normalizer và Outbound với [HN-19 `057b8cf`](https://github.com/YuuuuBin2k5/fcaj-omniinbox-backend/commit/057b8cf257ef17a06083824b44bcbdb7913d01f8) ngày 17/12. Hai bài chạy lại dùng bộ kiểm thử [PR #13](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/pull/13) trên cùng bản ứng dụng. Phần phân trang của PR #12 chưa được triển khai trong lượt này.
 
-Trước khi kiểm thử, so sánh SHA-256 của từng ZIP Lambda đã triển khai với ZIP bạn định dùng. Kiểm tra `index.mjs` và `origin-guard.mjs` trong cùng gói; chỉ so handler có thể bỏ sót Origin Guard khác phiên bản. Ghi riêng revision của từng hàm. Tham chiếu `7080dcf` và HN-19 bên dưới xác định gói lịch sử của nhóm, không phải phiên bản bắt buộc cho môi trường của bạn.
+Đối chiếu `CodeSha256` trên Lambda với SHA-256 dạng Base64 của từng ZIP đã tải lên theo [5.3.3](../../3-manual-deployment/3-lambda-rest-api/). Ghi lại phiên bản từng hàm. Với Ingest, API và Outbound, kiểm tra thêm `origin-guard.mjs` cùng cấp với `index.mjs`. Normalizer và WS không đóng gói helper này.
 
 ### Diễn tập trước khi dùng AWS
 
-Các lệnh diễn tập này áp dụng cho checkout frontend kiểm thử được tài liệu hóa. Trước tiên chạy `npm run` tại thư mục frontend và xác nhận cả hai script có trong danh sách; checkout local hiện tại có thể không có chúng. Cài phiên bản Playwright và Chromium của checkout đó theo [mục 5.3.5](../../3-manual-deployment/5-frontend/). Lệnh đầu mở hai bài MF-10 trên mock. Lệnh sau diễn tập bộ kiểm thử AWS trong local, gồm kiểm tra an toàn và 17 bài Playwright. Cả hai đều dùng dữ liệu mô phỏng.
+Dùng mã kiểm thử frontend #16 (`005e715`). Cài các thư viện và Chromium theo [mục 5.3.5](../../3-manual-deployment/5-frontend/). Lệnh đầu mở hai bài MF-10 trên mock. Lệnh sau chạy 9 bài kiểm tra an toàn và 17 bài Playwright với dữ liệu mô phỏng. Cả hai lệnh đều chạy cục bộ.
 
 ```bash
 npm run test:e2e -- --grep MF-10 --headed

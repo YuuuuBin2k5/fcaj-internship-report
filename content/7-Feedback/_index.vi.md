@@ -1,5 +1,5 @@
 ---
-title: "Chia sẻ, đóng góp ý kiến"
+title: "Chia sẻ và góp ý"
 weight: 7
 chapter: false
 pre: "<b>7. </b>"

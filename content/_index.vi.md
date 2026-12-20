@@ -47,7 +47,7 @@ Một lỗi em nhớ rõ là khi hai nhân viên cùng nhận một hội thoạ
 ## Mục lục
 
 1. [Nhật ký công việc](1-worklog/)
-2. [Đề xuất dự án](2-proposal/)
+2. [Bản đề xuất](2-proposal/)
 3. [Các bài viết đã đăng](3-blogsposted/)
 4. [Các sự kiện đã tham gia](4-eventparticipated/)
 5. [Workshop](5-workshop/)

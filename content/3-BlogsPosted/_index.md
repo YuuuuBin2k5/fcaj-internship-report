@@ -1,5 +1,5 @@
 ---
-title: "Blogs Posted"
+title: "Blog Posts"
 weight: 3
 chapter: false
 pre: "<b>3. </b>"

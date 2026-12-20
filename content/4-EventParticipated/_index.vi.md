@@ -1,5 +1,5 @@
 ---
-title: "Các events đã tham gia"
+title: "Các sự kiện đã tham gia"
 weight: 4
 chapter: false
 pre: "<b>4. </b>"
