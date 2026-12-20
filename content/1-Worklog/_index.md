@@ -5,7 +5,7 @@ chapter: false
 pre: "<b>1. </b>"
 ---
 
-My worklog covers 12 weeks of the FCAJ internship.
+This log covers my work through **20 December 2026**. I spent the first eight weeks learning AWS services and building a local inbox prototype. In week 9, the team settled on the OmniInbox architecture. I worked on the Agent Portal, the Customer Simulator and message flow tests on AWS. Week 12 is my plan for the period after submission.
 
 **Week 1:** [AWS Free Tier and account setup](1.1-week1/)
 
@@ -27,6 +27,6 @@ My worklog covers 12 weeks of the FCAJ internship.
 
 **Week 10:** [CloudFront configuration and the OmniInbox workspace](1.10-week10/)
 
-**Week 11:** [Conversation updates and message flow tests](1.11-week11/)
+**Week 11:** [From lost drafts to acceptance testing on AWS](1.11-week11/)
 
-**Week 12:** [AWS verification and workshop handoff](1.12-week12/) (proposed schedule)
+**Week 12:** [Cost review and documentation handoff](1.12-week12/) (proposed schedule)

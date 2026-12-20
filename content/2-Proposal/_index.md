@@ -1,144 +1,121 @@
 ---
 title: "Proposal"
+date: 2026-12-08
 weight: 2
 chapter: false
-pre: "<b>2. </b>"
+pre: " <b> 2. </b> "
+params:
+  screenshot_revision: "828f847d14b0"
 ---
 
-# OmniInbox – A Shared Inbox for Customer Support
+# OmniInbox — Omnichannel Customer Support Inbox
 
-## Building a messaging interface with AWS serverless services
+## 1. Executive Summary
 
-### 1. Executive Summary
+OmniInbox helps online stores consolidate customer messages into a unified interface where support agents can read and reply to conversations. The initial release targets small and medium stores with about 2 support agents, integrating Telegram as a live channel alongside three simulated channels (Shopee, Zalo, and WebChat). The solution uses an AWS Serverless architecture with regional resources deployed in Sydney (ap-southeast-2), combined with Amazon CloudFront and AWS WAF Global to distribute and protect web and API traffic while minimizing server management overhead.
 
-My team proposes OmniInbox for a small online store where two support agents share responsibility for incoming messages. When an agent opens the inbox, they need to see what the customer asked, who is handling the conversation, and which questions still need a reply.
+## 2. Problem Statement
 
-I am responsible for the **Agent Portal**, where staff manage conversations, and the **Customer Simulator**, which lets the team send test messages from a customer's perspective. I will connect both interfaces to AWS and check that the messages each side sees match the saved conversation history.
+### Current Problem
+Online stores engage customers across multiple platforms to maximize reach, causing messages to scatter across separate apps. With limited staff, this leads to missed inquiries, slow response times, and difficulty tracking which agent owns each conversation.
 
-The demo will use **Telegram** as the live channel and simulate **Shopee, Zalo, and WebChat**. The Portal will label every conversation created through the Simulator as *Simulated*.
+### Solution
+Build a unified chat portal where new messages appear in real time without page reloads, conversation history is persisted, and agents reply directly from a single interface. Each conversation tracks its status (open, pending, resolved) and assigned agent.
 
-### 2. Problem Statement
+### Benefits & Return on Investment (ROI)
+- Reduces time spent switching between messaging apps.
+- Supports conversation handoff between agents and prevents duplicate replies to the same customer.
+- For 2 support agents and 6,000 messages per month, the estimated infrastructure cost is **$8.45 per month** before tax. We propose setting a **$10 monthly budget** in AWS Budgets and receiving alerts when costs reach **80% and 100%** of that budget.
 
-### What’s the Problem?
+## 3. Solution Architecture
 
-Suppose a customer asks whether a shirt is available in size M. One agent goes to check the stock. A second agent starts their shift, sees the unanswered message, and goes to check the same item. Both can see the question, but neither knows what the other is doing. A follow-up message could easily get lost during the handover.
+Regional AWS resources are placed in Sydney (ap-southeast-2), while Amazon CloudFront and AWS WAF Global operate outside that Region. Web requests, REST API calls, and webhooks pass through CloudFront protected by an AWS WAF Web ACL; CloudFront routes traffic to Amazon S3 or Amazon API Gateway. Incoming messages flow through queues and processors before being stored and pushed to support agents.
 
-### The Solution
+### OmniInbox Architecture
 
-I propose showing the assigned agent and conversation status next to the reply box. Agents can filter unassigned conversations, claim one, reply, and mark it as resolved. If two agents try to claim the same conversation at once, only one claim succeeds. The other agent sees who took the conversation and keeps their draft.
-
-### Benefits and Return on Investment
-
-A shared inbox could reduce the time agents spend checking with each other and help prevent duplicate replies. To assess the benefit, I will ask two agents to handle the same set of questions using their usual process and then OmniInbox. I will compare the time to first reply, the number of missed questions, and the number of duplicate replies. Once the store knows how many hours it saves and the hourly cost of staff time, it can compare those savings with the monthly operating cost.
-
-### 3. Solution Architecture
-
-The team chose **Asia Pacific (Sydney), `ap-southeast-2`**, for regional resources. Amazon CloudFront and the associated AWS WAF web ACL operate globally. With two agents working in shifts, we can use Lambda to handle requests as they arrive and SQS to absorb bursts of incoming messages.
-
-![OmniInbox architecture showing the path from messaging channels through AWS to the Agent Portal]({{< asset "images/2-Proposal/omniinbox-architecture.png" >}})
-
-*Figure 1. System architecture by the OmniInbox team. [View the full-size diagram]({{< asset "images/2-Proposal/omniinbox-architecture.png" >}}).*
+{{< workshop-screenshot src="images/2-Proposal/omniinbox-architecture.png" alt="OmniInbox Architecture" >}}
 
 ### AWS Services Used
-
-- **Amazon S3, Amazon CloudFront, and AWS WAF** serve the web application from a private bucket using Origin Access Control (OAC). WAF filters requests at CloudFront. CloudFront forwards REST and webhook requests to API Gateway with caching disabled for both routes.
-- **Amazon Cognito** authenticates agents. **AWS IAM** limits each Lambda function to the permissions it needs. **AWS Systems Manager Parameter Store** keeps bot credentials out of the web application.
-- **Amazon API Gateway and AWS Lambda** handle conversation assignments, history requests, and replies. The WebSocket API delivers new messages while agents have the Portal open.
-- **Amazon SQS** separates message intake from processing. **Amazon DynamoDB** stores messages, conversation status, and the assigned agent so the next shift can pick up where the previous one left off.
-- **Amazon CloudWatch and Amazon SNS** help the team track errors and receive alerts. **AWS CloudTrail** records configuration changes for later investigation.
+- **Amazon API Gateway (REST and WebSocket) & AWS Lambda:** ingest, process, and send messages; push new updates to browsers in real time.
+- **Amazon SQS & Amazon DynamoDB:** decouple message processing with queues and store conversations and messages.
+- **Amazon CloudFront & AWS WAF:** a single distribution attached to a Global Web ACL to filter requests, enforce rate limits, and route web, REST API, and webhook traffic.
+- **Amazon S3:** hosts static web assets in a private bucket accessible only by CloudFront via Origin Access Control (OAC).
+- **Amazon Cognito, AWS IAM & AWS Systems Manager Parameter Store:** authenticate agents, enforce least-privilege access, and store secrets.
+- **Amazon CloudWatch, Amazon SNS & AWS CloudTrail:** monitor health, deliver alarms, and audit configuration changes.
 
 ### Component Design
+- **Communication Channels:** Telegram (live channel) and three simulated channels (Shopee, Zalo, WebChat), always labeled as "Simulated".
+- **Web & API Entry Point:** WAF inspects requests at CloudFront; static assets are served from S3, while REST API and webhook requests are forwarded to API Gateway with caching disabled. The Web ACL attaches to CloudFront without a separate endpoint.
+- **Message Processors:** normalize payloads, enforce deduplication, persist records, and dispatch replies back to the originating channel.
+- **Agent Portal:** view, assign, and reply to conversations; authenticate directly against Cognito and receive real-time updates over a ticket-authenticated WebSocket connection. Both direct connections bypass the CloudFront Web ACL.
 
-1. **Sign-in.** The Portal authenticates directly with Cognito, then calls the REST API through CloudFront to retrieve history and request a connection ticket. The browser uses that ticket to open a WebSocket directly with API Gateway. The CloudFront web ACL does not cover the direct Cognito and WebSocket connections.
-2. **Incoming messages.** Telegram sends a webhook through CloudFront. A Lambda function accepts the request and queues the message in SQS. A worker checks for duplicates, saves the message in DynamoDB, and notifies the Portal over WebSocket. For the three simulated channels, the Simulator submits test messages through the REST API. A `QUEUED` response only tells me that the message entered the queue. I still need to check when it appears in the Portal.
-3. **Replies.** The Portal sends the reply text and conversation ID. The backend uses the stored conversation to identify the recipient and channel. I will reopen the history in the Portal and compare it with what arrived in Telegram or the Simulator.
+## 4. Technical Implementation
 
-### 4. Technical Implementation
+### Implementation Phases
+1. **Requirements & Architecture Design:** finalize scope, channels, inbound/outbound flows, and the architecture diagram.
+2. **Cost Estimation & Sizing:** prepare a pay-as-you-go baseline estimate for the approved architecture; defer CloudFront flat-rate plan comparisons and cost-tuning experiments until operational baseline metrics exist.
+3. **Frontend & AWS Service Integration:** build the agent portal and configure CloudFront + WAF, API Gateway, SQS/DLQ, DynamoDB, Cognito, and the Telegram bot webhook.
+4. **Testing, Hardening & Demo:** verify inbound/outbound messaging, deduplication, error/DLQ handling, security controls, and alarms; confirm REST API/webhook responses are uncached and direct API origin access is blocked to prevent WAF bypass; finalize documentation and demo.
 
-**Implementation Phases**
+### Technical Requirements
+- An AWS account and a Telegram Bot.
+- Foundational knowledge of web applications and AWS Serverless services.
+- Frontend built with React/Vite; backend business logic running on Node.js 22.x on AWS Lambda (arm64 architecture).
 
-1. Build both interfaces with React and Vite. Use two browser tabs and simulated data to ask a question, claim the conversation, and send a reply.
-2. Agree on message IDs, conversation versions, and delivery states with the team. Check that a reply appears once even when the WebSocket event arrives before the REST response.
-3. Configure the Sydney build and connect Cognito, REST, and WebSocket. Work with the team to verify that API requests go through CloudFront and that direct requests to the REST API origin are blocked.
-4. Repeat the scenarios with two separate accounts, measure message delivery time, and compare the observations with CloudWatch logs. Record local and AWS results separately and document how to repeat the tests and clean up after the demo.
+## 5. Timeline & Milestones
 
-**Technical Requirements**
+- **Weeks 1–8:** learn and practice core AWS services.
+- **Week 9:** finalize project scope, architecture, and cost estimation.
+- **Weeks 10–11:** build and integrate frontend, backend, and AWS infrastructure.
+- **Week 12:** test, finalize documentation, and deliver the demo.
 
-- An AWS account with permissions for the assigned deployment tasks, two Cognito test accounts, and a Telegram bot configured by the team.
-- Node.js 22, React, Vite, and Playwright for the web application. The backend runs on AWS Lambda using Node.js 22.x on arm64.
-- The web application needs the CloudFront URL, the WebSocket URL, and the public Cognito configuration. Only the backend may read the bot credentials.
+## 6. Budget Estimation
 
-### 5. Timeline & Milestones
+### Cost Assumptions
 
-**Project Timeline**
+- **Workload Scale:** 2 support agents, 8 hours/day, 22 days/month; 6,000 messages/month (3,000 inbound and 3,000 outbound replies).
+- **Web & API Traffic:** 10,000 static web requests and 12,000 REST API/webhook requests routed through the same CloudFront distribution and WAF (~22,000 requests/month total); API/webhook paths are uncached.
+- **Data Transfer:** CloudFront transfers 1.12 GB/month to viewers (1 GB of static content and 0.12 GB of API responses) and 0.12 GB/month to the API origin. The estimate excludes 0.18 GB/month of direct traffic from WebSocket, Telegram and other connections outside CloudFront.
+- **WebSocket & Lambda:** WebSocket accounts for 21,120 connection minutes, 20,000 messages and at least 176 sessions per month. The estimate assumes 19,276 monthly Lambda invocations on Arm with 256 MB of memory and an average duration of 188 ms. The 12,000 REST API and webhook requests include WebSocket ticket requests.
+- **Baseline Comparison Basis:** excludes CloudFront Free/flat-rate plans, Savings Bundles, and AWS credits; metered items are estimated at list prices before free-tier allowances. Cognito Lite and free-tier baseline items follow published pricing without adding services outside the approved architecture.
 
-| Period | My work | Deliverable |
-| --- | --- | --- |
-| Weeks 1–7 | Study IAM, networking, servers, and message processing with Lambda, SQS, and DynamoDB. | A walkthrough of the message path and the permissions each component needs. |
-| Week 8 | Build the Agent Portal and Customer Simulator with simulated data. | A question and reply exchanged between two browser tabs. |
-| Week 9 | Review the architecture, expected traffic, and message tracking with the team. | A list of measurement points from sending a message to displaying it. |
-| Weeks 10–11 | Configure the web application for CloudFront, handle assignment conflicts, and synchronize conversation history. | A build and Playwright tests for receiving, replying, and reconnecting. |
-| Week 12 | Test on AWS with the team, review costs, and finish the bilingual guide. | A demo, measurements by channel, and resource cleanup instructions. |
+### Monthly Infrastructure Cost Estimate
 
-### 6. Budget Estimation
+| Item | USD/month |
+| --- | ---: |
+| API Gateway (REST + WebSocket) | 0.08 |
+| AWS Lambda | 0.01 |
+| Amazon SQS | 0.26 |
+| Amazon DynamoDB | 0.05 |
+| Amazon S3 | 0.03 |
+| Amazon CloudFront (web + REST API/webhook) | 0.17 |
+| Amazon Cognito | 0.00 |
+| AWS WAF (1 Global Web ACL, 2 rules, 22,000 requests) | 7.01 |
+| CloudWatch, SNS, CloudTrail, Parameter Store | 0.84 |
+| **Total before tax** | **8.45** |
 
-The team assumes two agents working eight hours a day for 22 days a month. The **6,000 monthly messages** include 3,000 incoming messages and 3,000 replies. If both agents keep the Portal open for their entire shift, the total WebSocket connection time is **2 × 8 × 22 × 60 = 21,120 minutes per month**.
+[AWS Pricing Calculator – OmniInbox in Sydney](https://calculator.aws/#/estimate?id=2ec318ee48e87a4d9bcf951d3d545e9e7c58b79f)
 
-### Infrastructure Costs
+## 7. Risk Assessment
 
-| Item | Monthly assumptions | USD/month |
-| --- | --- | ---: |
-| Amazon API Gateway | 12,000 REST and webhook requests, 20,000 WebSocket messages, 21,120 connection minutes | 0.08 |
-| AWS Lambda | About 19,276 invocations and 905.27 GB-seconds | 0.02 |
-| Amazon SQS | Sending, receiving, and deleting messages, including polling an empty queue | 0.26 |
-| Amazon DynamoDB | Conversation history and status updates | 0.06 |
-| Amazon S3 | Storage and retrieval of web assets for CloudFront | 0.03 |
-| Amazon CloudFront | 10,000 web requests, 12,000 REST and webhook requests, 1.12 GB delivered to users | 0.17 |
-| Amazon Cognito | 2 agents on the Lite tier | 0.00 |
-| AWS WAF | 1 global web ACL, 2 rules, 22,000 requests | 7.01 |
-| CloudWatch, SNS, CloudTrail, and Parameter Store | Logs, alerts, change tracking, and configuration storage | 0.85 |
-| Data transfer outside CloudFront | 0.18 GB for WebSocket, Telegram, and other direct connections | 0.02 |
-| **Total base cost** | **Excludes taxes and optional AI features** | **8.50** |
-
-At this level of usage, the annual estimate is **USD 102**. Optional reply suggestions using Amazon Bedrock would add an estimated USD 0.06 per month. The table uses the team's usage estimates before AWS credits. I will check the assumptions in the [AWS Pricing Calculator](https://calculator.aws/) and compare them with usage in AWS Billing for the demo period.
-
-**Cost Optimization**
-
-AWS WAF accounts for about **82.5%** of the estimated cost. I will work with the team to compare the current estimate with a CloudFront plan that includes WAF, using the same traffic and protection requirements. In the Portal, I will count history requests after WebSocket reconnections and check whether any redundant calls can be removed without missing messages.
-
-The team plans to set a **USD 10 monthly budget** in AWS Budgets with alerts at 80% and 100%. After testing, I will stop the Simulator, close active connections, and review the resources to remove with the team, especially the web ACL and any rules that still incur charges.
-
-### 7. Risk Assessment
-
-#### Risk Matrix
+### Risk Matrix
 
 | Risk | Likelihood | Impact |
 | --- | --- | --- |
-| Two agents try to claim the same conversation | Medium | High |
-| A connection drops or a message appears twice | Medium | High |
-| Another account sees data from a previous session | Low | High |
-| Resources continue to incur charges after testing | Medium | Medium |
+| Connection drop or message processing failure | Medium | High |
+| Unauthorized access | Medium | High |
+| Cost exceeding budget | Medium | Medium |
 
-#### Mitigation Strategies
+### Mitigation Measures
+Use SQS queues and retry/DLQ policies; enforce Cognito authentication and least-privilege IAM roles; filter traffic with WAF at CloudFront and guard against direct REST API origin access. Configure CloudWatch error alarms and AWS Budgets at **$10/month** with alerts at 80% and 100%.
 
-- When claiming a conversation, the Portal sends the version the agent is viewing. If the API returns `409 Conflict`, the Portal refreshes the assignment and preserves the draft.
-- After reconnecting, the Portal fetches missing history through REST and compares message IDs with those received over WebSocket.
-- On sign-out or a `401` response, the Portal closes the connection and clears the previous session's conversation data. I will sign in with a second account in the same browser to check this.
-- The team will monitor budget alerts and review the resource list after cleanup.
+### Contingency Plan
+Retain failed messages in the DLQ for reprocessing after resolution. Allow agents to reload conversations if the WebSocket connection drops.
 
-#### Contingency Plans
+## 8. Expected Outcomes
 
-If the WebSocket connection stays down, agents can reload a conversation through REST. When delivery is uncertain, the agent should check the message history first. The Portal only offers a retry for a confirmed failure. If Telegram is unavailable during the demo, I will use the Simulator to show the interface and record which Telegram checks still need to be repeated.
+### Technical Deliverables
+A working demo supporting live two-way Telegram messaging alongside simulated multichannel flows in a single unified inbox with conversation status and assignment tracking.
 
-### 8. Expected Outcomes
-
-#### Technical Improvements:
-
-- A Telegram message appears exactly once in the Portal. The customer receives the reply in the correct chat, and the history still matches after a refresh.
-- When two agents claim the same conversation, only one succeeds. The other agent sees the correct assignment and keeps their draft.
-- The Portal recovers messages sent during a disconnection. I will compare individual message IDs because a missing message and a duplicate can leave the total count unchanged.
-- The results will distinguish API response time from the time it takes a message to appear on the recipient's screen. For each channel, I will report the sample size, error count, median (p50), and 95th percentile (p95). Messages that never arrive will be listed separately.
-
-#### Long-term Value
-
-When the store connects another live channel, the team can reuse the Simulator scenarios to check incoming messages, shift handovers, and replies to the right customer. For me, the main goal is to be able to trace a message from the moment a customer sends it to the moment an agent sees it, even if the connection drops along the way.
+### Long-Term Value
+As the store integrates more sales channels, staff can continue to use the same inbox and conversation assignment process.

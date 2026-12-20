@@ -14,9 +14,9 @@ pre: "<b>1.2. </b>"
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | - Compared the root user with an IAM user and reviewed how groups organise access.<br>- Identified `Effect`, `Action` and `Resource` in a sample policy. | 12/10/2026 | 12/10/2026 | [IAM — introduction](https://000002.awsfcaj.com/) |
-| 4 | - Followed the example of creating `AdminGroup`, attaching a policy and adding `AdminUser` to the group.<br>- Reviewed the IAM sign-in steps and how to check the permissions a user inherits from a group. | 14/10/2026 | 14/10/2026 | [IAM — create Groups and Users](https://000002.awsfcaj.com/) |
-| 6 | - Read the Switch Role example for `OperatorUser` and `AdminRole`.<br>- Compared the trust policy with the role’s permissions policy and reviewed the order for removing the lab resources. | 16/10/2026 | 16/10/2026 | [IAM — Roles, role switching, and cleanup](https://000002.awsfcaj.com/) |
+| Mon | - Compared the root user with an IAM user and reviewed how groups organise access.<br>- Identified `Effect`, `Action` and `Resource` in a sample policy. | 12/10/2026 | 12/10/2026 | [IAM — introduction](https://000002.awsfcaj.com/) |
+| Wed | - Followed the example of creating `AdminGroup`, attaching a policy and adding `AdminUser` to the group.<br>- Reviewed the IAM sign-in steps and how to check the permissions a user inherits from a group. | 14/10/2026 | 14/10/2026 | [IAM — create Groups and Users](https://000002.awsfcaj.com/) |
+| Fri | - Read the Switch Role example for `OperatorUser` and `AdminRole`.<br>- Compared the trust policy with the role’s permissions policy and reviewed the order for removing the lab resources. | 16/10/2026 | 16/10/2026 | [IAM — Roles, role switching, and cleanup](https://000002.awsfcaj.com/) |
 
 ### Week 2 Achievements:
 

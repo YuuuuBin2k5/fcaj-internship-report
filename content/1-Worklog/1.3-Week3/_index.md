@@ -14,7 +14,7 @@ pre: "<b>1.3. </b>"
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 4 | - Read the Amazon VPC lab diagram and compared the VPC address range with each subnet’s CIDR block.<br>- Traced the setup from creating the VPC and subnets to attaching an internet gateway and associating a route table with a subnet.<br>- Compared where security groups and network ACLs filter traffic in the diagram. | 21/10/2026 | 21/10/2026 | [Amazon VPC — fundamentals](https://000003.awsfcaj.com/) |
+| Wed | - Read the Amazon VPC lab diagram and compared the VPC address range with each subnet’s CIDR block.<br>- Traced the setup from creating the VPC and subnets to attaching an internet gateway and associating a route table with a subnet.<br>- Compared where security groups and network ACLs filter traffic in the diagram. | 21/10/2026 | 21/10/2026 | [Amazon VPC — fundamentals](https://000003.awsfcaj.com/) |
 
 ### Week 3 Achievements:
 

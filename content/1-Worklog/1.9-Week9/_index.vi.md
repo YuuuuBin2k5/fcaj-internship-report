@@ -16,6 +16,7 @@ pre: "<b>1.9. </b>"
 | 2 | - Dựa vào ví dụ nhắn tin giữa hai tab của bản mô phỏng để tìm hiểu đường đi của tin nhắn qua API trong thiết kế của nhóm.<br>- Tìm hiểu vì sao phản hồi `QUEUED` vẫn chưa đủ để kết luận nhân viên đã nhận tin. | 30/11/2026 | 30/11/2026 | [API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html)<br>[Lambda & SQS](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html) |
 | 4 | - Xét trường hợp nhân viên mất kết nối trong lúc khách gửi tin. Đối chiếu nội dung đang mở với lịch sử lấy lại qua REST.<br>- Ghi cách kiểm tra tin thiếu và tin trùng sau khi kết nối lại. | 02/12/2026 | 02/12/2026 | [API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html) |
 | 6 | - Xem ví dụ truy vấn trong CloudWatch Logs Insights, chú ý cách lọc các bản ghi có cùng mã tin nhắn.<br>- Xem cách bài lab đếm lỗi ứng dụng và tạo cảnh báo khi số lỗi vượt ngưỡng. | 04/12/2026 | 04/12/2026 | [Logs Insights](https://000008.awsfcaj.com/4-cloud-watch-logs/4.2-logs-insights/)<br>[CloudWatch Alarms](https://000008.awsfcaj.com/5-cloud-watch-alarm/) |
+| 7 | - Tham gia thử thách Take Ownership trong 90 phút. Em làm giao diện React và cùng bạn phụ trách API kiểm tra luồng đặt hàng bằng Playwright. | 05/12/2026 | 05/12/2026 | [AWS re:Invent Watch & Build Party](../../4-eventparticipated/4.3-event3/) |
 
 ### Kết quả đạt được tuần 9:
 
