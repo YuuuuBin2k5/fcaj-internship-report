@@ -13,7 +13,7 @@ pre: "<b>1.5. </b>"
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 3 | - Wrote the event report in Vietnamese and English, checked the speakers’ names and added my photo.<br>- For the SQS session, I focused on what happens when an AI task runs slowly or fails halfway through. | 03/11/2026 | 03/11/2026 | [FCAJ Community Day](../../4-eventparticipated/4.1-event1/)<br>[SQS visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html)<br>[SQS dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) |
+| Tue | - Wrote the event report in Vietnamese and English, checked the speakers’ names and added my photo.<br>- For the SQS session, I focused on what happens when an AI task runs slowly or fails halfway through. | 03/11/2026 | 03/11/2026 | [FCAJ Community Day](../../4-eventparticipated/4.1-event1/)<br>[SQS visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html)<br>[SQS dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) |
 
 ### Week 5 Achievements:
 

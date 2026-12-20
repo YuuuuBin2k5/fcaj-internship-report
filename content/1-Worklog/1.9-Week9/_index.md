@@ -13,9 +13,10 @@ pre: "<b>1.9. </b>"
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | - Used the two-tab demo as an example to explain how a message would travel through the team’s API.<br>- Reviewed what a `QUEUED` response confirms about delivery. | 30/11/2026 | 30/11/2026 | [API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html)<br>[Lambda & SQS](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html) |
-| 4 | - Considered how to check for messages that arrived while the agent was offline by comparing the open thread with the history available over REST.<br>- Noted how to spot missing or duplicate messages after reconnecting. | 02/12/2026 | 02/12/2026 | [API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html) |
-| 6 | - Reviewed the CloudWatch Logs Insights examples and looked at how to filter log entries by message ID.<br>- Studied how the lab counts application errors and sets an alarm on that count. | 04/12/2026 | 04/12/2026 | [Logs Insights](https://000008.awsfcaj.com/4-cloud-watch-logs/4.2-logs-insights/)<br>[CloudWatch Alarms](https://000008.awsfcaj.com/5-cloud-watch-alarm/) |
+| Mon | - Used the two-tab demo as an example to explain how a message would travel through the team’s API.<br>- Reviewed what a `QUEUED` response confirms about delivery. | 30/11/2026 | 30/11/2026 | [API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html)<br>[Lambda & SQS](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html) |
+| Wed | - Considered how to check for messages that arrived while the agent was offline by comparing the open thread with the history available over REST.<br>- Noted how to spot missing or duplicate messages after reconnecting. | 02/12/2026 | 02/12/2026 | [API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html) |
+| Fri | - Reviewed the CloudWatch Logs Insights examples and looked at how to filter log entries by message ID.<br>- Studied how the lab counts application errors and sets an alarm on that count. | 04/12/2026 | 04/12/2026 | [Logs Insights](https://000008.awsfcaj.com/4-cloud-watch-logs/4.2-logs-insights/)<br>[CloudWatch Alarms](https://000008.awsfcaj.com/5-cloud-watch-alarm/) |
+| Sat | - Took part in the 90-minute Take Ownership challenge. I built the React interface and worked with the teammate handling the API to check the order flow with Playwright. | 05/12/2026 | 05/12/2026 | [AWS re:Invent Watch & Build Party](../../4-eventparticipated/4.3-event3/) |
 
 ### Week 9 Achievements:
 

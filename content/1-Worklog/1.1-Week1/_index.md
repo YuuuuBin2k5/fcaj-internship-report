@@ -14,10 +14,10 @@ pre: "<b>1.1. </b>"
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | - Found the FCAJ learning materials and read the AWS Free Tier overview.<br>- Followed the registration guide, created my AWS account and signed in to the console. | 05/10/2026 | 05/10/2026 | [FCAJ resources](https://hcm-rules.awsfcaj.com/2-instructions/2.1-document/) · [AWS account setup](https://000001.awsfcaj.com/) |
-| 3 | - Compared the credit terms of the Free and Paid plans.<br>- Read about the relationship between Regions and Availability Zones and looked up services from the FCAJ learning path in the console. | 06/10/2026 | 06/10/2026 | [AWS Free Tier](https://000001.awsfcaj.com/) |
-| 5 | - Reviewed where to find charges and remaining credits in Billing.<br>- Read the AWS Budgets example, focusing on the alert threshold and the email recipient. | 08/10/2026 | 08/10/2026 | [AWS Budgets](https://000007.awsfcaj.com/) · [Free Tier and costs](https://000001.awsfcaj.com/) |
-| 6 | - Reviewed which resources can continue to incur charges after a lab and how to clean them up.<br>- Summarised my Free Tier notes and read the introduction to IAM. | 09/10/2026 | 09/10/2026 | [Free Tier guide](https://000001.awsfcaj.com/) · [IAM introduction](https://000002.awsfcaj.com/) |
+| Mon | - Found the FCAJ learning materials and read the AWS Free Tier overview.<br>- Followed the registration guide, created my AWS account and signed in to the console. | 05/10/2026 | 05/10/2026 | [FCAJ resources](https://hcm-rules.awsfcaj.com/instructions/document) · [AWS account setup](https://000001.awsfcaj.com/) |
+| Tue | - Compared the credit terms of the Free and Paid plans.<br>- Read about the relationship between Regions and Availability Zones and looked up services from the FCAJ learning path in the console. | 06/10/2026 | 06/10/2026 | [AWS Free Tier](https://000001.awsfcaj.com/) |
+| Thu | - Reviewed where to find charges and remaining credits in Billing.<br>- Read the AWS Budgets example, focusing on the alert threshold and the email recipient. | 08/10/2026 | 08/10/2026 | [AWS Budgets](https://000007.awsfcaj.com/) · [Free Tier and costs](https://000001.awsfcaj.com/) |
+| Fri | - Reviewed which resources can continue to incur charges after a lab and how to clean them up.<br>- Summarised my Free Tier notes and read the introduction to IAM. | 09/10/2026 | 09/10/2026 | [Free Tier guide](https://000001.awsfcaj.com/) · [IAM introduction](https://000002.awsfcaj.com/) |
 
 ### Week 1 Achievements:
 

@@ -14,7 +14,7 @@ pre: "<b>1.1. </b>"
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Tìm tài liệu trên trang FCAJ và đọc phần giới thiệu AWS Free Tier.<br>- Làm theo hướng dẫn đăng ký tài khoản AWS và đăng nhập vào Console. | 05/10/2026 | 05/10/2026 | [Nguồn học FCAJ](https://hcm-rules.awsfcaj.com/2-instructions/2.1-document/) · [Tạo tài khoản AWS](https://000001.awsfcaj.com/) |
+| 2 | - Tìm tài liệu trên trang FCAJ và đọc phần giới thiệu AWS Free Tier.<br>- Làm theo hướng dẫn đăng ký tài khoản AWS và đăng nhập vào Console. | 05/10/2026 | 05/10/2026 | [Nguồn học FCAJ](https://hcm-rules.awsfcaj.com/instructions/document) · [Tạo tài khoản AWS](https://000001.awsfcaj.com/) |
 | 3 | - So sánh điều kiện sử dụng credit của Free Plan và Paid Plan.<br>- Tìm hiểu mối quan hệ giữa Region và Availability Zone. Tập tìm các dịch vụ trong lộ trình học trên Console. | 06/10/2026 | 06/10/2026 | [AWS Free Tier](https://000001.awsfcaj.com/) |
 | 5 | - Xem cách kiểm tra chi phí và số credit còn lại trong Billing.<br>- Đọc ví dụ tạo ngân sách trong AWS Budgets, chú ý cách chọn ngưỡng cảnh báo và email nhận thông báo. | 08/10/2026 | 08/10/2026 | [AWS Budgets](https://000007.awsfcaj.com/) · [Free Tier và chi phí](https://000001.awsfcaj.com/) |
 | 6 | - Xem lại các loại tài nguyên có thể tiếp tục phát sinh chi phí sau buổi thực hành và cách dọn dẹp.<br>- Tổng hợp ghi chú về Free Tier và đọc phần giới thiệu IAM. | 09/10/2026 | 09/10/2026 | [Hướng dẫn Free Tier](https://000001.awsfcaj.com/) · [Giới thiệu IAM](https://000002.awsfcaj.com/) |

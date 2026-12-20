@@ -5,7 +5,7 @@ chapter: false
 pre: "<b>1. </b>"
 ---
 
-Nhật ký ghi lại quá trình học và thực hành của em trong 12 tuần thực tập FCAJ.
+Em cập nhật nhật ký đến ngày **20/12/2026**. Tám tuần đầu, em học các dịch vụ AWS và làm thử một hộp thư chạy trên máy. Từ tuần 9, nhóm chốt kiến trúc OmniInbox. Em phụ trách giao diện nhân viên, trình mô phỏng khách hàng và kiểm tra luồng tin nhắn trên AWS. Tuần 12 là kế hoạch sau ngày nộp báo cáo.
 
 **Tuần 1:** [AWS Free Tier và tạo tài khoản](1.1-week1/)
 
@@ -27,6 +27,6 @@ Nhật ký ghi lại quá trình học và thực hành của em trong 12 tuần
 
 **Tuần 10:** [Cấu hình CloudFront và sắp xếp lại hộp thư OmniInbox](1.10-week10/)
 
-**Tuần 11:** [Đồng bộ hội thoại và kiểm thử luồng tin nhắn](1.11-week11/)
+**Tuần 11:** [Từ lỗi mất bản nháp đến nghiệm thu OmniInbox trên AWS](1.11-week11/)
 
-**Tuần 12:** [Kiểm tra bản chạy trên AWS và hoàn thiện hướng dẫn](1.12-week12/) (dự kiến)
+**Tuần 12:** [Đối chiếu chi phí và bàn giao tài liệu](1.12-week12/) (dự kiến)

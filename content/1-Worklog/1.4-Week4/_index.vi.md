@@ -18,6 +18,7 @@ pre: "<b>1.4. </b>"
 | 4 | - Tại văn phòng, xem lại public subnet, bảng định tuyến và Internet Gateway dùng cho bài EC2.<br>- Theo hướng dẫn tạo máy Amazon Linux, tìm hiểu cách chọn AMI, loại máy, dung lượng EBS và key pair.<br>- Xem cách cấp IP công khai, giới hạn SSH theo IP cá nhân và tìm thông tin kết nối trên EC2 Console. | 28/10/2026 | 28/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
 | 5 | - Đọc cách dùng khóa riêng để đăng nhập bằng SSH và cách kiểm tra cổng 22 khi kết nối bị lỗi.<br>- Làm quen với các lệnh `pwd`, `ls`, `cd`, `mkdir`, `cat` và trình soạn thảo `nano`.<br>- Xem cách cài Node.js qua `nvm`, kiểm tra phiên bản bằng `node -v`, `npm -v` và lấy mã nguồn bằng Git. | 29/10/2026 | 29/10/2026 | [Kết nối EC2 Linux](https://000004.awsfcaj.com/4-launchlinuxinstance/4.2-connectlinuxinstance/) |
 | 6 | - Tại văn phòng, tiếp tục phần kết nối EC2 và chuẩn bị môi trường Node.js.<br>- Tìm hiểu cách kiểm tra một endpoint Node.js ngay trên máy chủ và từ trình duyệt. Đọc cách đối chiếu phản hồi với log ứng dụng.<br>- Rà lại các tài nguyên cần dọn sau bài lab, gồm máy EC2, ổ EBS và các thành phần mạng. | 30/10/2026 | 30/10/2026 | [Node.js trên EC2](https://000004.awsfcaj.com/6-awsfcjmanagement-linux/6.2-setupnodejsonec2linux/) |
+| 7 | - Tham dự FCAJ Community Day. Qua ví dụ một tác vụ AI chạy lâu, em ghi lại cách dùng hàng đợi để người gửi không phải chờ xử lý xong. | 31/10/2026 | 31/10/2026 | [FCAJ Community Day](../../4-eventparticipated/4.1-event1/) |
 
 ### Kết quả đạt được tuần 4:
 

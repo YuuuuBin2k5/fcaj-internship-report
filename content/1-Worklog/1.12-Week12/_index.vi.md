@@ -5,21 +5,16 @@ chapter: false
 pre: "<b>1.12. </b>"
 ---
 
-### Mục tiêu tuần 12:
+### Kế hoạch từ ngày 21 đến 25/12/2026
 
-* Kiểm tra lại luồng tin trên môi trường Sydney cùng nhóm, tổng hợp kết quả đo và hoàn thiện các bước để người khác có thể chạy lại phần giao diện.
+Em chốt nhật ký ngày 20/12. Nhóm đã có kết quả kiểm thử trên AWS ở [tuần 11](../1.11-week11/). Tuần này em dự định kiểm tra xem một bạn khác có thể dùng tài liệu em viết để đối chiếu lại kết quả hay không.
 
-### Các công việc cần triển khai trong tuần này:
+| Thứ | Công việc dự kiến | Ngày dự kiến | Tài liệu |
+| --- | --- | --- | --- |
+| 2 | Nhờ một bạn trong nhóm thử tìm bản giao diện tương ứng với từng ảnh và tệp CSV. Ghi lại chỗ nào còn phải hỏi người chạy thử. | 21/12/2026 | [Triển khai giao diện](../../5-workshop/3-manual-deployment/5-frontend/) |
+| 3 | Cùng bạn phụ trách tổng hợp báo cáo kiểm tra lại cách đọc hai tệp CSV gửi và nhận. Chú ý các sự kiện WebSocket do Portal chạy nền ở tab gửi. | 22/12/2026 | [Đo hiệu năng WebChat](../../5-workshop/4-testing-demo/4-performance-demo-video/) |
+| 5 | Đối chiếu giả định về số tin, lượt gọi API và thời gian kết nối với dự toán. Ghi rõ những khoản mới là ước tính và phần tài liệu cần lưu trước khi nhóm dọn tài nguyên. | 24/12/2026 | [Dự toán](../../2-proposal/)<br>[Dọn tài nguyên](../../5-workshop/6-manual-cleanup/) |
 
-*Kế hoạch tuần 21–25/12/2026.*
+### Kết quả mong đợi
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
-| --- | --- | --- | --- | --- |
-| 2 | - Đối chiếu phiên bản giao diện trên CloudFront với các hàm Lambda nhóm đang dùng. Mở hai phiên trình duyệt độc lập, đăng nhập bằng hai tài khoản thử và kiểm tra quyền nhận hội thoại.<br>- Ghi lại lỗi và bước tái hiện nếu một trong hai phiên bị từ chối. | 21/12/2026 |  | [CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistValuesCacheBehavior.html)<br>[Cognito JWT](https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html) |
-| 3 | - Gửi một tin thử qua Simulator, theo dõi sự kiện WebSocket rồi tải lại trang để đối chiếu lịch sử. Kiểm tra riêng đường đi của tin Telegram nếu bot đã sẵn sàng.<br>- So sánh thời gian gửi và nhận theo từng kênh, ghi riêng các tin chưa thấy ở phía nhận. | 22/12/2026 |  | [API Gateway WebSocket](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html)<br>[Logs Insights](https://000008.awsfcaj.com/4-cloud-watch-logs/4.2-logs-insights/) |
-| 5 | - Đối chiếu số lượt gọi REST, số tin và số phút kết nối WebSocket với giả định trong dự toán. Ghi rõ thời gian lấy số liệu và các khoản chỉ mới ước tính.<br>- Rà lại hướng dẫn chạy thử, ảnh minh họa và cách dừng Simulator sau buổi demo. | 24/12/2026 |  | [AWS Pricing Calculator](https://calculator.aws/)<br>[Cost Explorer](https://000034.awsfcaj.com/)<br>[AWS Budgets](https://000007.awsfcaj.com/) |
-
-### Kết quả đạt được tuần 12:
-
-* **Dự kiến** — Bảng kết quả theo từng kênh, kèm phiên bản đã thử và trạng thái sau khi tải lại trang. Tách riêng dữ liệu mô phỏng, số đo trên AWS và những bước còn chờ nhóm xác nhận.
-* Hướng dẫn song ngữ cho phần giao diện, có ảnh đã che thông tin đăng nhập và ghi chú các bước cần làm sau buổi thử.
+Một bạn trong nhóm có thể tự tìm đúng phiên bản, hình ảnh và số đo của một lượt chạy. Em sẽ ghi kết quả thực tế sau khi hoàn thành các việc trên.
