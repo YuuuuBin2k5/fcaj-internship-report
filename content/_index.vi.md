@@ -8,6 +8,8 @@ chapter: false
 
 Em là sinh viên chuyên ngành Công nghệ phần mềm, tham gia chương trình First Cloud AI Journey (FCAJ) tại AWS Việt Nam. Trong kỳ thực tập, em cùng nhóm localhost xây dựng **OmniInbox**, một hộp thư giúp nhân viên đọc và trả lời tin nhắn từ nhiều kênh trên cùng một màn hình.
 
+**[Xem video demo OmniInbox trên YouTube](https://www.youtube.com/watch?v=oyU8aZz6aiY)** · 16:32
+
 ## Hồ sơ cá nhân
 
 &emsp; **Họ và tên:** Đào Nguyễn Nhật Anh
