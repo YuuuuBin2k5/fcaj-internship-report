@@ -43,7 +43,6 @@ input[type="month"]:focus,
 input[type="time"]:focus,
 input[type="week"]:focus,
 select[multiple="multiple"]:focus {
-  border-color: none;
   box-shadow: none;
 }
 
@@ -162,8 +161,8 @@ div.notices p:first-child:before {
   position: absolute;
   top: 2px;
   color: #fff;
-  font-family: "Font Awesome\ 5 Free";
-  content: #f06a;
+  font-family: "Font Awesome 5 Free", sans-serif;
+  content: "\f06a";
   font-weight: 900; /* Fix version 5.0.9 */
   left: 10px;
 }
@@ -214,10 +213,6 @@ a.ui-button:active,
   border: 1px solid #eeeeee;
 }
 
-.hljs {
-  background-color: none;
-}
-
 pre {
   background-color: var(--MENU-SECTIONS-BG-color) !important;
 }
@@ -225,4 +220,50 @@ pre {
 div.notices.info p {
   border-top: 30px solid #fd9827;
   background: #fff2db;
+}
+
+.workshop-shot-placeholder {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.75rem 0;
+  padding: 1rem;
+  border: 1px dashed #8493a1;
+  border-radius: 4px;
+  background: #f5f7f9;
+  color: #364554;
+}
+
+.workshop-shot-placeholder > .fa-image {
+  font-size: 1.75rem;
+  color: #677887;
+}
+
+.workshop-shot-placeholder strong,
+.workshop-shot-placeholder span > span {
+  display: block;
+}
+
+.workshop-shot-placeholder code {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+/* Keep wide evidence tables scrollable within their workshop section. */
+body:is([data-url$="/5-frontend/"], [data-url$="/1-message-flow/"], [data-url$="/4-performance-demo-video/"]) #body-inner table {
+  display: block;
+  overflow-x: auto;
+}
+
+body:is([data-url$="/5-frontend/"], [data-url$="/1-message-flow/"], [data-url$="/4-performance-demo-video/"]) #body-inner :not(pre) > code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Let heading links wrap on narrow screens. */
+@media (max-width: 48rem) {
+  #body-inner .anchor {
+    position: static;
+    display: inline-block;
+  }
 }
