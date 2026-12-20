@@ -22,3 +22,10 @@ pre: "<b>1.6. </b>"
 * **Thời gian xử lý.** Giả sử hàng đợi ẩn tin trong 30 giây nhưng tác vụ AI cần 45 giây. Từ giây thứ 30, một tiến trình khác có thể nhận tin khi tiến trình đầu vẫn đang làm việc. Đây là lý do em cần so sánh thời gian ẩn tin với thời gian xử lý thực tế.
 * **Xử lý tin nhận lại.** Nếu kết quả đã được lưu nhưng tiến trình dừng trước khi xóa tin khỏi hàng đợi, lần nhận sau cần kiểm tra mã yêu cầu trước khi ghi thêm kết quả. Với ứng dụng nhắn tin, em sẽ kiểm tra cả số lần một tin xuất hiện trong lịch sử.
 * **Tách tin lỗi.** Khi cấu hình hàng đợi lỗi (DLQ), cần phân biệt lỗi tạm thời với lỗi dữ liệu. Nếu tin thiếu trường bắt buộc, gửi lại nguyên nội dung nhiều lần cũng không bổ sung được trường đó. Trước khi xử lý lại, cần tìm nguyên nhân và kiểm tra xem lần trước đã lưu kết quả hay chưa.
+
+#### Gợi ý tự học theo bài lab FCAJ
+
+* [Chọn hàng đợi](https://000077.awsfcaj.com/1-introduce/1.3-sqs/) — So sánh Standard và FIFO khi các tin trong cùng hội thoại cần được xử lý theo thứ tự.
+* [Kiểm tra tin trong hàng đợi](https://000077.awsfcaj.com/3-simplesubpub/3.3-sqs-verify/) — Theo dõi một sự kiện từ SNS đến các hàng đợi đăng ký nhận tin. Phân biệt lúc tin vào hàng đợi với lúc tác vụ hoàn tất.
+* [Bộ lọc tin](https://000077.awsfcaj.com/4-messagefiltering/4.2-verify-filtering/) — Đối chiếu hai sự kiện có thuộc tính khác nhau để giải thích vì sao chỉ một sự kiện đến hàng đợi đích.
+* [Ví dụ xử lý đơn hàng](https://000083.awsfcaj.com/4-test-operation/) — So sánh phản hồi khi đặt hàng với kết quả xử lý sau đó. Liên hệ với việc kiểm tra tin đã hiện trên Portal sau khi API trả `QUEUED`.

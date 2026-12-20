@@ -9,6 +9,8 @@ My First Cloud AI Journey internship began on Thursday, **1 October 2026**. This
 
 I learned how to manage permissions, configure networks and connect AWS services through hands-on labs. In week 9, our team started building OmniInbox. I worked on the Agent Portal, the Customer Simulator and message flow tests. I also helped the backend team test WebSocket access.
 
+The [FCAJ study guide](https://hcm-rules.awsfcaj.com/instructions/document) links to [AWS Study Group lectures](https://www.youtube.com/watch?v=AQlsd0nWdZk&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i), the [Bootcamp curriculum](https://master.d31mm2rc5713dr.amplifyapp.com/) and [Cloud Journey labs](https://cloudjourney.awsfcaj.com/). The tables record dated activities. Selected weeks also include optional lab exercises for review.
+
 **Week 1:** [Starting my First Cloud AI Journey internship](1.1-week1/)
 
 **Week 2:** [AWS account setup, Free Tier and cost management](1.2-week2/)

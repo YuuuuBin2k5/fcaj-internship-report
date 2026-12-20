@@ -23,3 +23,11 @@ pre: "<b>1.4. </b>"
 * **Chia địa chỉ.** Ví dụ, với VPC `10.0.0.0/16`, hai subnet `10.0.1.0/24` và `10.0.2.0/24` nằm trong dải của VPC và không trùng nhau. Nếu chọn thêm `10.0.1.128/25`, dải mới sẽ nằm trong subnet thứ nhất.
 * **Đọc đường đi của gói tin.** Trong ví dụ máy EC2 có IPv4 công khai, em sẽ bắt đầu từ subnet chứa máy và tìm bảng định tuyến mà subnet thực sự sử dụng. Việc gắn Internet Gateway vào VPC vẫn chưa cho biết subnet đó có đường ra Internet hay chưa.
 * **Liên hệ với [bài Node.js trên EC2](../1.5-week5/).** Nếu SSH vào được máy nhưng trình duyệt không mở được ứng dụng, em sẽ kiểm tra ứng dụng ngay trên máy trước. Nếu ứng dụng trả lời, bước tiếp theo là đối chiếu cổng ứng dụng với quy tắc cho phép truy cập. SSH và ứng dụng có thể dùng hai cổng khác nhau.
+
+#### Gợi ý tự học theo bài lab FCAJ
+
+* [Chia subnet](https://000003.awsfcaj.com/1-introduce/1.1-subnets/) — Vẽ hai subnet trong cùng VPC rồi kiểm tra các dải địa chỉ có giao nhau không.
+* [Bảng định tuyến](https://000003.awsfcaj.com/1-introduce/1.2-routetable/) — Theo dõi hai gói tin cùng xuất phát từ EC2, một gói đến máy trong VPC và một gói đi Internet. Mỗi gói khớp với tuyến nào?
+* [Internet Gateway](https://000003.awsfcaj.com/1-introduce/1.3-internetgateway/) — Kiểm tra mối liên hệ giữa IPv4 công khai của máy, bảng định tuyến của subnet và gateway của VPC.
+* [Security Group](https://000003.awsfcaj.com/2-firewallinvpc/2.1-securitygroup/) — Đối chiếu nguồn truy cập và cổng đích của SSH với cổng mà ứng dụng Node.js sử dụng.
+* [Network ACL](https://000003.awsfcaj.com/2-firewallinvpc/2.2-networkacls/) — Xét cả chiều đi và chiều về qua subnet. Xác định quy tắc nào khớp trước khi có nhiều quy tắc cùng áp dụng.

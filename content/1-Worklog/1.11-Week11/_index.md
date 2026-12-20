@@ -23,3 +23,11 @@ pre: "<b>1.11. </b>"
 * **Bilingual navigation.** When following a link from the index, I need to check the week number, topic and language on the destination page. A working link can still take a reader from Vietnamese to English by mistake.
 * **Connection settings.** I check the HTTPS address for REST through CloudFront, including the `/prod` path, separately from the `wss://` address for WebSocket. If the inbox loads the history but receives no live updates, I would check the WebSocket connection first.
 * **Runtime mode.** The [configuration tests](https://github.com/YuuuuBin2k5/fcaj-omniinbox-frontend/commit/afe1124068523517f790528e62684f888f8c868e) also cover accidentally leaving mock mode enabled. Otherwise the team could see sample messages in the inbox and mistake them for evidence of an AWS connection.
+
+#### Optional practice with FCAJ labs
+
+* [API Gateway configuration](https://000135.awsfcaj.com/2-config-api-gw/) — Review the lab configuration and identify what changes when OmniInbox routes REST requests through CloudFront.
+* [Testing with Postman](https://000135.awsfcaj.com/3-test-api-by-postman/) — Choose a sample request and check its method, path, HTTP status and response body.
+* [Browser testing](https://000135.awsfcaj.com/4-test-front-end/) — Compare the same request in the Network panel and Postman. If HTML replaces JSON, check the URL and CloudFront origin selection.
+* [Reading logs](https://000085.awsfcaj.com/2-cloudwatch-monitor/2-1-cloudwatch-log/) — Use the timestamp of a failed browser request to locate the corresponding Lambda invocation in CloudWatch Logs.
+* [Interpreting alarms](https://000085.awsfcaj.com/2-cloudwatch-monitor/2-3-cloudwatch-alarm/) — Identify the metric, threshold and evaluation period that determine when an alarm changes state.
